@@ -1,316 +1,288 @@
-[10:27:01] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4.1+1-LTS; Eclipse Adoptium Temurin-25.0.4.1+1) on Windows 11 10.0 (amd64)
-[10:27:01] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-277-ver/26.3@1f0289c (2026-12-12T21:58:22Z) for Minecraft 26.3
-[10:27:01] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
-[10:27:03] [ServerMain/INFO]: [PluginInitializerManager] Initialized 31 plugins
-[10:27:03] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (3):
- - FancyNpcs (2.13.0), Pewpew (26.1.5), ToolStats (2.0.8-fix)
-[10:27:03] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (28):
- - AstroPowers (1.2.4), BlueMap (5.31), CombatGunSSS (2.4.2), Economy (1.3.0), Essentials (2.22.0), EssentialsAntiBuild (2.22.0), EssentialsChat (2.22.0), ExtendHopper (1.7.75), FastAsyncWorldEdit (2.16.4-SNAPSHOT+00ff928), FreeCarts (2.0.2), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), HungerGames (1.9.1), LuckPerms (5.5.95), Multiverse-Core (5.9.0), MythicMobs (5.14.0-SNAPSHOT-local), PluginPortal (3.8.7), ProtocolLib (5.4.0), RPEngine (0.3.12), SimplePets (R5-B321), SimpleScore (4.4.1), SkinsRestorer (15.12.7), ViaBackwards (5.13.2), ViaVersion (5.13.2), WorldGuard (7.0.22+2435-44efcc1), packetevents (2.15.1), serverFest (1.1.1), voicechat (2.6.25)
-[10:27:05] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
-[10:27:05] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[10:27:06] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 353.0ms
-[10:27:07] [Worker-Main-1/INFO]: Loaded 1866 advancements
-[10:27:07] [Server thread/INFO]: Starting minecraft server version 26.3
-[10:27:07] [Server thread/INFO]: Loading properties
-[10:27:07] [Server thread/INFO]: This server is running Paper version 26.3-277-ver/26.3@1f0289c (2026-12-12T21:58:22Z) (Implementing API version 26.3.build.277-stable)
-[10:27:07] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
-[10:27:07] [Server thread/INFO]: Using 4 threads for Netty based IO
-[10:27:07] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[10:27:07] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
-[10:27:07] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (performance test)
-[10:27:07] [Server thread/INFO]: Default game type: SURVIVAL
-[10:27:07] [Server thread/INFO]: Generating keypair
-[10:27:07] [Server thread/INFO]: Starting Minecraft server on *:25565
-[10:27:07] [Server thread/INFO]: Paper: Using Java compression from Velocity.
-[10:27:07] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loading 4 libraries... please wait
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-api\4.16.0\adventure-api-4.16.0.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-key\4.16.0\adventure-key-4.16.0.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\examination-api\1.3.0\examination-api-1.3.0.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\examination-string\1.3.0\examination-string-1.3.0.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\org\jetbrains\annotations\24.1.0\annotations-24.1.0.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-platform-bukkit\4.3.2\adventure-platform-bukkit-4.3.2.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-platform-api\4.3.2\adventure-platform-api-4.3.2.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-serializer-bungeecord\4.3.2\adventure-text-serializer-bungeecord-4.3.2.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-serializer-legacy\4.13.1\adventure-text-serializer-legacy-4.13.1.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-nbt\4.13.1\adventure-nbt-4.13.1.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-serializer-gson-legacy-impl\4.13.1\adventure-text-serializer-gson-legacy-impl-4.13.1.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-platform-facet\4.3.2\adventure-platform-facet-4.3.2.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-platform-viaversion\4.3.2\adventure-platform-viaversion-4.3.2.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-minimessage\4.16.0\adventure-text-minimessage-4.16.0.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-serializer-gson\4.16.0\adventure-text-serializer-gson-4.16.0.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-serializer-json\4.16.0\adventure-text-serializer-json-4.16.0.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\option\1.0.0\option-1.0.0.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\com\google\code\gson\gson\2.8.0\gson-2.8.0.jar
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [BlueMap] Loading 1 libraries... please wait
-[10:27:08] [Server thread/INFO]: [SpigotLibraryLoader] [BlueMap] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\com\flowpowered\flow-math\1.0.3\flow-math-1.0.3.jar
-[10:27:09] [Server thread/INFO]: [FastAsyncWorldEdit] Loading server plugin FastAsyncWorldEdit v2.16.4-SNAPSHOT+00ff928
-[10:27:09] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@48802e0f]
-[10:27:09] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.13.2
-[10:27:09] [Server thread/INFO]: [ViaVersion] ViaVersion 5.13.2 is now loaded. Registering protocol transformers and injecting...
-[10:27:10] [Server thread/INFO]: [ViaBackwards] Loading translations...
-[10:27:10] [Server thread/INFO]: [ViaBackwards] Registering protocols...
-[10:27:10] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.22+2435-44efcc1
-[10:27:10] [Server thread/INFO]: [CoreLogging] Loading server plugin Multiverse-Core v5.9.0
-[10:27:10] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.12.2-SNAPSHOT
-[10:27:10] [Server thread/INFO]: [Geyser-Spigot] Cargando extensiones...
-[10:27:10] [Server thread/INFO]: [Geyser-Spigot] Cargadas 0 extensión(es)
-[10:27:10] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.4.0
-[10:27:10] [Server thread/WARN]: [ProtocolLib] Version (MC: 26.3.0) has not yet been tested! Proceed with caution.
-[10:27:10] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.13.2
-[10:27:10] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.95
-[10:27:10] [Server thread/INFO]: [LuckPerms] Loading configuration...
-[10:27:11] [Server thread/INFO]: [MythicMobs] Loading server plugin MythicMobs v5.14.0-SNAPSHOT-local
-[10:27:11] [Server thread/INFO]: [LumineUtils] (io.lumine.mythic.bukkit.utils.) is bound to plugin MythicMobs - io.lumine.mythic.bukkit.MythicBukkit
-[10:27:11] [Server thread/INFO]: [MythicMobs] §x§f§f§0§0§0§0M§x§f§f§6§d§0§0y§x§f§f§d§a§0§0t§x§b§6§f§f§0§0h§x§4§8§f§f§0§0i§x§0§0§f§f§2§4c§x§0§0§f§f§9§1 §x§0§0§f§f§f§fL§x§0§0§9§1§f§fo§x§0§0§2§4§f§fa§x§4§8§0§0§f§fd§x§b§6§0§0§f§fe§x§f§f§0§0§d§ad§x§f§f§0§0§6§d!
-[10:27:11] [Server thread/INFO]: [packetevents] Loading server plugin packetevents v2.15.1
-[10:27:11] [Server thread/INFO]: [packetevents] Loading packetevents...
-[10:27:11] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_4/24...
-[10:27:12] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_4/24 in 245.9505ms
-[10:27:12] [Server thread/INFO]: [packetevents] Loaded packetevents v2.15.1
-[10:27:12] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.22.0
-[10:27:12] [Server thread/INFO]: [voicechat] Loading server plugin voicechat v2.6.25
-[10:27:12] [Server thread/INFO]: [ToolStats] Loading server plugin ToolStats v2.0.8-fix
-[10:27:12] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.7
-[10:27:12] [Server thread/INFO]: [SimpleScore] Loading server plugin SimpleScore v4.4.1
-[10:27:12] [Server thread/INFO]: [SimplePets] Loading server plugin SimplePets vR5-B321
-[10:27:12] [Server thread/INFO]: [serverFest] Loading server plugin serverFest v1.1.1
-[10:27:12] [Server thread/INFO]: [RPEngine] Loading server plugin RPEngine v0.3.12
-[10:27:12] [Server thread/INFO]: [PluginPortal] Loading server plugin PluginPortal v3.8.7
-[10:27:12] [Server thread/INFO]: [Pewpew] Loading server plugin Pewpew v26.1.5
-[10:27:12] [Server thread/INFO]: [Pewpew] Hooked into WorldGuard (region flag 'pewpew-guns').
-[10:27:13] [Server thread/INFO]: [org.reflections.Reflections] Reflections took 46 ms to scan 1 urls, producing 48 keys and 222 values
-[10:27:13] [Server thread/INFO]: [org.reflections.Reflections] Reflections took 20 ms to scan 1 urls, producing 48 keys and 222 values
-[10:27:13] [Server thread/INFO]: [org.reflections.Reflections] Reflections took 16 ms to scan 1 urls, producing 48 keys and 222 values
-[10:27:13] [Server thread/INFO]: [org.reflections.Reflections] Reflections took 14 ms to scan 1 urls, producing 48 keys and 222 values
-[10:27:13] [Server thread/INFO]: [org.reflections.Reflections] Reflections took 12 ms to scan 1 urls, producing 48 keys and 222 values
-[10:27:13] [Server thread/INFO]: [org.reflections.Reflections] Reflections took 12 ms to scan 1 urls, producing 48 keys and 222 values
-[10:27:13] [Server thread/INFO]: [org.reflections.Reflections] Reflections took 15 ms to scan 1 urls, producing 48 keys and 222 values
-[10:27:13] [Server thread/INFO]: [HungerGames] Loading server plugin HungerGames v1.9.1
-[10:27:13] [Server thread/INFO]: [GrimAC] Loading server plugin GrimAC v2.3.75-509db82
-[10:27:13] [Server thread/INFO]: [GrimAC] Loading PacketEvents...
-[10:27:13] [Server thread/INFO]: [packetevents] Loading packetevents...
-[10:27:13] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_4/24...
-[10:27:14] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_4/24 in 236.1581ms
-[10:27:14] [Server thread/INFO]: [packetevents] Loaded packetevents v2.15.2+fd38b82-SNAPSHOT for GrimAC
-[10:27:14] [pool-18-thread-1/INFO]: [packetevents] Loading block mappings for V_26_3/23...
-[10:27:14] [Server thread/INFO]: [FreeCarts] Loading server plugin FreeCarts v2.0.2
-[10:27:14] [Server thread/INFO]: [FancyNpcs] Loading server plugin FancyNpcs v2.13.0
-[10:27:14] [Server thread/INFO]: [ExtendHopper] Loading server plugin ExtendHopper v1.7.75
-[10:27:14] [Server thread/INFO]: [EssentialsChat] Loading server plugin EssentialsChat v2.22.0
-[10:27:14] [Server thread/INFO]: [EssentialsAntiBuild] Loading server plugin EssentialsAntiBuild v2.22.0
-[10:27:14] [Server thread/INFO]: [Economy] Loading server plugin Economy v1.3.0
-[10:27:14] [Server thread/INFO]: [CombatGunSSS] Loading server plugin CombatGunSSS v2.4.2
-[10:27:14] [Server thread/INFO]: [BlueMap] Loading server plugin BlueMap v5.31
-[10:27:14] [Server thread/INFO]: [AstroPowers] Loading server plugin AstroPowers v1.2.4
-[10:27:14] [Server thread/INFO]: [FastAsyncWorldEdit] Enabling FastAsyncWorldEdit v2.16.4-SNAPSHOT+00ff928
-[10:27:14] [Server thread/INFO]: [com.fastasyncworldedit.core.Fawe] LZ4 Compression Binding loaded successfully
-[10:27:14] [pool-18-thread-1/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 178.9358ms
-[10:27:14] [Server thread/INFO]: [com.fastasyncworldedit.core.Fawe] ZSTD Compression Binding loaded successfully
-[10:27:14] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
-[10:27:14] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
-[10:27:14] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.fawe.v26_3.PaperweightFaweAdapter as the Bukkit adapter
-[10:27:15] [Server thread/WARN]: [com.fastasyncworldedit.core.util.UpdateNotification] You are using a snapshot or a custom version of FAWE. This is not an official build distributed via https://ci.athion.net/job/FastAsyncWorldEdit/
-[10:27:15] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.4.0
-[10:27:15] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.95
-[10:27:15] [Server thread/INFO]:         __    
-[10:27:15] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.95
-[10:27:15] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
-[10:27:15] [Server thread/INFO]: 
-[10:27:15] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
-[10:27:15] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
-[10:27:15] [Server thread/INFO]: [LuckPerms] Performing initial data load...
-[10:27:15] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 640ms)
-[10:27:15] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.7
-[10:27:16] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.3.0.
-[10:27:16] [Server thread/INFO]: [SkinsRestorer] Using paper join listener!
-[10:27:16] [Server thread/INFO]: Preparing level "world"
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |-------------------|
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |  Standalone Mode  |
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.12.7
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: 14fdec7
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     This is the latest version!
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
-[10:27:16] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
-[10:27:16] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
-[10:27:16] [Server thread/INFO]: Preparing spawn area: 100%
-[10:27:16] [Server thread/INFO]: Prepared spawn area in 1 ms
-[10:27:16] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
-[10:27:16] [Server thread/INFO]: Prepared spawn area in 1 ms
-[10:27:16] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
-[10:27:16] [Server thread/INFO]: Prepared spawn area in 1 ms
-[10:27:16] [Server thread/INFO]: Done preparing level "world" (0.238s)
-[10:27:16] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.13.2
-[10:27:16] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 26.3 (777)
-[10:27:16] [Server thread/INFO]: [ViaVersion] The Vanilla protocol of Minecraft 1.20.5-1.21.4 is easily exploitable. If you don't need to support these versions, consider adding them to block-versions in the ViaVersion config: "1.20.5-1.20.6", "1.21-1.21.1", "1.21.2-1.21.3", "1.21.4"
-[10:27:16] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.22+2435-44efcc1
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
-[10:27:16] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
-[10:27:17] [Server thread/INFO]: [WorldGuard] Loading region data...
-[10:27:17] [Server thread/WARN]: Failed to check if server is running Folia, as WorldEdit's Folia support is missing.
-[10:27:17] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v5.9.0
-[10:27:17] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:1v1arena'...
-[10:27:17] [Server thread/INFO]: Prepared spawn area in 2 ms
-[10:27:17] [Server thread/INFO]: [WorldGuard] (1v1Arena) TNT ignition is PERMITTED.
-[10:27:17] [Server thread/INFO]: [WorldGuard] (1v1Arena) Lighters are PERMITTED.
-[10:27:17] [Server thread/INFO]: [WorldGuard] (1v1Arena) Lava fire is PERMITTED.
-[10:27:17] [Server thread/INFO]: [WorldGuard] (1v1Arena) Fire spread is UNRESTRICTED.
-[10:27:17] [Server thread/INFO]: [WorldGuard] Loaded configuration for world '1v1Arena'
-[10:27:17] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:maparena'...
-[10:27:17] [Server thread/INFO]: Prepared spawn area in 2 ms
-[10:27:17] [Server thread/INFO]: [WorldGuard] (MapArena) TNT ignition is PERMITTED.
-[10:27:17] [Server thread/INFO]: [WorldGuard] (MapArena) Lighters are PERMITTED.
-[10:27:17] [Server thread/INFO]: [WorldGuard] (MapArena) Lava fire is PERMITTED.
-[10:27:17] [Server thread/INFO]: [WorldGuard] (MapArena) Fire spread is UNRESTRICTED.
-[10:27:17] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'MapArena'
-[10:27:17] [Server thread/INFO]: [Multiverse-Core] API service loaded!
-[10:27:17] [Server thread/INFO]: [Multiverse-Core] Version 5.9.0 (API v5.9) Enabled - By dumptruckman, Rigby, fernferret, lithium3141, main--, benwoo1110 and Zax71
-[10:27:17] [Server thread/INFO]: [Multiverse-Core] Loving Multiverse-Core? Please consider supporting the project with a small donation: https://github.com/sponsors/Multiverse
-[10:27:17] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.12.2-SNAPSHOT
-[10:27:18] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.13.2
-[10:27:18] [Server thread/INFO]: [MythicMobs] Enabling MythicMobs v5.14.0-SNAPSHOT-local
-[10:27:18] [Server thread/INFO]: [MythicMobs] Loading MythicMobs for Paper (MC: 26.3.0)...
-[10:27:18] [Server thread/INFO]: [MythicMobs] The server is running Paper; enabled Paper exclusive functionality
-[10:27:18] [Server thread/INFO]: [MythicMobs] Mythic WorldGuard Support has been enabled!
-[10:27:19] [Server thread/INFO]: [MythicMobs] Loading Packs...
-[10:27:19] [Server thread/INFO]: [MythicMobs] Loading Items...
-[10:27:19] [Server thread/INFO]: [MythicMobs] Loading Item Groups...
-[10:27:19] [Server thread/INFO]: [MythicMobs] All items loaded after 29ms!
-[10:27:19] [Server thread/INFO]: [MythicMobs] Loading Skills...
-[10:27:19] [Server thread/INFO]: [MythicMobs] Loading Drop Tables...
-[10:27:19] [Server thread/INFO]: [MythicMobs] Loading Random Spawns...
-[10:27:19] [Server thread/INFO]: [MythicMobs] Loading Spawn Blocks...
-[10:27:19] [Server thread/INFO]: [MythicMobs] Second passes loaded after 8ms!
-[10:27:19] [Server thread/INFO]: [MythicMobs] ✓ Loaded 8 mobs.
-[10:27:19] [Server thread/INFO]: [MythicMobs] ✓ Loaded 3 vanilla mob overrides.
-[10:27:19] [Server thread/INFO]: [MythicMobs] ✓ Loaded 0 mob stacks.
-[10:27:19] [Server thread/INFO]: [MythicMobs] ✓ Loaded 3 skills.
-[10:27:19] [Server thread/INFO]: [MythicMobs] ✓ Loaded 0 random spawns.
-[10:27:19] [Server thread/INFO]: [MythicMobs] ✓ Loaded 3 mythic items.
-[10:27:19] [Server thread/INFO]: [MythicMobs] ✓ Loaded 2 drop tables.
-[10:27:19] [Server thread/INFO]: [MythicMobs] ✓ Loaded 0 mob spawners.
-[10:27:19] [Server thread/INFO]: [MythicMobs] MythicMobs configuration file loaded successfully.
-[10:27:19] [Server thread/INFO]: [MythicMobs] Loaded 0 camera path(s).
-[10:27:19] [Server thread/INFO]: [MythicMobs] Started up bStats Metrics
-[10:27:19] [Server thread/INFO]: [MythicMobs] ✓ MythicMobs v5.14.0 ( build local ) has been successfully loaded!
-[10:27:19] [Server thread/INFO]: [packetevents] Enabling packetevents v2.15.1
-[10:27:19] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
-[10:27:19] [Server thread/INFO]: [Essentials] Enabling Essentials v2.22.0
-[10:27:19] [packetevents-update-check-thread/INFO]: [packetevents] You are running the latest release: 2.15.1
-[10:27:20] [Server thread/ERROR]: [Essentials] You are running an unsupported server version!
-[10:27:20] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
-[10:27:20] [Server thread/INFO]: [Essentials] No kits found to migrate.
-[10:27:20] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
-[10:27:20] [Server thread/INFO]: [Essentials] No provider found for BiomeKeyProvider, but it is nullable
-[10:27:20] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected Paper 1.13+ Tile Entity Provider as the provider for TileEntityProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
-[10:27:20] [Server thread/INFO]: [Essentials] Loaded 46312 items from items.json.
-[10:27:20] [Server thread/INFO]: [Essentials] Using locale es_ES
-[10:27:20] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
-[10:27:20] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
-[10:27:20] [Server thread/WARN]: [Essentials] Detected supported permissions plugin LuckPerms without Vault installed.
-[10:27:20] [Server thread/WARN]: [Essentials] Features such as chat prefixes/suffixes and group-related functionality will not work until you install Vault.
-[10:27:20] [Server thread/INFO]: [Essentials] Using superperms-based permissions.
-[10:27:20] [Server thread/INFO]: [voicechat] Enabling voicechat v2.6.25
-[10:27:20] [Server thread/INFO]: [voicechat] Initializing compatibility for version 26.3.build.277-stable
-[10:27:20] [Server thread/INFO]: [voicechat] Compatibility version 20
-[10:27:20] [Server thread/INFO]: [voicechat] Successfully initialized commodore command completion
-[10:27:20] [Server thread/INFO]: [voicechat] Successfully added ViaVersion mappings
-[10:27:20] [Server thread/INFO]: [ToolStats] Enabling ToolStats v2.0.8-fix
-[10:27:20] [Server thread/INFO]: [ToolStats] hyperlib has been setup. Considering donating if you like my work!
-[10:27:20] [Server thread/INFO]: [ToolStats] https://www.patreon.com/c/hyperdefined
-[10:27:20] [Server thread/INFO]: [ToolStats] https://buymeacoffee.com/hyperdefined
-[10:27:20] [Server thread/INFO]: [ToolStats] https://docs.hyper.lol/plugins/
-[10:27:20] [Server thread/INFO]: [SimpleScore] Enabling SimpleScore v4.4.1
-[10:27:20] [Server thread/INFO]: [SimplePets] Enabling SimplePets vR5-B321
-[10:27:20] [Server thread/INFO]: [SimplePets] Plugin is on a server that is using Mojang Mappings
-[10:27:20] [Server thread/INFO]: [SimplePets Warning]  *** This version is still under development any issues found please report
-[10:27:20] [Server thread/INFO]: [SimplePets Warning]  *** On the Github: https://tiny.bsdevelopment.org/pet-issues
-[10:27:20] [Server thread/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
-[10:27:21] [Server thread/INFO]: [SimplePets Debug] Initializing Menu Items...
-[10:27:21] [Server thread/INFO]: [SimplePets Debug] Loading Customizable Item Files...
-[10:27:21] [Server thread/INFO]: [SimplePets Debug] Files have been loaded.
-[10:27:21] [Server thread/INFO]: [SimplePets Critical Error] Your server is using WorldGuard and the 'mobs.block-plugin-spawning' is set to true
-[10:27:21] [Server thread/INFO]: [SimplePets Critical Error] This causes issues with the plugin not being able to spawn pets
-[10:27:21] [Server thread/INFO]: [SimplePets Critical Error] Please set this to 'false' in the WorldGuard config so pets can spawn
-[10:27:21] [Server thread/INFO]: [serverFest] Enabling serverFest v1.1.1
-[10:27:21] [Server thread/INFO]: [serverFest] config.yml has been loaded
-[10:27:21] [Server thread/INFO]: Loading 0 persistent chunks for level 'serverfest:fest_world'...
-[10:27:21] [Server thread/INFO]: Prepared spawn area in 1 ms
-[10:27:21] [Server thread/INFO]: [WorldGuard] (serverfest_fest_world) TNT ignition is PERMITTED.
-[10:27:21] [Server thread/INFO]: [WorldGuard] (serverfest_fest_world) Lighters are PERMITTED.
-[10:27:21] [Server thread/INFO]: [WorldGuard] (serverfest_fest_world) Lava fire is PERMITTED.
-[10:27:21] [Server thread/INFO]: [WorldGuard] (serverfest_fest_world) Fire spread is UNRESTRICTED.
-[10:27:21] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'serverfest_fest_world'
-[10:27:21] [Server thread/INFO]: [serverFest] Scheduled fests have been loaded
-[10:27:21] [Server thread/INFO]: [RPEngine] Enabling RPEngine v0.3.12
-[10:27:21] [Server thread/INFO]: [RPEngine] Geyser detected - Bedrock pack pushes enabled
-[10:27:21] [Folia Async Scheduler Thread #5/INFO]: [serverFest] [UpdateChecker] Plugin is up to date (1.1.1)
-[10:27:21] [Folia Async Scheduler Thread #4/INFO]: [ToolStats] Plugin has been verified!
-[10:27:21] [Folia Async Scheduler Thread #4/INFO]: [ToolStats] Awrff! You are running the latest version (2.0.8-fix).
-[10:27:21] [Server thread/INFO]:  
-[10:27:21] [Server thread/INFO]: ▌ RP Engine 0.3.12 · Custom items, models, emotes and screens from a folder of YAML.
-[10:27:21] [Server thread/INFO]: ▌ Discord  https://resourcepack.ai/discord
-[10:27:21] [Server thread/INFO]: ▌ Docs     https://resourcepack.ai/docs/rp-engine
-[10:27:21] [Server thread/INFO]: ▌ Studio   https://studio.resourcepack.ai
-[10:27:21] [Server thread/INFO]: │ 
-[10:27:21] [Server thread/INFO]: │ ✓ Minecraft  26.3
-[10:27:21] [Server thread/INFO]: │ ✓ Hosting    Uploaded to https://packs.resourcepack.ai (host.mode: upload)
-[10:27:21] [Server thread/INFO]: │ ✓ Content    0 packs, 0 definitions, 0 bundles built, 0 recipes, 3 emote rigs (a pack of their own, stacked on top)
-[10:27:21] [Server thread/INFO]: │ ✓ Hooks      Geyser, WorldGuard, MythicMobs
-[10:27:21] [Server thread/INFO]: │ Ready in 600 ms
-[10:27:21] [Server thread/INFO]:  
-[10:27:21] [Server thread/INFO]: [PluginPortal] Enabling PluginPortal v3.8.7
-[10:27:21] [Server thread/INFO]: [PluginPortal] Premium features are locked until a valid Plugin Portal key is configured.
-[10:27:22] [Server thread/INFO]: [PluginPortal] No API key found in config - authenticated API requests not enabled
-[10:27:22] [Server thread/INFO]: [PluginPortal] Use '/pp key set <key>' to add authentication
-[10:27:22] [Server thread/INFO]: [PluginPortal] SYSTEM LOAD_PLUGINS Loaded 0 plugins from adapter cache
-[10:27:22] [Server thread/INFO]: [Pewpew] Enabling Pewpew v26.1.5
-[10:27:22] [Server thread/INFO]: [Pewpew] Registered command: Pewpew
-[10:27:22] [Server thread/INFO]: [Pewpew] - Registered aliases: pp
-[10:27:22] [Server thread/INFO]: [Pewpew] Registered command: dummy
-[10:27:23] [Server thread/INFO]: [Pewpew] Loaded 29 gun(s), 6 throwable(s), 11 attachment(s), 0 magazine(s) from items/
-[10:27:23] [Server thread/INFO]: [HungerGames] Enabling HungerGames v1.9.1
-[10:27:23] [Server thread/INFO]: 
+[10:40:11] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4.1+1-LTS; Eclipse Adoptium Temurin-25.0.4.1+1) on Windows 11 10.0 (amd64)
+[10:40:11] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-277-ver/26.3@1f0289c (2026-12-12T21:58:22Z) for Minecraft 26.3
+[10:40:11] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[10:40:12] [ServerMain/INFO]: [PluginInitializerManager] Initialized 29 plugins
+[10:40:12] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (3):
+ - FancyNpcs (2.13.0), HardPlus (3.1.0+26.3), ToolStats (2.0.8-fix)
+[10:40:12] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (26):
+ - AstroPowers (1.2.4), CombatGunSSS (2.4.2), Economy (1.3.0), EnhancedSurvival (1.3.0), Essentials (2.22.0), EssentialsAntiBuild (2.22.0), EssentialsChat (2.22.0), ExtendHopper (1.7.75), FastAsyncWorldEdit (2.16.4-SNAPSHOT+00ff928), Geyser-Spigot (2.12.2-SNAPSHOT), GrimAC (2.3.75-509db82), HungerGames (1.9.1), LuckPerms (5.5.95), Multiverse-Core (5.9.0), MythicMobs (5.14.0-SNAPSHOT-local), PluginPortal (3.8.7), ProtocolLib (5.4.0), RPEngine (0.3.12), SimplePets (R5-B321), SimpleScore (4.4.1), SkinsRestorer (15.12.7), ViaBackwards (5.13.2), ViaVersion (5.13.2), WorldGuard (7.0.22+2435-44efcc1), packetevents (2.15.1), voicechat (2.6.25)
+[10:40:15] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[10:40:15] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[10:40:15] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 402.1ms
+[10:40:17] [Worker-Main-3/INFO]: Loaded 1866 advancements
+[10:40:17] [Server thread/INFO]: Starting minecraft server version 26.3
+[10:40:17] [Server thread/INFO]: Loading properties
+[10:40:17] [Server thread/INFO]: This server is running Paper version 26.3-277-ver/26.3@1f0289c (2026-12-12T21:58:22Z) (Implementing API version 26.3.build.277-stable)
+[10:40:17] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[10:40:17] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[10:40:17] [Server thread/INFO]: Using 4 threads for Netty based IO
+[10:40:17] [Server thread/INFO]: [MoonriseCommon] Paper is using 3 worker threads, 1 I/O threads
+[10:40:17] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (performance test)
+[10:40:17] [Server thread/INFO]: Default game type: SURVIVAL
+[10:40:17] [Server thread/INFO]: Generating keypair
+[10:40:17] [Server thread/INFO]: Starting Minecraft server on *:25565
+[10:40:17] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[10:40:17] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loading 4 libraries... please wait
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-api\4.16.0\adventure-api-4.16.0.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-key\4.16.0\adventure-key-4.16.0.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\examination-api\1.3.0\examination-api-1.3.0.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\examination-string\1.3.0\examination-string-1.3.0.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\org\jetbrains\annotations\24.1.0\annotations-24.1.0.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-platform-bukkit\4.3.2\adventure-platform-bukkit-4.3.2.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-platform-api\4.3.2\adventure-platform-api-4.3.2.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-serializer-bungeecord\4.3.2\adventure-text-serializer-bungeecord-4.3.2.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-serializer-legacy\4.13.1\adventure-text-serializer-legacy-4.13.1.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-nbt\4.13.1\adventure-nbt-4.13.1.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-serializer-gson-legacy-impl\4.13.1\adventure-text-serializer-gson-legacy-impl-4.13.1.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-platform-facet\4.3.2\adventure-platform-facet-4.3.2.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-platform-viaversion\4.3.2\adventure-platform-viaversion-4.3.2.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-minimessage\4.16.0\adventure-text-minimessage-4.16.0.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-serializer-gson\4.16.0\adventure-text-serializer-gson-4.16.0.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\adventure-text-serializer-json\4.16.0\adventure-text-serializer-json-4.16.0.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\net\kyori\option\1.0.0\option-1.0.0.jar
+[10:40:18] [Server thread/INFO]: [SpigotLibraryLoader] [MythicMobs] Loaded library C:\Users\ivanm\IdeaProjects\minecraft\libraries\com\google\code\gson\gson\2.8.0\gson-2.8.0.jar
+[10:40:18] [Server thread/INFO]: [FastAsyncWorldEdit] Loading server plugin FastAsyncWorldEdit v2.16.4-SNAPSHOT+00ff928
+[10:40:19] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@81a036]
+[10:40:19] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.13.2
+[10:40:19] [Server thread/INFO]: [ViaVersion] ViaVersion 5.13.2 is now loaded. Registering protocol transformers and injecting...
+[10:40:19] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[10:40:19] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[10:40:19] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.22+2435-44efcc1
+[10:40:19] [Server thread/INFO]: [CoreLogging] Loading server plugin Multiverse-Core v5.9.0
+[10:40:19] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.12.2-SNAPSHOT
+[10:40:20] [Server thread/INFO]: [Geyser-Spigot] Cargando extensiones...
+[10:40:20] [Server thread/INFO]: [Geyser-Spigot] Cargadas 0 extensión(es)
+[10:40:20] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.4.0
+[10:40:20] [Server thread/WARN]: [ProtocolLib] Version (MC: 26.3.0) has not yet been tested! Proceed with caution.
+[10:40:20] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.13.2
+[10:40:20] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.95
+[10:40:20] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[10:40:20] [Server thread/INFO]: [MythicMobs] Loading server plugin MythicMobs v5.14.0-SNAPSHOT-local
+[10:40:20] [Server thread/INFO]: [LumineUtils] (io.lumine.mythic.bukkit.utils.) is bound to plugin MythicMobs - io.lumine.mythic.bukkit.MythicBukkit
+[10:40:20] [Server thread/INFO]: [MythicMobs] §x§f§f§0§0§0§0M§x§f§f§6§d§0§0y§x§f§f§d§a§0§0t§x§b§6§f§f§0§0h§x§4§8§f§f§0§0i§x§0§0§f§f§2§4c§x§0§0§f§f§9§1 §x§0§0§f§f§f§fL§x§0§0§9§1§f§fo§x§0§0§2§4§f§fa§x§4§8§0§0§f§fd§x§b§6§0§0§f§fe§x§f§f§0§0§d§ad§x§f§f§0§0§6§d!
+[10:40:20] [Server thread/INFO]: [packetevents] Loading server plugin packetevents v2.15.1
+[10:40:20] [Server thread/INFO]: [packetevents] Loading packetevents...
+[10:40:21] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_4/24...
+[10:40:21] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_4/24 in 259.4312ms
+[10:40:22] [Server thread/INFO]: [packetevents] Loaded packetevents v2.15.1
+[10:40:22] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.22.0
+[10:40:22] [Server thread/INFO]: [voicechat] Loading server plugin voicechat v2.6.25
+[10:40:22] [Server thread/INFO]: [ToolStats] Loading server plugin ToolStats v2.0.8-fix
+[10:40:22] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.7
+[10:40:22] [Server thread/INFO]: [SimpleScore] Loading server plugin SimpleScore v4.4.1
+[10:40:22] [Server thread/INFO]: [SimplePets] Loading server plugin SimplePets vR5-B321
+[10:40:22] [Server thread/INFO]: [RPEngine] Loading server plugin RPEngine v0.3.12
+[10:40:22] [Server thread/INFO]: [PluginPortal] Loading server plugin PluginPortal v3.8.7
+[10:40:22] [Server thread/INFO]: [HungerGames] Loading server plugin HungerGames v1.9.1
+[10:40:22] [Server thread/INFO]: [HardPlus] Loading server plugin HardPlus v3.1.0+26.3
+[10:40:22] [Server thread/INFO]: [GrimAC] Loading server plugin GrimAC v2.3.75-509db82
+[10:40:22] [Server thread/INFO]: [GrimAC] Loading PacketEvents...
+[10:40:22] [Server thread/INFO]: [packetevents] Loading packetevents...
+[10:40:23] [Server thread/INFO]: [packetevents] Loading block mappings for V_26_4/24...
+[10:40:23] [Server thread/INFO]: [packetevents] Finished loading block mappings for V_26_4/24 in 265.9593ms
+[10:40:23] [Server thread/INFO]: [packetevents] Loaded packetevents v2.15.2+fd38b82-SNAPSHOT for GrimAC
+[10:40:23] [pool-18-thread-1/INFO]: [packetevents] Loading block mappings for V_26_3/23...
+[10:40:23] [Server thread/INFO]: [FancyNpcs] Loading server plugin FancyNpcs v2.13.0
+[10:40:23] [Server thread/INFO]: [ExtendHopper] Loading server plugin ExtendHopper v1.7.75
+[10:40:23] [Server thread/INFO]: [EssentialsChat] Loading server plugin EssentialsChat v2.22.0
+[10:40:23] [Server thread/INFO]: [EssentialsAntiBuild] Loading server plugin EssentialsAntiBuild v2.22.0
+[10:40:23] [Server thread/INFO]: [EnhancedSurvival] Loading server plugin EnhancedSurvival v1.3.0
+[10:40:23] [Server thread/INFO]: [Economy] Loading server plugin Economy v1.3.0
+[10:40:23] [Server thread/INFO]: [CombatGunSSS] Loading server plugin CombatGunSSS v2.4.2
+[10:40:23] [Server thread/INFO]: [AstroPowers] Loading server plugin AstroPowers v1.2.4
+[10:40:23] [Server thread/INFO]: [FastAsyncWorldEdit] Enabling FastAsyncWorldEdit v2.16.4-SNAPSHOT+00ff928
+[10:40:23] [Server thread/INFO]: [com.fastasyncworldedit.core.Fawe] LZ4 Compression Binding loaded successfully
+[10:40:23] [Server thread/INFO]: [com.fastasyncworldedit.core.Fawe] ZSTD Compression Binding loaded successfully
+[10:40:23] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[10:40:23] [pool-18-thread-1/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 205.4711ms
+[10:40:23] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[10:40:24] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.fawe.v26_3.PaperweightFaweAdapter as the Bukkit adapter
+[10:40:24] [Server thread/WARN]: [com.fastasyncworldedit.core.util.UpdateNotification] You are using a snapshot or a custom version of FAWE. This is not an official build distributed via https://ci.athion.net/job/FastAsyncWorldEdit/
+[10:40:24] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.4.0
+[10:40:24] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.95
+[10:40:24] [Server thread/INFO]:         __    
+[10:40:24] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.95
+[10:40:24] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[10:40:24] [Server thread/INFO]: 
+[10:40:24] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[10:40:25] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[10:40:25] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[10:40:25] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 737ms)
+[10:40:25] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.7
+[10:40:25] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.3.0.
+[10:40:25] [Server thread/INFO]: [SkinsRestorer] Using paper join listener!
+[10:40:25] [Server thread/INFO]: Preparing level "world"
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |-------------------|
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |  Standalone Mode  |
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.12.7
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: 14fdec7
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     This is the latest version!
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
+[10:40:26] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
+[10:40:26] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[10:40:26] [Server thread/INFO]: Preparing spawn area: 100%
+[10:40:26] [Server thread/INFO]: Prepared spawn area in 2 ms
+[10:40:26] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[10:40:26] [Server thread/INFO]: Prepared spawn area in 1 ms
+[10:40:26] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[10:40:26] [Server thread/INFO]: Prepared spawn area in 1 ms
+[10:40:26] [Server thread/INFO]: Done preparing level "world" (0.264s)
+[10:40:26] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.13.2
+[10:40:26] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 26.3 (777)
+[10:40:26] [Server thread/INFO]: [ViaVersion] The Vanilla protocol of Minecraft 1.20.5-1.21.4 is easily exploitable. If you don't need to support these versions, consider adding them to block-versions in the ViaVersion config: "1.20.5-1.20.6", "1.21-1.21.1", "1.21.2-1.21.3", "1.21.4"
+[10:40:26] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.22+2435-44efcc1
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[10:40:26] [Server thread/INFO]: [WorldGuard] Loading region data...
+[10:40:26] [Server thread/WARN]: Failed to check if server is running Folia, as WorldEdit's Folia support is missing.
+[10:40:26] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v5.9.0
+[10:40:26] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:1v1arena'...
+[10:40:26] [Server thread/INFO]: Prepared spawn area in 1 ms
+[10:40:26] [Server thread/INFO]: [WorldGuard] (1v1Arena) TNT ignition is PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (1v1Arena) Lighters are PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (1v1Arena) Lava fire is PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (1v1Arena) Fire spread is UNRESTRICTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] Loaded configuration for world '1v1Arena'
+[10:40:26] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:maparena'...
+[10:40:26] [Server thread/INFO]: Prepared spawn area in 1 ms
+[10:40:26] [Server thread/INFO]: [WorldGuard] (MapArena) TNT ignition is PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (MapArena) Lighters are PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (MapArena) Lava fire is PERMITTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] (MapArena) Fire spread is UNRESTRICTED.
+[10:40:26] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'MapArena'
+[10:40:27] [Server thread/INFO]: [Multiverse-Core] API service loaded!
+[10:40:27] [Server thread/INFO]: [Multiverse-Core] Version 5.9.0 (API v5.9) Enabled - By dumptruckman, Rigby, fernferret, lithium3141, main--, benwoo1110 and Zax71
+[10:40:27] [Server thread/INFO]: [Multiverse-Core] Loving Multiverse-Core? Please consider supporting the project with a small donation: https://github.com/sponsors/Multiverse
+[10:40:27] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.12.2-SNAPSHOT
+[10:40:27] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.13.2
+[10:40:27] [Server thread/INFO]: [MythicMobs] Enabling MythicMobs v5.14.0-SNAPSHOT-local
+[10:40:28] [Server thread/INFO]: [MythicMobs] Loading MythicMobs for Paper (MC: 26.3.0)...
+[10:40:28] [Server thread/INFO]: [MythicMobs] The server is running Paper; enabled Paper exclusive functionality
+[10:40:28] [Server thread/INFO]: [MythicMobs] Mythic WorldGuard Support has been enabled!
+[10:40:28] [Server thread/INFO]: [MythicMobs] Loading Packs...
+[10:40:28] [Server thread/INFO]: [MythicMobs] Loading Items...
+[10:40:28] [Server thread/INFO]: [MythicMobs] Loading Item Groups...
+[10:40:28] [Server thread/INFO]: [MythicMobs] All items loaded after 30ms!
+[10:40:28] [Server thread/INFO]: [MythicMobs] Loading Skills...
+[10:40:29] [Server thread/INFO]: [MythicMobs] Loading Drop Tables...
+[10:40:29] [Server thread/INFO]: [MythicMobs] Loading Random Spawns...
+[10:40:29] [Server thread/INFO]: [MythicMobs] Loading Spawn Blocks...
+[10:40:29] [Server thread/INFO]: [MythicMobs] Second passes loaded after 7ms!
+[10:40:29] [Server thread/INFO]: [MythicMobs] ✓ Loaded 8 mobs.
+[10:40:29] [Server thread/INFO]: [MythicMobs] ✓ Loaded 3 vanilla mob overrides.
+[10:40:29] [Server thread/INFO]: [MythicMobs] ✓ Loaded 0 mob stacks.
+[10:40:29] [Server thread/INFO]: [MythicMobs] ✓ Loaded 3 skills.
+[10:40:29] [Server thread/INFO]: [MythicMobs] ✓ Loaded 0 random spawns.
+[10:40:29] [Server thread/INFO]: [MythicMobs] ✓ Loaded 3 mythic items.
+[10:40:29] [Server thread/INFO]: [MythicMobs] ✓ Loaded 2 drop tables.
+[10:40:29] [Server thread/INFO]: [MythicMobs] ✓ Loaded 0 mob spawners.
+[10:40:29] [Server thread/INFO]: [MythicMobs] MythicMobs configuration file loaded successfully.
+[10:40:29] [Server thread/INFO]: [MythicMobs] Loaded 0 camera path(s).
+[10:40:29] [Server thread/INFO]: [MythicMobs] Started up bStats Metrics
+[10:40:29] [Server thread/INFO]: [MythicMobs] ✓ MythicMobs v5.14.0 ( build local ) has been successfully loaded!
+[10:40:29] [Server thread/INFO]: [packetevents] Enabling packetevents v2.15.1
+[10:40:29] [packetevents-update-check-thread/INFO]: [packetevents] Checking for updates, please wait...
+[10:40:29] [Server thread/INFO]: [Essentials] Enabling Essentials v2.22.0
+[10:40:29] [packetevents-update-check-thread/INFO]: [packetevents] You are running the latest release: 2.15.1
+[10:40:29] [Server thread/ERROR]: [Essentials] You are running an unsupported server version!
+[10:40:29] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[10:40:29] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[10:40:29] [Server thread/INFO]: [Essentials] No provider found for BiomeKeyProvider, but it is nullable
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected Paper 1.13+ Tile Entity Provider as the provider for TileEntityProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[10:40:29] [Server thread/INFO]: [Essentials] Loaded 46312 items from items.json.
+[10:40:29] [Server thread/INFO]: [Essentials] Using locale es_ES
+[10:40:29] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[10:40:29] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[10:40:29] [Server thread/WARN]: [Essentials] Detected supported permissions plugin LuckPerms without Vault installed.
+[10:40:29] [Server thread/WARN]: [Essentials] Features such as chat prefixes/suffixes and group-related functionality will not work until you install Vault.
+[10:40:29] [Server thread/INFO]: [Essentials] Using superperms-based permissions.
+[10:40:29] [Server thread/INFO]: [voicechat] Enabling voicechat v2.6.25
+[10:40:29] [Server thread/INFO]: [voicechat] Initializing compatibility for version 26.3.build.277-stable
+[10:40:29] [Server thread/INFO]: [voicechat] Compatibility version 20
+[10:40:29] [Server thread/INFO]: [voicechat] Successfully initialized commodore command completion
+[10:40:29] [Server thread/INFO]: [voicechat] Successfully added ViaVersion mappings
+[10:40:29] [Server thread/INFO]: [ToolStats] Enabling ToolStats v2.0.8-fix
+[10:40:29] [Server thread/INFO]: [ToolStats] hyperlib has been setup. Considering donating if you like my work!
+[10:40:29] [Server thread/INFO]: [ToolStats] https://www.patreon.com/c/hyperdefined
+[10:40:29] [Server thread/INFO]: [ToolStats] https://buymeacoffee.com/hyperdefined
+[10:40:29] [Server thread/INFO]: [ToolStats] https://docs.hyper.lol/plugins/
+[10:40:29] [Server thread/INFO]: [SimpleScore] Enabling SimpleScore v4.4.1
+[10:40:29] [Server thread/INFO]: [SimplePets] Enabling SimplePets vR5-B321
+[10:40:29] [Server thread/INFO]: [SimplePets] Plugin is on a server that is using Mojang Mappings
+[10:40:29] [Server thread/INFO]: [SimplePets Warning]  *** This version is still under development any issues found please report
+[10:40:29] [Server thread/INFO]: [SimplePets Warning]  *** On the Github: https://tiny.bsdevelopment.org/pet-issues
+[10:40:29] [Server thread/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[10:40:30] [Server thread/INFO]: [SimplePets Debug] Initializing Menu Items...
+[10:40:30] [Server thread/INFO]: [SimplePets Debug] Loading Customizable Item Files...
+[10:40:30] [Server thread/INFO]: [SimplePets Debug] Files have been loaded.
+[10:40:30] [Server thread/INFO]: [SimplePets Critical Error] Your server is using WorldGuard and the 'mobs.block-plugin-spawning' is set to true
+[10:40:30] [Server thread/INFO]: [SimplePets Critical Error] This causes issues with the plugin not being able to spawn pets
+[10:40:30] [Server thread/INFO]: [SimplePets Critical Error] Please set this to 'false' in the WorldGuard config so pets can spawn
+[10:40:30] [Server thread/INFO]: [RPEngine] Enabling RPEngine v0.3.12
+[10:40:30] [Server thread/INFO]: [RPEngine] Geyser detected - Bedrock pack pushes enabled
+[10:40:31] [Server thread/INFO]:  
+[10:40:31] [Server thread/INFO]: ▌ RP Engine 0.3.12 · Custom items, models, emotes and screens from a folder of YAML.
+[10:40:31] [Server thread/INFO]: ▌ Discord  https://resourcepack.ai/discord
+[10:40:31] [Server thread/INFO]: ▌ Docs     https://resourcepack.ai/docs/rp-engine
+[10:40:31] [Server thread/INFO]: ▌ Studio   https://studio.resourcepack.ai
+[10:40:31] [Server thread/INFO]: │ 
+[10:40:31] [Server thread/INFO]: │ ✓ Minecraft  26.3
+[10:40:31] [Server thread/INFO]: │ ✓ Hosting    Uploaded to https://packs.resourcepack.ai (host.mode: upload)
+[10:40:31] [Server thread/INFO]: │ ✓ Content    0 packs, 0 definitions, 0 bundles built, 0 recipes, 3 emote rigs (a pack of their own, stacked on top)
+[10:40:31] [Server thread/INFO]: │ ✓ Hooks      Geyser, WorldGuard, MythicMobs
+[10:40:31] [Server thread/INFO]: │ Ready in 535 ms
+[10:40:31] [Server thread/INFO]:  
+[10:40:31] [Server thread/INFO]: [PluginPortal] Enabling PluginPortal v3.8.7
+[10:40:31] [Server thread/INFO]: [PluginPortal] Premium features are locked until a valid Plugin Portal key is configured.
+[10:40:31] [Folia Async Scheduler Thread #4/INFO]: [ToolStats] Plugin has been verified!
+[10:40:31] [Folia Async Scheduler Thread #4/INFO]: [ToolStats] Awrff! You are running the latest version (2.0.8-fix).
+[10:40:31] [Server thread/INFO]: [PluginPortal] No API key found in config - authenticated API requests not enabled
+[10:40:31] [Server thread/INFO]: [PluginPortal] Use '/pp key set <key>' to add authentication
+[10:40:32] [Server thread/INFO]: [PluginPortal] SYSTEM LOAD_PLUGINS Loaded 0 plugins from adapter cache
+[10:40:32] [Server thread/INFO]: [HungerGames] Enabling HungerGames v1.9.1
+[10:40:32] [Server thread/INFO]: 
 
 
  ██░ ██  █    ██  ███▄    █   ▄████ ▓█████  ██▀███    ▄████  ▄▄▄       ███▄ ▄███▓▓█████   ██████ 
@@ -324,552 +296,408 @@
  ░  ░  ░   ░              ░       ░    ░  ░   ░           ░       ░  ░       ░      ░  ░      ░  
                                                                                                  
 
-[10:27:23] [Server thread/WARN]: [HungerGames] You are not running the latest version of HungerGames! 
-[10:27:23] [Server thread/WARN]: [HungerGames] Please update your plugin to the latest version 1.9.0 for the best experience and bug fixes.
-[10:27:23] [Server thread/WARN]: [HungerGames] https://modrinth.com/plugin/hungergames/versions#all-versions
-[10:27:23] [Server thread/INFO]: [GrimAC] Enabling GrimAC v2.3.75-509db82
-[10:27:23] [Server thread/INFO]: [GrimAC] Registering packets...
-[10:27:23] [Server thread/INFO]: [GrimAC] Registering tick schedulers...
-[10:27:23] [ForkJoinPool.commonPool-worker-5/INFO]: [Pewpew] Pewpew is up to date (26.1.5).
-[10:27:23] [Server thread/INFO]: [grim-datastore] [grim-datastore] SQLite engine 3.49.1 — using modern dialect
-[10:27:23] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_violations (violations): 0 migration(s)
-[10:27:23] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_checks (checks): 0 migration(s)
-[10:27:23] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:verbose_schemas (verbose_schemas): 0 migration(s)
-[10:27:23] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_sessions (sessions): 0 migration(s)
-[10:27:23] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_players (players): 0 migration(s)
-[10:27:23] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_settings (settings): 0 migration(s)
-[10:27:23] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:server_startups (server_startups): 0 migration(s)
-[10:27:23] [Server thread/INFO]: [grim-datastore] [grim-datastore] storage initialized: 1 backend(s), 7 route(s) installed
-[10:27:23] [Server thread/INFO]: [grim-datastore] [grim-datastore] storage startup claimed: serverName='ChangeMe' instanceId=fe90993f-0f32-45fd-8c73-141c39e60a14 startupId=80f61057-6e48-47ab-af8c-b9fa229bfe43 fence=a5a4a86b-f3ea-4957-967f-413a49d75784.
-[10:27:23] [Server thread/INFO]: [grim-datastore] [grim-datastore] History retention is configured but disabled; set database.retention.enabled: true to delete sessions older than 90 days and violations older than 365 days
-[10:27:23] [Server thread/WARN]: [GrimAC] GrimAC has detected that you have installed ViaBackwards on a 1.21.2+ server.
-[10:27:23] [Server thread/WARN]: [GrimAC] This setup is currently unsupported and you will experience issues with older clients using vehicles.
-[10:27:23] [Server thread/INFO]: [GrimAC] LuckPerms detected
-[10:27:23] [Server thread/INFO]: [FreeCarts] Enabling FreeCarts v2.0.2
-[10:27:23] [Server thread/INFO]: [FreeCarts] Loaded language: en_us
-[10:27:23] [Server thread/INFO]: [FreeCarts] Server version: 26.3
-[10:27:23] [Server thread/INFO]: [FreeCarts] NMS Version: craftbukkit
-[10:27:23] [Server thread/INFO]: [FreeCarts] PlayerProfile API: Available
-[10:27:23] [Server thread/INFO]: [FreeCarts] Display models supported — full fuel station visuals enabled.
-[10:27:23] [Server thread/INFO]: [FreeCarts] Loaded 0 persistent map IDs
-[10:27:23] [Server thread/INFO]: [FreeCarts] Loaded 0 player depot(s) and 0 server depot(s) into memory
-[10:27:23] [Server thread/INFO]: [FreeCarts] Using local YAML storage.
-[10:27:23] [Server thread/INFO]: [FreeCarts] FreeCarts enabled!
-[10:27:23] [Server thread/INFO]: [FancyNpcs] Enabling FancyNpcs v2.13.0
-[10:27:23] [Server thread/WARN]: [org.mineskin.MineSkinClient] Creating MineSkinClient without API key - Please get an API key from https://account.mineskin.org/keys
-[10:27:23] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Cloud commands have been registered.
-[10:27:23] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs (2.13.0) has been enabled.
-[10:27:23] [Server thread/INFO]: [ExtendHopper] Enabling ExtendHopper v1.7.75
-[10:27:23] [Server thread/WARN]: [ExtendHopper] No custom filters found in the configuration.
-[10:27:23] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat v2.22.0
-[10:27:23] [Server thread/INFO]: [EssentialsChat] Starting Metrics. Opt-out using the global bStats config.
-[10:27:23] [Server thread/INFO]: [EssentialsAntiBuild] Enabling EssentialsAntiBuild v2.22.0
-[10:27:23] [Server thread/INFO]: [EssentialsAntiBuild] Starting Metrics. Opt-out using the global bStats config.
-[10:27:23] [Server thread/INFO]: [Economy] Enabling Economy v1.3.0
-[10:27:24] [Server thread/INFO]: [Economy] Minecraft 26.3: 1721 shop items, 155 priced automatically, 77 not available in this version, 38 sell prices lowered to match recipes
-[10:27:24] [Server thread/INFO]: [Economy] Economy 1.3.0 enabled on Paper 26.3.
-[10:27:24] [Server thread/INFO]: [CombatGunSSS] Enabling CombatGunSSS v2.4.2
-[10:27:24] [Server thread/INFO]: [CombatGunSSS] [LangManager] Loaded 56 messages (lang=en).
-[10:27:24] [Server thread/INFO]: [CombatGunSSS] [LangManager] Loaded 56 messages (lang=en).
-[10:27:24] [Server thread/INFO]: [CombatGunSSS] [StatsManager] SQLite database ready.
-[10:27:24] [Server thread/INFO]: [CombatGunSSS] Loaded 46 weapons (guns + melees).
-[10:27:24] [Server thread/INFO]: [CombatGunSSS] [AttachmentManager] Loaded 5 attachment(s).
-[10:27:24] [Server thread/INFO]: [CombatGunSSS] [ThrowableManager] Loaded 3 throwable(s).
-[10:27:24] [Server thread/WARN]: [CombatGunSSS] [HookManager] Integration hooks failed: me/clip/placeholderapi/expansion/PlaceholderExpansion
-[10:27:24] [Server thread/INFO]: [CombatGunSSS] ════════════════════════════════
-[10:27:24] [Server thread/INFO]: [CombatGunSSS]   CombatGunSSS v2.4.2 enabled!
-[10:27:24] [Server thread/INFO]: [CombatGunSSS]   Weapons     : 46 loaded
-[10:27:24] [Server thread/INFO]: [CombatGunSSS]   Ammo types  : 5
-[10:27:24] [Server thread/INFO]: [CombatGunSSS]   Attachments : 5 loaded
-[10:27:24] [Server thread/INFO]: [CombatGunSSS]   Throwables  : 3 loaded
-[10:27:24] [Server thread/INFO]: [CombatGunSSS]   Lang        : en
-[10:27:24] [Server thread/INFO]: [CombatGunSSS]   Stats DB    : ON (SQLite)
-[10:27:24] [Server thread/INFO]: [CombatGunSSS]   HUD         : ON
-[10:27:24] [Server thread/INFO]: [CombatGunSSS]   Bleeding    : OFF
-[10:27:24] [Server thread/INFO]: [CombatGunSSS]   Shop        : OFF
-[10:27:24] [Server thread/INFO]: [CombatGunSSS]   WGuard      : OFF
-[10:27:24] [Server thread/INFO]: [CombatGunSSS] ════════════════════════════════
-[10:27:24] [Server thread/INFO]: [BlueMap] Enabling BlueMap v5.31
-[10:27:24] [Server thread/INFO]: [BlueMap] Saving all worlds once, to make sure all required world-properties are present...
-[10:27:24] [Server thread/WARN]: A manual (plugin-induced) save has been detected while server is configured to auto-save. This may affect performance.
-[10:27:24] [BlueMap-Load/INFO]: [BlueMap] Loading...
-[10:27:24] [Server thread/INFO]: [AstroPowers] Enabling AstroPowers v1.2.4
-[10:27:24] [Server thread/INFO]: [AstroPowers] Starting recipe registration...
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.flying
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for FLYING with 9 ingredients: [FEATHER, END_CRYSTAL, BREEZE_ROD, PHANTOM_MEMBRANE, MUSIC_DISC_OTHERSIDE, PHANTOM_MEMBRANE, BREEZE_ROD, END_CRYSTAL, FEATHER]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for FLYING with ingredients: [FEATHER, END_CRYSTAL, BREEZE_ROD, PHANTOM_MEMBRANE, MUSIC_DISC_OTHERSIDE, PHANTOM_MEMBRANE, BREEZE_ROD, END_CRYSTAL, FEATHER]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: FEATHER
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_flying
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = FEATHER
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = END_CRYSTAL
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = BREEZE_ROD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = PHANTOM_MEMBRANE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = MUSIC_DISC_OTHERSIDE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = PHANTOM_MEMBRANE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = BREEZE_ROD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = END_CRYSTAL
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = FEATHER
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for FLYING: FEATHER + END_CRYSTAL + BREEZE_ROD + PHANTOM_MEMBRANE + MUSIC_DISC_OTHERSIDE + PHANTOM_MEMBRANE + BREEZE_ROD + END_CRYSTAL + FEATHER
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.strength
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for STRENGTH with 9 ingredients: [GLISTERING_MELON_SLICE, HEART_OF_THE_SEA, GLISTERING_MELON_SLICE, NAUTILUS_SHELL, HEAVY_CORE, NAUTILUS_SHELL, GLISTERING_MELON_SLICE, FIRE_CHARGE, GLISTERING_MELON_SLICE]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for STRENGTH with ingredients: [GLISTERING_MELON_SLICE, HEART_OF_THE_SEA, GLISTERING_MELON_SLICE, NAUTILUS_SHELL, HEAVY_CORE, NAUTILUS_SHELL, GLISTERING_MELON_SLICE, FIRE_CHARGE, GLISTERING_MELON_SLICE]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: IRON_SWORD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_strength
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = GLISTERING_MELON_SLICE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = HEART_OF_THE_SEA
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = GLISTERING_MELON_SLICE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = NAUTILUS_SHELL
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = HEAVY_CORE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = NAUTILUS_SHELL
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = GLISTERING_MELON_SLICE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = FIRE_CHARGE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = GLISTERING_MELON_SLICE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for STRENGTH: GLISTERING_MELON_SLICE + HEART_OF_THE_SEA + GLISTERING_MELON_SLICE + NAUTILUS_SHELL + HEAVY_CORE + NAUTILUS_SHELL + GLISTERING_MELON_SLICE + FIRE_CHARGE + GLISTERING_MELON_SLICE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.speed
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for SPEED with 9 ingredients: [NETHERITE_SCRAP, PRISMARINE_SHARD, NETHERITE_SCRAP, WIND_CHARGE, SPLASH_POTION, WIND_CHARGE, RABBIT_FOOT, BLAZE_ROD, RABBIT_FOOT]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for SPEED with ingredients: [NETHERITE_SCRAP, PRISMARINE_SHARD, NETHERITE_SCRAP, WIND_CHARGE, SPLASH_POTION, WIND_CHARGE, RABBIT_FOOT, BLAZE_ROD, RABBIT_FOOT]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: SUGAR
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_speed
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = NETHERITE_SCRAP
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = PRISMARINE_SHARD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = NETHERITE_SCRAP
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = WIND_CHARGE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = SPLASH_POTION
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = WIND_CHARGE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = RABBIT_FOOT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = BLAZE_ROD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = RABBIT_FOOT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for SPEED: NETHERITE_SCRAP + PRISMARINE_SHARD + NETHERITE_SCRAP + WIND_CHARGE + SPLASH_POTION + WIND_CHARGE + RABBIT_FOOT + BLAZE_ROD + RABBIT_FOOT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.glitch
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for GLITCH with 9 ingredients: [RESIN_BRICK, PITCHER_PLANT, RESIN_BRICK, TNT, OAK_BOAT, TNT, RESIN_BRICK, STICKY_PISTON, RESIN_BRICK]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for GLITCH with ingredients: [RESIN_BRICK, PITCHER_PLANT, RESIN_BRICK, TNT, OAK_BOAT, TNT, RESIN_BRICK, STICKY_PISTON, RESIN_BRICK]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: ENDER_PEARL
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_glitch
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = RESIN_BRICK
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = PITCHER_PLANT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = RESIN_BRICK
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = TNT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = OAK_BOAT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = TNT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = RESIN_BRICK
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = STICKY_PISTON
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = RESIN_BRICK
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for GLITCH: RESIN_BRICK + PITCHER_PLANT + RESIN_BRICK + TNT + OAK_BOAT + TNT + RESIN_BRICK + STICKY_PISTON + RESIN_BRICK
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.blindness
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for BLINDNESS with 9 ingredients: [OCHRE_FROGLIGHT, OBSIDIAN, OCHRE_FROGLIGHT, OBSIDIAN, ENDER_EYE, OBSIDIAN, OCHRE_FROGLIGHT, OBSIDIAN, OCHRE_FROGLIGHT]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for BLINDNESS with ingredients: [OCHRE_FROGLIGHT, OBSIDIAN, OCHRE_FROGLIGHT, OBSIDIAN, ENDER_EYE, OBSIDIAN, OCHRE_FROGLIGHT, OBSIDIAN, OCHRE_FROGLIGHT]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: INK_SAC
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_blindness
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = OCHRE_FROGLIGHT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = OBSIDIAN
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = OCHRE_FROGLIGHT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = OBSIDIAN
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = ENDER_EYE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = OBSIDIAN
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = OCHRE_FROGLIGHT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = OBSIDIAN
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = OCHRE_FROGLIGHT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for BLINDNESS: OCHRE_FROGLIGHT + OBSIDIAN + OCHRE_FROGLIGHT + OBSIDIAN + ENDER_EYE + OBSIDIAN + OCHRE_FROGLIGHT + OBSIDIAN + OCHRE_FROGLIGHT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.warden
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for WARDEN with 9 ingredients: [CALIBRATED_SCULK_SENSOR, CROSSBOW, CALIBRATED_SCULK_SENSOR, NETHERITE_SCRAP, MUSIC_DISC_CAT, DIAMOND_BLOCK, SCULK_CATALYST, DIAMOND_SWORD, SCULK_CATALYST]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for WARDEN with ingredients: [CALIBRATED_SCULK_SENSOR, CROSSBOW, CALIBRATED_SCULK_SENSOR, NETHERITE_SCRAP, MUSIC_DISC_CAT, DIAMOND_BLOCK, SCULK_CATALYST, DIAMOND_SWORD, SCULK_CATALYST]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: SCULK_SENSOR
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_warden
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = CALIBRATED_SCULK_SENSOR
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = CROSSBOW
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = CALIBRATED_SCULK_SENSOR
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = NETHERITE_SCRAP
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = MUSIC_DISC_CAT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = DIAMOND_BLOCK
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = SCULK_CATALYST
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = DIAMOND_SWORD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = SCULK_CATALYST
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for WARDEN: CALIBRATED_SCULK_SENSOR + CROSSBOW + CALIBRATED_SCULK_SENSOR + NETHERITE_SCRAP + MUSIC_DISC_CAT + DIAMOND_BLOCK + SCULK_CATALYST + DIAMOND_SWORD + SCULK_CATALYST
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.holy
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for HOLY with 9 ingredients: [EXPERIENCE_BOTTLE, SPECTRAL_ARROW, EXPERIENCE_BOTTLE, SPLASH_POTION, ENCHANTED_GOLDEN_APPLE, SPLASH_POTION, EXPERIENCE_BOTTLE, NETHERITE_PICKAXE, EXPERIENCE_BOTTLE]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for HOLY with ingredients: [EXPERIENCE_BOTTLE, SPECTRAL_ARROW, EXPERIENCE_BOTTLE, SPLASH_POTION, ENCHANTED_GOLDEN_APPLE, SPLASH_POTION, EXPERIENCE_BOTTLE, NETHERITE_PICKAXE, EXPERIENCE_BOTTLE]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: GOLDEN_APPLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_holy
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = EXPERIENCE_BOTTLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = SPECTRAL_ARROW
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = EXPERIENCE_BOTTLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = SPLASH_POTION
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = ENCHANTED_GOLDEN_APPLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = SPLASH_POTION
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = EXPERIENCE_BOTTLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = NETHERITE_PICKAXE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = EXPERIENCE_BOTTLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for HOLY: EXPERIENCE_BOTTLE + SPECTRAL_ARROW + EXPERIENCE_BOTTLE + SPLASH_POTION + ENCHANTED_GOLDEN_APPLE + SPLASH_POTION + EXPERIENCE_BOTTLE + NETHERITE_PICKAXE + EXPERIENCE_BOTTLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.heart
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for HEART with 9 ingredients: [GOLDEN_APPLE, DIAMOND, GOLDEN_APPLE, MUSIC_DISC_OTHERSIDE, TOTEM_OF_UNDYING, MUSIC_DISC_PIGSTEP, GOLDEN_APPLE, GOLDEN_CARROT, GOLDEN_APPLE]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for HEART with ingredients: [GOLDEN_APPLE, DIAMOND, GOLDEN_APPLE, MUSIC_DISC_OTHERSIDE, TOTEM_OF_UNDYING, MUSIC_DISC_PIGSTEP, GOLDEN_APPLE, GOLDEN_CARROT, GOLDEN_APPLE]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: HEART_OF_THE_SEA
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_heart
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = GOLDEN_APPLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = DIAMOND
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = GOLDEN_APPLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = MUSIC_DISC_OTHERSIDE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = TOTEM_OF_UNDYING
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = MUSIC_DISC_PIGSTEP
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = GOLDEN_APPLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = GOLDEN_CARROT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = GOLDEN_APPLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for HEART: GOLDEN_APPLE + DIAMOND + GOLDEN_APPLE + MUSIC_DISC_OTHERSIDE + TOTEM_OF_UNDYING + MUSIC_DISC_PIGSTEP + GOLDEN_APPLE + GOLDEN_CARROT + GOLDEN_APPLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.vampire
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for VAMPIRE with 9 ingredients: [HONEYCOMB, SEA_LANTERN, RESIN_BRICKS, SEA_LANTERN, ZOMBIE_HEAD, SEA_LANTERN, RESIN_BRICKS, SEA_LANTERN, HONEYCOMB]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for VAMPIRE with ingredients: [HONEYCOMB, SEA_LANTERN, RESIN_BRICKS, SEA_LANTERN, ZOMBIE_HEAD, SEA_LANTERN, RESIN_BRICKS, SEA_LANTERN, HONEYCOMB]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: REDSTONE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_vampire
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = HONEYCOMB
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = SEA_LANTERN
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = RESIN_BRICKS
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = SEA_LANTERN
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = ZOMBIE_HEAD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = SEA_LANTERN
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = RESIN_BRICKS
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = SEA_LANTERN
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = HONEYCOMB
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for VAMPIRE: HONEYCOMB + SEA_LANTERN + RESIN_BRICKS + SEA_LANTERN + ZOMBIE_HEAD + SEA_LANTERN + RESIN_BRICKS + SEA_LANTERN + HONEYCOMB
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.arrow
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for ARROW with 9 ingredients: [DIAMOND, DIAMOND, DIAMOND, ANVIL, BOW, ENCHANTING_TABLE, DIAMOND, DIAMOND, DIAMOND]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for ARROW with ingredients: [DIAMOND, DIAMOND, DIAMOND, ANVIL, BOW, ENCHANTING_TABLE, DIAMOND, DIAMOND, DIAMOND]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: ARROW
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_arrow
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = DIAMOND
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = DIAMOND
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = DIAMOND
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = ANVIL
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = BOW
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = ENCHANTING_TABLE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = DIAMOND
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = DIAMOND
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = DIAMOND
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for ARROW: DIAMOND + DIAMOND + DIAMOND + ANVIL + BOW + ENCHANTING_TABLE + DIAMOND + DIAMOND + DIAMOND
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.fire
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for FIRE with 9 ingredients: [FIRE_CHARGE, MAGMA_CREAM, FIRE_CHARGE, POTION, PEARLESCENT_FROGLIGHT, POTION, FIRE_CHARGE, ECHO_SHARD, FIRE_CHARGE]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for FIRE with ingredients: [FIRE_CHARGE, MAGMA_CREAM, FIRE_CHARGE, POTION, PEARLESCENT_FROGLIGHT, POTION, FIRE_CHARGE, ECHO_SHARD, FIRE_CHARGE]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: FIRE_CHARGE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_fire
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = FIRE_CHARGE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = MAGMA_CREAM
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = FIRE_CHARGE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = POTION
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = PEARLESCENT_FROGLIGHT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = POTION
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = FIRE_CHARGE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = ECHO_SHARD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = FIRE_CHARGE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for FIRE: FIRE_CHARGE + MAGMA_CREAM + FIRE_CHARGE + POTION + PEARLESCENT_FROGLIGHT + POTION + FIRE_CHARGE + ECHO_SHARD + FIRE_CHARGE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.lightning
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for LIGHTNING with 9 ingredients: [LIGHTNING_ROD, DIAMOND, LIGHTNING_ROD, DIAMOND, TRIDENT, DIAMOND, LIGHTNING_ROD, DIAMOND_AXE, LIGHTNING_ROD]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for LIGHTNING with ingredients: [LIGHTNING_ROD, DIAMOND, LIGHTNING_ROD, DIAMOND, TRIDENT, DIAMOND, LIGHTNING_ROD, DIAMOND_AXE, LIGHTNING_ROD]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: LIGHTNING_ROD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_lightning
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = LIGHTNING_ROD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = DIAMOND
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = LIGHTNING_ROD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = DIAMOND
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = TRIDENT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = DIAMOND
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = LIGHTNING_ROD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = DIAMOND_AXE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = LIGHTNING_ROD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for LIGHTNING: LIGHTNING_ROD + DIAMOND + LIGHTNING_ROD + DIAMOND + TRIDENT + DIAMOND + LIGHTNING_ROD + DIAMOND_AXE + LIGHTNING_ROD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.atlantis
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for ATLANTIS with 9 ingredients: [PRISMARINE_SHARD, HEART_OF_THE_SEA, PRISMARINE_SHARD, NAUTILUS_SHELL, TRIDENT, NAUTILUS_SHELL, PRISMARINE_CRYSTALS, CONDUIT, PRISMARINE_CRYSTALS]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for ATLANTIS with ingredients: [PRISMARINE_SHARD, HEART_OF_THE_SEA, PRISMARINE_SHARD, NAUTILUS_SHELL, TRIDENT, NAUTILUS_SHELL, PRISMARINE_CRYSTALS, CONDUIT, PRISMARINE_CRYSTALS]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: BARRIER
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_atlantis
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = PRISMARINE_SHARD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = HEART_OF_THE_SEA
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = PRISMARINE_SHARD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = NAUTILUS_SHELL
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = TRIDENT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = NAUTILUS_SHELL
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = PRISMARINE_CRYSTALS
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = CONDUIT
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = PRISMARINE_CRYSTALS
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for ATLANTIS: PRISMARINE_SHARD + HEART_OF_THE_SEA + PRISMARINE_SHARD + NAUTILUS_SHELL + TRIDENT + NAUTILUS_SHELL + PRISMARINE_CRYSTALS + CONDUIT + PRISMARINE_CRYSTALS
-[10:27:24] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.adaptive
-[10:27:24] [Server thread/INFO]: [AstroPowers] Found recipe for ADAPTIVE with 9 ingredients: [ECHO_SHARD, NETHER_STAR, ECHO_SHARD, TOTEM_OF_UNDYING, ENCHANTED_BOOK, TOTEM_OF_UNDYING, ECHO_SHARD, ENDER_EYE, ECHO_SHARD]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Registering recipe for ADAPTIVE with ingredients: [ECHO_SHARD, NETHER_STAR, ECHO_SHARD, TOTEM_OF_UNDYING, ENCHANTED_BOOK, TOTEM_OF_UNDYING, ECHO_SHARD, ENDER_EYE, ECHO_SHARD]
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created ritual item: BARRIER
-[10:27:24] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_adaptive
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient A = ECHO_SHARD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient B = NETHER_STAR
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient C = ECHO_SHARD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient D = TOTEM_OF_UNDYING
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient E = ENCHANTED_BOOK
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient F = TOTEM_OF_UNDYING
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient G = ECHO_SHARD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient H = ENDER_EYE
-[10:27:24] [Server thread/INFO]: [AstroPowers] Set ingredient I = ECHO_SHARD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for ADAPTIVE: ECHO_SHARD + NETHER_STAR + ECHO_SHARD + TOTEM_OF_UNDYING + ENCHANTED_BOOK + TOTEM_OF_UNDYING + ECHO_SHARD + ENDER_EYE + ECHO_SHARD
-[10:27:24] [Server thread/INFO]: [AstroPowers] Recipe registration completed.
-[10:27:24] [Server thread/INFO]: [AstroPowers] World border set for Overworld: 15000 blocks radius
-[10:27:24] [Server thread/INFO]: [AstroPowers] World border set for Nether: 15000 blocks radius
-[10:27:24] [Server thread/INFO]: [AstroPowers] World border set for End: 15000 blocks radius
-[10:27:24] [Server thread/INFO]: [AstroPowers] World border set for Overworld: 15000 blocks radius
-[10:27:24] [Server thread/INFO]: [AstroPowers] World border set for Overworld: 15000 blocks radius
-[10:27:24] [Server thread/INFO]: [AstroPowers] World border set for Overworld: 15000 blocks radius
-[10:27:24] [Server thread/WARN]: [AstroPowers] PlaceholderAPI not found! Placeholders will not be available.
-[10:27:24] [Server thread/INFO]: [AstroPowers] AstroPowers has been enabled!
-[10:27:24] [Server thread/INFO]: [spark] Starting background profiler...
-[10:27:24] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
-[10:27:24] [BlueMap-Load/INFO]: [BlueMap] Loading resources...
-[10:27:24] [Server thread/INFO]: [Geyser-Spigot] ******************************************
-[10:27:24] [Server thread/INFO]: [Geyser-Spigot] 
-[10:27:24] [Server thread/INFO]: [Geyser-Spigot] Cargando Geyser versión 2.12.2-b1346 (git-master-f4f39b8)
-[10:27:24] [Server thread/INFO]: [Geyser-Spigot] 
-[10:27:24] [Server thread/INFO]: [Geyser-Spigot] ******************************************
-[10:27:25] [BlueMap-Load/INFO]: [BlueMap] Resources loaded.
-[10:27:25] [BlueMap-Load/INFO]: [BlueMap] Initializing Storage: 'file' (Type: 'bluemap:file')
-[10:27:25] [BlueMap-Load/INFO]: [BlueMap] Loading map 'world'...
-[10:27:25] [Server thread/INFO]: [Geyser-Spigot] Registered 199 custom block overrides.
-[10:27:25] [Server thread/INFO]: [Geyser-Spigot] Registered 2 custom block item overrides.
-[10:27:25] [Server thread/INFO]: [Geyser-Spigot] Registered 7 custom blocks.
-[10:27:25] [BlueMap-Load/INFO]: [BlueMap] Loading map 'world_the_end'...
-[10:27:25] [BlueMap-Load/INFO]: [BlueMap] Loading map 'world_maparena'...
-[10:27:26] [BlueMap-Load/INFO]: [BlueMap] Loading map 'world_the_nether'...
-[10:27:26] [BlueMap-Load/INFO]: [BlueMap] Loading map 'world_serverfest_fest_world'...
-[10:27:26] [BlueMap-Load/INFO]: [BlueMap] Loading map 'world_1v1arena'...
-[10:27:26] [BlueMap-Load/INFO]: [BlueMap] WebServer bound to all network interfaces on port 8100
-[10:27:26] [BlueMap-Webserver/INFO]: [BlueMap] WebServer started.
-[10:27:26] [BlueMap-Load/INFO]: [BlueMap] Loaded!
-[10:27:27] [Server thread/INFO]: [RPEngine] Registered 200 model item slots with Geyser
-[10:27:27] [Server thread/INFO]: [RPEngine] Registered 256 3D armour slots with Geyser
-[10:27:27] [Server thread/INFO]: [Geyser-Spigot] Registered 457 custom items
-[10:27:27] [Server thread/INFO]: [RPEngine] Registered 800 model entity slots with Geyser
-[10:27:27] [Server thread/INFO]: [Geyser-Spigot] Registered 800 custom entities
-[10:27:27] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] Running STUN discovery through stun.cloudflare.com:3478 on udp/19132
-[10:27:27] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] Running STUN discovery through stun.l.google.com:19302 on udp/19132
-[10:27:27] [Server thread/INFO]: [Geyser-Spigot] Built-in signaling started on http://0.0.0.0:19132
-[10:27:27] [Server thread/INFO]: [Geyser-Spigot] ¡Listo (2,921 segundos)! ¡Escribe /geyser help para obtener ayuda!
-[10:27:27] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[10:27:27] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[10:27:27] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[10:27:27] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:1v1arena
-[10:27:27] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:maparena
-[10:27:27] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/serverfest:fest_world
-[10:27:27] [Server thread/INFO]: Running delayed init tasks
-[10:27:27] [Craft Scheduler Thread - 0 - Essentials/INFO]: [Essentials] Obteniendo información de versión...
-[10:27:27] [Craft Scheduler Thread - 7 - PluginPortal/INFO]: [PluginPortal] Checking for updates...
-[10:27:27] [Craft Scheduler Thread - 1 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
-[10:27:27] [Server thread/INFO]: [com.fastasyncworldedit.bukkit.regions.WorldGuardFeature] Plugin 'WorldGuard' found. Using it now.
-[10:27:27] [Server thread/INFO]: [com.fastasyncworldedit.bukkit.FaweBukkit] Attempting to use plugin 'WorldGuard'
-[10:27:27] [Craft Scheduler Thread - 10 - ExtendHopper/INFO]: [ExtendHopper] You are running the latest version of the plugin.
-[10:27:28] [Server thread/INFO]: Grim Version: 2.3.75-509db82
-[10:27:28] [Server thread/INFO]: Done (27.560s)! For help, type "help"
-[10:27:28] [Server thread/INFO]: [voicechat] Loading plugins
-[10:27:28] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)
-[10:27:28] [Server thread/INFO]: [voicechat] Initializing plugins
-[10:27:28] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)
-[10:27:28] [Server thread/INFO]: [SimplePets Debug] Targeting version: 26.3
-[10:27:28] [Server thread/INFO]: [SimplePets Debug] Initializing Inventories...
-[10:27:28] [Server thread/INFO]: [SimplePets Debug] Loading Customizable Inventories Files...
-[10:27:28] [Server thread/INFO]: [SimplePets Debug] Files have been loaded.
-[10:27:28] [Server thread/INFO]: [SimplePets ADDON] Loading addons in '5 SECONDS'
-[10:27:28] [Server thread/INFO]: [serverFest] Starting arena generation for ELYTRA_RACE at [0.0 | 0.0]
-[10:27:28] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454
-[10:27:28] [Craft Scheduler Thread - 11 - CombatGunSSS/INFO]: [CombatGunSSS] [UpdateChecker] Plugin is up to date (2.4.2).
-[10:27:28] [Craft Scheduler Thread - 3 - GrimAC/INFO]: You are using the latest version of GrimAC
-[10:27:28] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 89.7.38.92:19132
-[10:27:28] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 89.7.38.92:19132
-[10:27:28] [Craft Scheduler Thread - 7 - PluginPortal/INFO]: [PluginPortal] Plugin Portal is up to date!
-[10:27:29] [Server thread/INFO]: [MythicMobs] Loaded 5 dialog definition(s)
-[10:27:29] [Server thread/INFO]: [MythicMobs] Loaded 5 dialog definition(s)
-[10:27:30] [Server thread/INFO]: [serverFest] Arena generation finished for ELYTRA_RACE at [0.0 | 0.0]
-[10:27:30] [Server thread/INFO]: [serverFest] Starting arena generation for MOUNT_RACE at [0.0 | 10000.0]
-[10:27:30] [Server thread/INFO]: [serverFest] Arena generation finished for MOUNT_RACE at [0.0 | 10000.0]
-[10:27:30] [Server thread/INFO]: [serverFest] Starting arena generation for TARGET_PRACTICE at [0.0 | 20000.0]
-[10:27:31] [Server thread/INFO]: [serverFest] Arena generation finished for TARGET_PRACTICE at [0.0 | 20000.0]
-[10:27:31] [Server thread/INFO]: [serverFest] Starting arena generation for PVP_TOURNAMENT at [0.0 | 30000.0]
-[10:27:31] [Server thread/INFO]: [serverFest] Arena generation finished for PVP_TOURNAMENT at [0.0 | 30000.0]
-[10:27:31] [Server thread/INFO]: [serverFest] Starting arena generation for JUMP_AND_RUN at [0.0 | 40000.0]
-[10:27:31] [Server thread/INFO]: [serverFest] Arena generation finished for JUMP_AND_RUN at [0.0 | 40000.0]
-[10:27:31] [Server thread/INFO]: [serverFest] Starting arena generation for ELYTRA_RACE at [10000.0 | 0.0]
-[10:27:32] [Server thread/INFO]: [FreeCarts] [UpdateChecker] FreeCarts is up to date! (2.0.2)
-[10:27:32] [Server thread/INFO]: [serverFest] Arena generation finished for ELYTRA_RACE at [10000.0 | 0.0]
-[10:27:32] [Server thread/INFO]: [serverFest] Starting arena generation for MOUNT_RACE at [10000.0 | 10000.0]
-[10:27:33] [Server thread/INFO]: [serverFest] Arena generation finished for MOUNT_RACE at [10000.0 | 10000.0]
-[10:27:33] [Server thread/INFO]: [serverFest] Starting arena generation for TARGET_PRACTICE at [10000.0 | 20000.0]
-[10:27:33] [Server thread/INFO]: [serverFest] Arena generation finished for TARGET_PRACTICE at [10000.0 | 20000.0]
-[10:27:33] [Server thread/INFO]: [serverFest] Starting arena generation for PVP_TOURNAMENT at [10000.0 | 30000.0]
-[10:27:33] [Server thread/INFO]: [serverFest] Arena generation finished for PVP_TOURNAMENT at [10000.0 | 30000.0]
-[10:27:33] [Server thread/INFO]: [serverFest] Starting arena generation for JUMP_AND_RUN at [10000.0 | 40000.0]
-[10:27:34] [Server thread/INFO]: [serverFest] Arena generation finished for JUMP_AND_RUN at [10000.0 | 40000.0]
-[10:27:34] [Server thread/INFO]: [serverFest] Starting arena generation for ELYTRA_RACE at [20000.0 | 0.0]
-[10:27:45] [Server thread/INFO]: [serverFest] Arena generation finished for ELYTRA_RACE at [20000.0 | 0.0]
-[10:27:45] [Server thread/INFO]: [serverFest] Starting arena generation for MOUNT_RACE at [20000.0 | 10000.0]
-[10:27:46] [Server thread/INFO]: [serverFest] Arena generation finished for MOUNT_RACE at [20000.0 | 10000.0]
-[10:27:46] [Server thread/INFO]: [serverFest] Starting arena generation for TARGET_PRACTICE at [20000.0 | 20000.0]
-[10:27:46] [Server thread/INFO]: [serverFest] Arena generation finished for TARGET_PRACTICE at [20000.0 | 20000.0]
-[10:27:46] [Server thread/INFO]: [serverFest] Starting arena generation for PVP_TOURNAMENT at [20000.0 | 30000.0]
-[10:27:46] [Server thread/INFO]: [serverFest] Arena generation finished for PVP_TOURNAMENT at [20000.0 | 30000.0]
-[10:27:46] [Server thread/INFO]: [serverFest] Starting arena generation for JUMP_AND_RUN at [20000.0 | 40000.0]
-[10:27:46] [Server thread/INFO]: [serverFest] Arena generation finished for JUMP_AND_RUN at [20000.0 | 40000.0]
-[10:29:00] [User Authenticator #0/INFO]: UUID of player Ivansico is 50386c41-3908-4d8e-890f-f91d62dbef64
-[10:29:00] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [LuckPerms, ProtocolLib]
-[10:29:01] [Netty NIO IO #2/INFO]: [packetevents] Loading block mappings for V_1_21_9/20...
-[10:29:01] [Netty NIO IO #2/INFO]: [packetevents] Finished loading block mappings for V_1_21_9/20 in 198.0767ms
-[10:29:01] [Netty NIO IO #2/INFO]: [packetevents] Loading block mappings for V_26_3/23...
-[10:29:01] [Netty NIO IO #2/INFO]: [packetevents] Finished loading block mappings for V_26_3/23 in 280.1552ms
-[10:29:02] [Server thread/INFO]: Ivansico[/100.67.138.29:64566] logged in with entity id 75 at ([minecraft:overworld]16.0, 67.0, 0.0)
-[10:29:03] [Server thread/INFO]: [SimplePets] Found support for version: v26_3
-[10:29:08] [Server thread/INFO]: Ivansico issued server command: /gm 1
-[10:29:22] [Server thread/INFO]: Ivansico issued server command: /time set day
-[10:29:38] [Server thread/INFO]: System chat: Ivansico has made the advancement [Monster Hunter]
-[10:29:49] [Server thread/INFO]: [MythicMobs] Async pathfinding and async goal scans require Mythic Premium
-[10:30:24] [Server thread/INFO]: Ivansico issued server command: /bluemap stop
-[10:30:33] [Server thread/INFO]: Ivansico issued server command: /bluemap purge world
-[10:30:38] [Server thread/INFO]: Ivansico issued server command: /bluemap
-[10:31:25] [Server thread/INFO]: System chat: Stopping the server
-[10:31:25] [Server thread/INFO]: Stopping server
-[10:31:25] [Server thread/INFO]: [AstroPowers] Disabling AstroPowers v1.2.4
-[10:31:25] [Server thread/INFO]: [AstroPowers] AstroPowers has been disabled!
-[10:31:25] [Server thread/INFO]: [BlueMap] Disabling BlueMap v5.31
-[10:31:25] [Server thread/INFO]: [BlueMap] Stopping...
-[10:31:25] [Server thread/INFO]: [BlueMap] Saved and stopped!
-[10:31:25] [Server thread/INFO]: [CombatGunSSS] Disabling CombatGunSSS v2.4.2
-[10:31:25] [Server thread/INFO]: [CombatGunSSS] CombatGunSSS disabled.
-[10:31:25] [Server thread/INFO]: [Economy] Disabling Economy v1.3.0
-[10:31:25] [Server thread/INFO]: [EssentialsAntiBuild] Disabling EssentialsAntiBuild v2.22.0
-[10:31:25] [Server thread/INFO]: [EssentialsChat] Disabling EssentialsChat v2.22.0
-[10:31:25] [Server thread/INFO]: [ExtendHopper] Disabling ExtendHopper v1.7.75
-[10:31:25] [Server thread/INFO]: [FancyNpcs] Disabling FancyNpcs v2.13.0
-[10:31:25] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs has been disabled.
-[10:31:25] [Server thread/INFO]: [FreeCarts] Disabling FreeCarts v2.0.2
-[10:31:25] [Server thread/INFO]: [FreeCarts] FreeCarts disabled!
-[10:31:25] [Server thread/INFO]: [GrimAC] Disabling GrimAC v2.3.75-509db82
-[10:31:25] [Server thread/INFO]: [GrimAC] Terminating PacketEvents...
-[10:31:25] [Server thread/INFO]: [grim-datastore] [grim-datastore] closed 1 still-open session(s) for this server startup
-[10:31:25] [Server thread/INFO]: [HungerGames] Disabling HungerGames v1.9.1
-[10:31:25] [Server thread/ERROR]: Error occurred while disabling HungerGames v1.9.1
-java.lang.ClassCastException: class java.util.Collections$SingletonList cannot be cast to class com.github.retrooper.packetevents.protocol.entity.data.EntityMetadataProvider (java.util.Collections$SingletonList is in module java.base of loader 'bootstrap'; com.github.retrooper.packetevents.protocol.entity.data.EntityMetadataProvider is in unnamed module of loader 'packetevents-spigot-2.15.1.jar' @7c0f0f25)
-	at Hungergames-1.9.1.jar//me.aymanisam.hungergames.handlers.PacketEventsAdapter.setGlowing(PacketEventsAdapter.java:21) ~[?:?]
-	at Hungergames-1.9.1.jar//me.aymanisam.hungergames.handlers.TeamsHandler.playerGlow(TeamsHandler.java:159) ~[?:?]
-	at Hungergames-1.9.1.jar//me.aymanisam.hungergames.handlers.TeamsHandler.removeGlowFromAllPlayers(TeamsHandler.java:165) ~[?:?]
-	at Hungergames-1.9.1.jar//me.aymanisam.hungergames.handlers.GameSequenceHandler.endGame(GameSequenceHandler.java:512) ~[?:?]
-	at Hungergames-1.9.1.jar//me.aymanisam.hungergames.HungerGames.onDisable(HungerGames.java:220) ~[?:?]
-	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:286) ~[paper-api-26.3.build.277-stable.jar:?]
-	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.disablePlugin(PaperPluginInstanceManager.java:236) ~[paper-26.3.jar:26.3-277-1f0289c]
-	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.disablePlugins(PaperPluginInstanceManager.java:160) ~[paper-26.3.jar:26.3-277-1f0289c]
-	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.disablePlugins(PaperPluginManagerImpl.java:97) ~[paper-26.3.jar:26.3-277-1f0289c]
-	at org.bukkit.plugin.SimplePluginManager.disablePlugins(SimplePluginManager.java:540) ~[paper-api-26.3.build.277-stable.jar:?]
-	at org.bukkit.craftbukkit.CraftServer.disablePlugins(CraftServer.java:589) ~[paper-26.3.jar:26.3-277-1f0289c]
-	at net.minecraft.server.MinecraftServer.stopServer(MinecraftServer.java:1013) ~[paper-26.3.jar:26.3-277-1f0289c]
-	at net.minecraft.server.dedicated.DedicatedServer.stopServer(DedicatedServer.java:909) ~[paper-26.3.jar:26.3-277-1f0289c]
-	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1370) ~[paper-26.3.jar:26.3-277-1f0289c]
-	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300) ~[paper-26.3.jar:26.3-277-1f0289c]
-	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
-[10:31:25] [Server thread/INFO]: [Pewpew] Disabling Pewpew v26.1.5
-[10:31:25] [Server thread/INFO]: [PluginPortal] Disabling PluginPortal v3.8.7
-[10:31:25] [Server thread/INFO]: [RPEngine] Disabling RPEngine v0.3.12
-[10:31:25] [Server thread/INFO]: [serverFest] Disabling serverFest v1.1.1
-[10:31:25] [Server thread/INFO]: [serverFest] Stopping all ongoing fests...
-[10:31:25] [Server thread/INFO]: [SimplePets] Disabling SimplePets vR5-B321
-[10:31:25] [Server thread/INFO]: [SimplePets Debug] Saving player pets (if there are any)
-[10:31:25] [Server thread/INFO]: [SimplePets Debug] Generated debug information while disabling
-[10:31:25] [Server thread/INFO]: [SimpleScore] Disabling SimpleScore v4.4.1
-[10:31:25] [Server thread/INFO]: [SkinsRestorer] Disabling SkinsRestorer v15.12.7
-[10:31:25] [Server thread/INFO]: [ToolStats] Disabling ToolStats v2.0.8-fix
-[10:31:25] [Server thread/INFO]: [voicechat] Disabling voicechat v2.6.25
-[10:31:25] [Server thread/INFO]: [Essentials] Disabling Essentials v2.22.0
-[10:31:25] [Server thread/INFO]: [packetevents] Disabling packetevents v2.15.1
-[10:31:25] [Server thread/INFO]: [MythicMobs] Disabling MythicMobs v5.14.0-SNAPSHOT-local
-[10:31:25] [Server thread/INFO]: [MythicMobs] ------------------------------------------------------------
-[10:31:25] [Server thread/INFO]: [MythicMobs] - 
-[10:31:25] [Server thread/INFO]: [MythicMobs] - Unloading Mythic...
-[10:31:25] [Server thread/INFO]: [MythicMobs] - 
-[10:31:25] [Server thread/INFO]: [MythicMobs] ------------------------------------------------------------
-[10:31:25] [Server thread/INFO]: [MythicMobs] - Spawners saved and unloaded...
-[10:31:25] [Server thread/INFO]: [MythicMobs] - Mobs saved and unloaded...
-[10:31:25] [Server thread/INFO]: [MythicMobs] Saving plugin data...
-[10:31:25] [Server thread/INFO]: [MythicMobs] ✓Saving Finished
-[10:31:25] [Server thread/INFO]: [MythicMobs] - Variables saved...
-[10:31:25] [Server thread/INFO]: [MythicMobs] - All active settings have been saved!
-[10:31:25] [Server thread/INFO]: [MythicMobs] - Mythic has been unloaded!
-[10:31:25] [Server thread/INFO]: [MythicMobs] ------------------------------------------------------------
-[10:31:25] [Server thread/INFO]: [MythicMobs] Saving plugin data...
-[10:31:25] [Server thread/INFO]: [MythicMobs] ✓Saving Finished
-[10:31:25] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.95
-[10:31:25] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
-[10:31:25] [Server thread/INFO]: [LuckPerms] Closing storage...
-[10:31:25] [Server thread/INFO]: [LuckPerms] Goodbye!
-[10:31:25] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.13.2
-[10:31:25] [Server thread/INFO]: [ProtocolLib] Disabling ProtocolLib v5.4.0
-[10:31:25] [Server thread/INFO]: [Geyser-Spigot] Disabling Geyser-Spigot v2.12.2-SNAPSHOT
-[10:31:25] [Server thread/INFO]: [Geyser-Spigot] Apagando Geyser.
-[10:31:25] [Server thread/INFO]: [Geyser-Spigot] Geyser ha sido apagado correctamente.
-[10:31:25] [Server thread/INFO]: [Multiverse-Core] Disabling Multiverse-Core v5.9.0
-[10:31:25] [Server thread/INFO]: [Multiverse-Core] - Disabled
-[10:31:25] [Server thread/INFO]: [WorldGuard] Disabling WorldGuard v7.0.22+2435-44efcc1
-[10:31:25] [Server thread/INFO]: [WorldGuard] Shutting down executor and cancelling any pending tasks...
-[10:31:25] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.13.2
-[10:31:25] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
-[10:31:25] [Server thread/INFO]: [FastAsyncWorldEdit] Disabling FastAsyncWorldEdit v2.16.4-SNAPSHOT+00ff928
-[10:31:25] [Server thread/INFO]: Unregistering com.sk89q.worldedit.bukkit.BukkitServerInterface from WorldEdit
-[10:31:25] [Server thread/INFO]: Saving players
-[10:31:25] [Server thread/INFO]: Ivansico lost connection: Disconnected
-[10:31:25] [Server thread/INFO]: System chat: Ivansico left the game
-[10:31:25] [Server thread/INFO]: Saving worlds
-[10:31:25] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
-[10:31:25] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
-[10:31:25] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
-[10:31:25] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Saved 851 block chunks, 851 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.55s
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
-[10:31:26] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
-[10:31:26] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
-[10:31:26] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:1v1arena
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:1v1arena'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:1v1arena'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:1v1arena'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:1v1arena' in 0.00s
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:1v1arena'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:1v1arena'
-[10:31:26] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:maparena
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:maparena'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:maparena'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:maparena'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:maparena' in 0.00s
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:maparena'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:maparena'
-[10:31:26] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/serverfest:fest_world
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'serverfest:fest_world'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'serverfest:fest_world'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'serverfest:fest_world'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Saved 1453 block chunks, 397 entity chunks, 0 poi chunks in world 'serverfest:fest_world' in 0.60s
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'serverfest:fest_world'
-[10:31:26] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'serverfest:fest_world'
-[10:31:26] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
-[10:31:26] [Server thread/INFO]: All RegionFile I/O tasks to complete
-[10:31:26] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
-[10:31:26] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+[10:40:32] [Server thread/WARN]: [HungerGames] You are not running the latest version of HungerGames! 
+[10:40:32] [Server thread/WARN]: [HungerGames] Please update your plugin to the latest version 1.9.0 for the best experience and bug fixes.
+[10:40:32] [Server thread/WARN]: [HungerGames] https://modrinth.com/plugin/hungergames/versions#all-versions
+[10:40:32] [Server thread/INFO]: [HardPlus] Enabling HardPlus v3.1.0+26.3
+[10:40:32] [Server thread/INFO]: [GrimAC] Enabling GrimAC v2.3.75-509db82
+[10:40:32] [Server thread/INFO]: [GrimAC] Registering packets...
+[10:40:32] [Server thread/INFO]: [GrimAC] Registering tick schedulers...
+[10:40:32] [Server thread/INFO]: [grim-datastore] [grim-datastore] SQLite engine 3.49.1 — using modern dialect
+[10:40:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_settings (settings): 0 migration(s)
+[10:40:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_players (players): 0 migration(s)
+[10:40:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_violations (violations): 0 migration(s)
+[10:40:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_checks (checks): 0 migration(s)
+[10:40:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:verbose_schemas (verbose_schemas): 0 migration(s)
+[10:40:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:grim_sessions (sessions): 0 migration(s)
+[10:40:32] [Server thread/INFO]: [grim-datastore] [v2-bootstrap] grim:server_startups (server_startups): 0 migration(s)
+[10:40:32] [Server thread/INFO]: [grim-datastore] [grim-datastore] storage initialized: 1 backend(s), 7 route(s) installed
+[10:40:32] [Server thread/INFO]: [grim-datastore] [grim-datastore] storage startup claimed: serverName='ChangeMe' instanceId=fe90993f-0f32-45fd-8c73-141c39e60a14 startupId=a9b0943b-e5a9-4b74-bcc6-4fc7aa920247 fence=c0dee30f-c69c-4b5d-a85b-9a8395a035e5.
+[10:40:32] [Server thread/INFO]: [grim-datastore] [grim-datastore] History retention is configured but disabled; set database.retention.enabled: true to delete sessions older than 90 days and violations older than 365 days
+[10:40:32] [Server thread/WARN]: [GrimAC] GrimAC has detected that you have installed ViaBackwards on a 1.21.2+ server.
+[10:40:32] [Server thread/WARN]: [GrimAC] This setup is currently unsupported and you will experience issues with older clients using vehicles.
+[10:40:32] [Server thread/INFO]: [GrimAC] LuckPerms detected
+[10:40:32] [Server thread/INFO]: [FancyNpcs] Enabling FancyNpcs v2.13.0
+[10:40:32] [Server thread/WARN]: [org.mineskin.MineSkinClient] Creating MineSkinClient without API key - Please get an API key from https://account.mineskin.org/keys
+[10:40:33] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: Cloud commands have been registered.
+[10:40:33] [FancyLogger/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs (2.13.0) has been enabled.
+[10:40:33] [Server thread/INFO]: [ExtendHopper] Enabling ExtendHopper v1.7.75
+[10:40:33] [Server thread/WARN]: [ExtendHopper] No custom filters found in the configuration.
+[10:40:33] [Server thread/INFO]: [EssentialsChat] Enabling EssentialsChat v2.22.0
+[10:40:33] [Server thread/INFO]: [EssentialsChat] Starting Metrics. Opt-out using the global bStats config.
+[10:40:33] [Server thread/INFO]: [EssentialsAntiBuild] Enabling EssentialsAntiBuild v2.22.0
+[10:40:33] [Server thread/INFO]: [EssentialsAntiBuild] Starting Metrics. Opt-out using the global bStats config.
+[10:40:33] [Server thread/INFO]: [EnhancedSurvival] Enabling EnhancedSurvival v1.3.0
+[10:40:33] [Server thread/INFO]: [EnhancedSurvival] Enabled EnhancedSurvival
+[10:40:33] [Server thread/INFO]: [Economy] Enabling Economy v1.3.0
+[10:40:33] [Server thread/INFO]: [Economy] Minecraft 26.3: 1721 shop items, 155 priced automatically, 77 not available in this version, 40 sell prices lowered to match recipes
+[10:40:33] [Server thread/INFO]: [Economy] Economy 1.3.0 enabled on Paper 26.3.
+[10:40:33] [Server thread/INFO]: [CombatGunSSS] Enabling CombatGunSSS v2.4.2
+[10:40:33] [Server thread/INFO]: [CombatGunSSS] [LangManager] Loaded 56 messages (lang=en).
+[10:40:33] [Server thread/INFO]: [CombatGunSSS] [LangManager] Loaded 56 messages (lang=en).
+[10:40:33] [Server thread/INFO]: [CombatGunSSS] [StatsManager] SQLite database ready.
+[10:40:33] [Server thread/INFO]: [CombatGunSSS] Loaded 46 weapons (guns + melees).
+[10:40:33] [Server thread/INFO]: [CombatGunSSS] [AttachmentManager] Loaded 5 attachment(s).
+[10:40:33] [Server thread/INFO]: [CombatGunSSS] [ThrowableManager] Loaded 3 throwable(s).
+[10:40:33] [Server thread/WARN]: [CombatGunSSS] [HookManager] Integration hooks failed: me/clip/placeholderapi/expansion/PlaceholderExpansion
+[10:40:33] [Server thread/INFO]: [CombatGunSSS] ════════════════════════════════
+[10:40:33] [Server thread/INFO]: [CombatGunSSS]   CombatGunSSS v2.4.2 enabled!
+[10:40:33] [Server thread/INFO]: [CombatGunSSS]   Weapons     : 46 loaded
+[10:40:33] [Server thread/INFO]: [CombatGunSSS]   Ammo types  : 5
+[10:40:33] [Server thread/INFO]: [CombatGunSSS]   Attachments : 5 loaded
+[10:40:33] [Server thread/INFO]: [CombatGunSSS]   Throwables  : 3 loaded
+[10:40:33] [Server thread/INFO]: [CombatGunSSS]   Lang        : en
+[10:40:33] [Server thread/INFO]: [CombatGunSSS]   Stats DB    : ON (SQLite)
+[10:40:33] [Server thread/INFO]: [CombatGunSSS]   HUD         : ON
+[10:40:33] [Server thread/INFO]: [CombatGunSSS]   Bleeding    : OFF
+[10:40:33] [Server thread/INFO]: [CombatGunSSS]   Shop        : OFF
+[10:40:33] [Server thread/INFO]: [CombatGunSSS]   WGuard      : OFF
+[10:40:33] [Server thread/INFO]: [CombatGunSSS] ════════════════════════════════
+[10:40:33] [Server thread/INFO]: [AstroPowers] Enabling AstroPowers v1.2.4
+[10:40:34] [Server thread/INFO]: [AstroPowers] Starting recipe registration...
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.flying
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for FLYING with 9 ingredients: [FEATHER, END_CRYSTAL, BREEZE_ROD, PHANTOM_MEMBRANE, MUSIC_DISC_OTHERSIDE, PHANTOM_MEMBRANE, BREEZE_ROD, END_CRYSTAL, FEATHER]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for FLYING with ingredients: [FEATHER, END_CRYSTAL, BREEZE_ROD, PHANTOM_MEMBRANE, MUSIC_DISC_OTHERSIDE, PHANTOM_MEMBRANE, BREEZE_ROD, END_CRYSTAL, FEATHER]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: FEATHER
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_flying
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = FEATHER
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = END_CRYSTAL
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = BREEZE_ROD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = PHANTOM_MEMBRANE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = MUSIC_DISC_OTHERSIDE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = PHANTOM_MEMBRANE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = BREEZE_ROD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = END_CRYSTAL
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = FEATHER
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for FLYING: FEATHER + END_CRYSTAL + BREEZE_ROD + PHANTOM_MEMBRANE + MUSIC_DISC_OTHERSIDE + PHANTOM_MEMBRANE + BREEZE_ROD + END_CRYSTAL + FEATHER
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.strength
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for STRENGTH with 9 ingredients: [GLISTERING_MELON_SLICE, HEART_OF_THE_SEA, GLISTERING_MELON_SLICE, NAUTILUS_SHELL, HEAVY_CORE, NAUTILUS_SHELL, GLISTERING_MELON_SLICE, FIRE_CHARGE, GLISTERING_MELON_SLICE]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for STRENGTH with ingredients: [GLISTERING_MELON_SLICE, HEART_OF_THE_SEA, GLISTERING_MELON_SLICE, NAUTILUS_SHELL, HEAVY_CORE, NAUTILUS_SHELL, GLISTERING_MELON_SLICE, FIRE_CHARGE, GLISTERING_MELON_SLICE]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: IRON_SWORD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_strength
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = GLISTERING_MELON_SLICE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = HEART_OF_THE_SEA
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = GLISTERING_MELON_SLICE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = NAUTILUS_SHELL
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = HEAVY_CORE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = NAUTILUS_SHELL
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = GLISTERING_MELON_SLICE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = FIRE_CHARGE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = GLISTERING_MELON_SLICE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for STRENGTH: GLISTERING_MELON_SLICE + HEART_OF_THE_SEA + GLISTERING_MELON_SLICE + NAUTILUS_SHELL + HEAVY_CORE + NAUTILUS_SHELL + GLISTERING_MELON_SLICE + FIRE_CHARGE + GLISTERING_MELON_SLICE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.speed
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for SPEED with 9 ingredients: [NETHERITE_SCRAP, PRISMARINE_SHARD, NETHERITE_SCRAP, WIND_CHARGE, SPLASH_POTION, WIND_CHARGE, RABBIT_FOOT, BLAZE_ROD, RABBIT_FOOT]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for SPEED with ingredients: [NETHERITE_SCRAP, PRISMARINE_SHARD, NETHERITE_SCRAP, WIND_CHARGE, SPLASH_POTION, WIND_CHARGE, RABBIT_FOOT, BLAZE_ROD, RABBIT_FOOT]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: SUGAR
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_speed
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = NETHERITE_SCRAP
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = PRISMARINE_SHARD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = NETHERITE_SCRAP
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = WIND_CHARGE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = SPLASH_POTION
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = WIND_CHARGE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = RABBIT_FOOT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = BLAZE_ROD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = RABBIT_FOOT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for SPEED: NETHERITE_SCRAP + PRISMARINE_SHARD + NETHERITE_SCRAP + WIND_CHARGE + SPLASH_POTION + WIND_CHARGE + RABBIT_FOOT + BLAZE_ROD + RABBIT_FOOT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.glitch
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for GLITCH with 9 ingredients: [RESIN_BRICK, PITCHER_PLANT, RESIN_BRICK, TNT, OAK_BOAT, TNT, RESIN_BRICK, STICKY_PISTON, RESIN_BRICK]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for GLITCH with ingredients: [RESIN_BRICK, PITCHER_PLANT, RESIN_BRICK, TNT, OAK_BOAT, TNT, RESIN_BRICK, STICKY_PISTON, RESIN_BRICK]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: ENDER_PEARL
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_glitch
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = RESIN_BRICK
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = PITCHER_PLANT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = RESIN_BRICK
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = TNT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = OAK_BOAT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = TNT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = RESIN_BRICK
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = STICKY_PISTON
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = RESIN_BRICK
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for GLITCH: RESIN_BRICK + PITCHER_PLANT + RESIN_BRICK + TNT + OAK_BOAT + TNT + RESIN_BRICK + STICKY_PISTON + RESIN_BRICK
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.blindness
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for BLINDNESS with 9 ingredients: [OCHRE_FROGLIGHT, OBSIDIAN, OCHRE_FROGLIGHT, OBSIDIAN, ENDER_EYE, OBSIDIAN, OCHRE_FROGLIGHT, OBSIDIAN, OCHRE_FROGLIGHT]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for BLINDNESS with ingredients: [OCHRE_FROGLIGHT, OBSIDIAN, OCHRE_FROGLIGHT, OBSIDIAN, ENDER_EYE, OBSIDIAN, OCHRE_FROGLIGHT, OBSIDIAN, OCHRE_FROGLIGHT]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: INK_SAC
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_blindness
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = OCHRE_FROGLIGHT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = OBSIDIAN
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = OCHRE_FROGLIGHT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = OBSIDIAN
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = ENDER_EYE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = OBSIDIAN
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = OCHRE_FROGLIGHT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = OBSIDIAN
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = OCHRE_FROGLIGHT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for BLINDNESS: OCHRE_FROGLIGHT + OBSIDIAN + OCHRE_FROGLIGHT + OBSIDIAN + ENDER_EYE + OBSIDIAN + OCHRE_FROGLIGHT + OBSIDIAN + OCHRE_FROGLIGHT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.warden
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for WARDEN with 9 ingredients: [CALIBRATED_SCULK_SENSOR, CROSSBOW, CALIBRATED_SCULK_SENSOR, NETHERITE_SCRAP, MUSIC_DISC_CAT, DIAMOND_BLOCK, SCULK_CATALYST, DIAMOND_SWORD, SCULK_CATALYST]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for WARDEN with ingredients: [CALIBRATED_SCULK_SENSOR, CROSSBOW, CALIBRATED_SCULK_SENSOR, NETHERITE_SCRAP, MUSIC_DISC_CAT, DIAMOND_BLOCK, SCULK_CATALYST, DIAMOND_SWORD, SCULK_CATALYST]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: SCULK_SENSOR
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_warden
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = CALIBRATED_SCULK_SENSOR
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = CROSSBOW
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = CALIBRATED_SCULK_SENSOR
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = NETHERITE_SCRAP
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = MUSIC_DISC_CAT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = DIAMOND_BLOCK
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = SCULK_CATALYST
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = DIAMOND_SWORD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = SCULK_CATALYST
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for WARDEN: CALIBRATED_SCULK_SENSOR + CROSSBOW + CALIBRATED_SCULK_SENSOR + NETHERITE_SCRAP + MUSIC_DISC_CAT + DIAMOND_BLOCK + SCULK_CATALYST + DIAMOND_SWORD + SCULK_CATALYST
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.holy
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for HOLY with 9 ingredients: [EXPERIENCE_BOTTLE, SPECTRAL_ARROW, EXPERIENCE_BOTTLE, SPLASH_POTION, ENCHANTED_GOLDEN_APPLE, SPLASH_POTION, EXPERIENCE_BOTTLE, NETHERITE_PICKAXE, EXPERIENCE_BOTTLE]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for HOLY with ingredients: [EXPERIENCE_BOTTLE, SPECTRAL_ARROW, EXPERIENCE_BOTTLE, SPLASH_POTION, ENCHANTED_GOLDEN_APPLE, SPLASH_POTION, EXPERIENCE_BOTTLE, NETHERITE_PICKAXE, EXPERIENCE_BOTTLE]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: GOLDEN_APPLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_holy
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = EXPERIENCE_BOTTLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = SPECTRAL_ARROW
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = EXPERIENCE_BOTTLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = SPLASH_POTION
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = ENCHANTED_GOLDEN_APPLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = SPLASH_POTION
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = EXPERIENCE_BOTTLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = NETHERITE_PICKAXE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = EXPERIENCE_BOTTLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for HOLY: EXPERIENCE_BOTTLE + SPECTRAL_ARROW + EXPERIENCE_BOTTLE + SPLASH_POTION + ENCHANTED_GOLDEN_APPLE + SPLASH_POTION + EXPERIENCE_BOTTLE + NETHERITE_PICKAXE + EXPERIENCE_BOTTLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.heart
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for HEART with 9 ingredients: [GOLDEN_APPLE, DIAMOND, GOLDEN_APPLE, MUSIC_DISC_OTHERSIDE, TOTEM_OF_UNDYING, MUSIC_DISC_PIGSTEP, GOLDEN_APPLE, GOLDEN_CARROT, GOLDEN_APPLE]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for HEART with ingredients: [GOLDEN_APPLE, DIAMOND, GOLDEN_APPLE, MUSIC_DISC_OTHERSIDE, TOTEM_OF_UNDYING, MUSIC_DISC_PIGSTEP, GOLDEN_APPLE, GOLDEN_CARROT, GOLDEN_APPLE]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: HEART_OF_THE_SEA
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_heart
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = GOLDEN_APPLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = DIAMOND
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = GOLDEN_APPLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = MUSIC_DISC_OTHERSIDE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = TOTEM_OF_UNDYING
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = MUSIC_DISC_PIGSTEP
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = GOLDEN_APPLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = GOLDEN_CARROT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = GOLDEN_APPLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for HEART: GOLDEN_APPLE + DIAMOND + GOLDEN_APPLE + MUSIC_DISC_OTHERSIDE + TOTEM_OF_UNDYING + MUSIC_DISC_PIGSTEP + GOLDEN_APPLE + GOLDEN_CARROT + GOLDEN_APPLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.vampire
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for VAMPIRE with 9 ingredients: [HONEYCOMB, SEA_LANTERN, RESIN_BRICKS, SEA_LANTERN, ZOMBIE_HEAD, SEA_LANTERN, RESIN_BRICKS, SEA_LANTERN, HONEYCOMB]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for VAMPIRE with ingredients: [HONEYCOMB, SEA_LANTERN, RESIN_BRICKS, SEA_LANTERN, ZOMBIE_HEAD, SEA_LANTERN, RESIN_BRICKS, SEA_LANTERN, HONEYCOMB]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: REDSTONE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_vampire
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = HONEYCOMB
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = SEA_LANTERN
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = RESIN_BRICKS
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = SEA_LANTERN
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = ZOMBIE_HEAD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = SEA_LANTERN
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = RESIN_BRICKS
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = SEA_LANTERN
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = HONEYCOMB
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for VAMPIRE: HONEYCOMB + SEA_LANTERN + RESIN_BRICKS + SEA_LANTERN + ZOMBIE_HEAD + SEA_LANTERN + RESIN_BRICKS + SEA_LANTERN + HONEYCOMB
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.arrow
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for ARROW with 9 ingredients: [DIAMOND, DIAMOND, DIAMOND, ANVIL, BOW, ENCHANTING_TABLE, DIAMOND, DIAMOND, DIAMOND]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for ARROW with ingredients: [DIAMOND, DIAMOND, DIAMOND, ANVIL, BOW, ENCHANTING_TABLE, DIAMOND, DIAMOND, DIAMOND]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: ARROW
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_arrow
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = DIAMOND
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = DIAMOND
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = DIAMOND
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = ANVIL
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = BOW
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = ENCHANTING_TABLE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = DIAMOND
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = DIAMOND
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = DIAMOND
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for ARROW: DIAMOND + DIAMOND + DIAMOND + ANVIL + BOW + ENCHANTING_TABLE + DIAMOND + DIAMOND + DIAMOND
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.fire
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for FIRE with 9 ingredients: [FIRE_CHARGE, MAGMA_CREAM, FIRE_CHARGE, POTION, PEARLESCENT_FROGLIGHT, POTION, FIRE_CHARGE, ECHO_SHARD, FIRE_CHARGE]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for FIRE with ingredients: [FIRE_CHARGE, MAGMA_CREAM, FIRE_CHARGE, POTION, PEARLESCENT_FROGLIGHT, POTION, FIRE_CHARGE, ECHO_SHARD, FIRE_CHARGE]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: FIRE_CHARGE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_fire
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = FIRE_CHARGE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = MAGMA_CREAM
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = FIRE_CHARGE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = POTION
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = PEARLESCENT_FROGLIGHT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = POTION
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = FIRE_CHARGE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = ECHO_SHARD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = FIRE_CHARGE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for FIRE: FIRE_CHARGE + MAGMA_CREAM + FIRE_CHARGE + POTION + PEARLESCENT_FROGLIGHT + POTION + FIRE_CHARGE + ECHO_SHARD + FIRE_CHARGE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.lightning
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for LIGHTNING with 9 ingredients: [LIGHTNING_ROD, DIAMOND, LIGHTNING_ROD, DIAMOND, TRIDENT, DIAMOND, LIGHTNING_ROD, DIAMOND_AXE, LIGHTNING_ROD]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for LIGHTNING with ingredients: [LIGHTNING_ROD, DIAMOND, LIGHTNING_ROD, DIAMOND, TRIDENT, DIAMOND, LIGHTNING_ROD, DIAMOND_AXE, LIGHTNING_ROD]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: LIGHTNING_ROD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_lightning
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = LIGHTNING_ROD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = DIAMOND
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = LIGHTNING_ROD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = DIAMOND
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = TRIDENT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = DIAMOND
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = LIGHTNING_ROD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = DIAMOND_AXE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = LIGHTNING_ROD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for LIGHTNING: LIGHTNING_ROD + DIAMOND + LIGHTNING_ROD + DIAMOND + TRIDENT + DIAMOND + LIGHTNING_ROD + DIAMOND_AXE + LIGHTNING_ROD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.atlantis
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for ATLANTIS with 9 ingredients: [PRISMARINE_SHARD, HEART_OF_THE_SEA, PRISMARINE_SHARD, NAUTILUS_SHELL, TRIDENT, NAUTILUS_SHELL, PRISMARINE_CRYSTALS, CONDUIT, PRISMARINE_CRYSTALS]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for ATLANTIS with ingredients: [PRISMARINE_SHARD, HEART_OF_THE_SEA, PRISMARINE_SHARD, NAUTILUS_SHELL, TRIDENT, NAUTILUS_SHELL, PRISMARINE_CRYSTALS, CONDUIT, PRISMARINE_CRYSTALS]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: BARRIER
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_atlantis
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = PRISMARINE_SHARD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = HEART_OF_THE_SEA
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = PRISMARINE_SHARD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = NAUTILUS_SHELL
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = TRIDENT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = NAUTILUS_SHELL
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = PRISMARINE_CRYSTALS
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = CONDUIT
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = PRISMARINE_CRYSTALS
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for ATLANTIS: PRISMARINE_SHARD + HEART_OF_THE_SEA + PRISMARINE_SHARD + NAUTILUS_SHELL + TRIDENT + NAUTILUS_SHELL + PRISMARINE_CRYSTALS + CONDUIT + PRISMARINE_CRYSTALS
+[10:40:34] [Server thread/INFO]: [AstroPowers] Checking recipe path: recipes.adaptive
+[10:40:34] [Server thread/INFO]: [AstroPowers] Found recipe for ADAPTIVE with 9 ingredients: [ECHO_SHARD, NETHER_STAR, ECHO_SHARD, TOTEM_OF_UNDYING, ENCHANTED_BOOK, TOTEM_OF_UNDYING, ECHO_SHARD, ENDER_EYE, ECHO_SHARD]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Registering recipe for ADAPTIVE with ingredients: [ECHO_SHARD, NETHER_STAR, ECHO_SHARD, TOTEM_OF_UNDYING, ENCHANTED_BOOK, TOTEM_OF_UNDYING, ECHO_SHARD, ENDER_EYE, ECHO_SHARD]
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created ritual item: BARRIER
+[10:40:34] [Server thread/INFO]: [AstroPowers] Created recipe with key: astropowers:astropowers_ritual_adaptive
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set recipe pattern: ABC/DEF/GHI
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient A = ECHO_SHARD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient B = NETHER_STAR
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient C = ECHO_SHARD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient D = TOTEM_OF_UNDYING
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient E = ENCHANTED_BOOK
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient F = TOTEM_OF_UNDYING
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient G = ECHO_SHARD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient H = ENDER_EYE
+[10:40:34] [Server thread/INFO]: [AstroPowers] Set ingredient I = ECHO_SHARD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Successfully registered recipe for ADAPTIVE: ECHO_SHARD + NETHER_STAR + ECHO_SHARD + TOTEM_OF_UNDYING + ENCHANTED_BOOK + TOTEM_OF_UNDYING + ECHO_SHARD + ENDER_EYE + ECHO_SHARD
+[10:40:34] [Server thread/INFO]: [AstroPowers] Recipe registration completed.
+[10:40:34] [Server thread/INFO]: [AstroPowers] World border set for Overworld: 15000 blocks radius
+[10:40:34] [Server thread/INFO]: [AstroPowers] World border set for Nether: 15000 blocks radius
+[10:40:34] [Server thread/INFO]: [AstroPowers] World border set for End: 15000 blocks radius
+[10:40:34] [Server thread/INFO]: [AstroPowers] World border set for Overworld: 15000 blocks radius
+[10:40:34] [Server thread/INFO]: [AstroPowers] World border set for Overworld: 15000 blocks radius
+[10:40:34] [Server thread/WARN]: [AstroPowers] PlaceholderAPI not found! Placeholders will not be available.
+[10:40:34] [Server thread/INFO]: [AstroPowers] AstroPowers has been enabled!
+[10:40:34] [Server thread/INFO]: [spark] Starting background profiler...
+[10:40:34] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[10:40:34] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[10:40:34] [Server thread/INFO]: [Geyser-Spigot] 
+[10:40:34] [Server thread/INFO]: [Geyser-Spigot] Cargando Geyser versión 2.12.2-b1346 (git-master-f4f39b8)
+[10:40:34] [Server thread/INFO]: [Geyser-Spigot] 
+[10:40:34] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[10:40:35] [Server thread/INFO]: [Geyser-Spigot] Registered 199 custom block overrides.
+[10:40:35] [Server thread/INFO]: [Geyser-Spigot] Registered 2 custom block item overrides.
+[10:40:35] [Server thread/INFO]: [Geyser-Spigot] Registered 7 custom blocks.
+[10:40:36] [Server thread/INFO]: [RPEngine] Registered 200 model item slots with Geyser
+[10:40:36] [Server thread/INFO]: [RPEngine] Registered 256 3D armour slots with Geyser
+[10:40:36] [Server thread/INFO]: [Geyser-Spigot] Registered 457 custom items
+[10:40:37] [Server thread/INFO]: [RPEngine] Registered 800 model entity slots with Geyser
+[10:40:37] [Server thread/INFO]: [Geyser-Spigot] Registered 800 custom entities
+[10:40:37] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] Running STUN discovery through stun.cloudflare.com:3478 on udp/19132
+[10:40:37] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] Running STUN discovery through stun.l.google.com:19302 on udp/19132
+[10:40:37] [Server thread/INFO]: [Geyser-Spigot] Built-in signaling started on http://0.0.0.0:19132
+[10:40:37] [Server thread/INFO]: [Geyser-Spigot] ¡Listo (3,068 segundos)! ¡Escribe /geyser help para obtener ayuda!
+[10:40:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[10:40:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[10:40:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[10:40:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:1v1arena
+[10:40:37] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:maparena
+[10:40:37] [Server thread/INFO]: Running delayed init tasks
+[10:40:37] [Craft Scheduler Thread - 3 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[10:40:37] [Craft Scheduler Thread - 0 - Essentials/INFO]: [Essentials] Obteniendo información de versión...
+[10:40:37] [Server thread/INFO]: [com.fastasyncworldedit.bukkit.regions.WorldGuardFeature] Plugin 'WorldGuard' found. Using it now.
+[10:40:37] [Server thread/INFO]: [com.fastasyncworldedit.bukkit.FaweBukkit] Attempting to use plugin 'WorldGuard'
+[10:40:37] [Craft Scheduler Thread - 7 - PluginPortal/INFO]: [PluginPortal] Checking for updates...
+[10:40:37] [Craft Scheduler Thread - 10 - ExtendHopper/INFO]: [ExtendHopper] You are running the latest version of the plugin.
+[10:40:37] [Server thread/INFO]: Grim Version: 2.3.75-509db82
+[10:40:37] [Server thread/INFO]: Done (26.632s)! For help, type "help"
+[10:40:37] [Server thread/INFO]: [voicechat] Loading plugins
+[10:40:37] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)
+[10:40:37] [Server thread/INFO]: [voicechat] Initializing plugins
+[10:40:37] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)
+[10:40:37] [Server thread/INFO]: [SimplePets Debug] Targeting version: 26.3
+[10:40:37] [Server thread/INFO]: [SimplePets Debug] Initializing Inventories...
+[10:40:37] [Server thread/INFO]: [SimplePets Debug] Loading Customizable Inventories Files...
+[10:40:37] [Server thread/INFO]: [SimplePets Debug] Files have been loaded.
+[10:40:37] [Server thread/INFO]: [SimplePets ADDON] Loading addons in '5 SECONDS'
+[10:40:37] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454
+[10:40:37] [Craft Scheduler Thread - 12 - CombatGunSSS/INFO]: [CombatGunSSS] [UpdateChecker] Plugin is up to date (2.4.2).
+[10:40:37] [Craft Scheduler Thread - 11 - EnhancedSurvival/INFO]: [EnhancedSurvival] You are running the latest version for MC 26.3
+[10:40:37] [Server thread/INFO]: [MythicMobs] Loaded 5 dialog definition(s)
+[10:40:37] [Server thread/INFO]: [MythicMobs] Loaded 5 dialog definition(s)
+[10:40:38] [Craft Scheduler Thread - 1 - GrimAC/INFO]: You are using the latest version of GrimAC
+[10:40:38] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.cloudflare.com:3478 maps this host to 89.7.38.92:19132
+[10:40:38] [NetherNet Built-in Signaling-4-1/INFO]: [org.cloudburstmc.netty.util.nethernet.StunObserver] STUN discovery through stun.l.google.com:19302 maps this host to 89.7.38.92:19132
+[10:40:38] [Craft Scheduler Thread - 7 - PluginPortal/INFO]: [PluginPortal] Plugin Portal is up to date!
+[10:42:49] [Server thread/INFO]: Stopping server
+[10:42:49] [Server thread/INFO]: [EssentialsAntiBuild] Disabling EssentialsAntiBuild v2.22.0
+[10:42:49] [Server thread/INFO]: [EssentialsChat] Disabling EssentialsChat v2.22.0
+[10:42:49] [Server thread/INFO]: [FancyNpcs] (Server thread) INFO: FancyNpcs has been disabled.
+[10:42:49] [Server thread/INFO]: [SimplePets Debug] Saving player pets (if there are any)
+[10:42:49] [Server thread/INFO]: [SimplePets Debug] Generated debug information while disabling
+[10:42:49] [Server thread/INFO]: [Essentials] Disabling Essentials v2.22.0
+[10:42:50] [Server thread/INFO]: Unregistering com.sk89q.worldedit.bukkit.BukkitServerInterface from WorldEdit
+[10:42:50] [Server thread/INFO]: Saving players
+[10:42:50] [Server thread/INFO]: Saving worlds
+[10:42:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.00s
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[10:42:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[10:42:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[10:42:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:1v1arena
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:1v1arena'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:1v1arena'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:1v1arena'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:1v1arena' in 0.00s
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:1v1arena'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:1v1arena'
+[10:42:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:maparena
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:maparena'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:maparena'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:maparena'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:maparena' in 0.00s
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:maparena'
+[10:42:50] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:maparena'
+[10:42:50] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[10:42:50] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[10:42:50] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[10:42:50] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
+[10:42:50] [Thread-4/WARN]: Exception in thread "Thread-4" java.lang.NoClassDefFoundError: org/h2/api/ErrorCode
+[10:42:50] [Thread-4/WARN]: 	at org.h2.message.DbException.getJdbcSQLException(DbException.java:475)
+[10:42:50] [Thread-4/WARN]: 	at org.h2.message.DbException.get(DbException.java:212)
+[10:42:50] [Thread-4/WARN]: 	at org.h2.mvstore.db.Store.close(Store.java:402)
+[10:42:50] [Thread-4/WARN]: 	at org.h2.engine.Database.closeOpenFilesAndUnlock(Database.java:1261)
+[10:42:50] [Thread-4/WARN]: 	at org.h2.engine.Database.closeImpl(Database.java:1225)
+[10:42:50] [Thread-4/WARN]: 	at org.h2.engine.Database.close(Database.java:1144)
+[10:42:50] [Thread-4/WARN]: 	at org.h2.engine.OnExitDatabaseCloser.onShutdown(OnExitDatabaseCloser.java:85)
+[10:42:50] [Thread-4/WARN]: 	at org.h2.engine.OnExitDatabaseCloser.run(OnExitDatabaseCloser.java:114)
+[10:42:50] [Thread-4/WARN]: Caused by: java.lang.ClassNotFoundException: org.h2.api.ErrorCode
+[10:42:50] [Thread-4/WARN]: 	at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:377)
+[10:42:50] [Thread-4/WARN]: 	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:557)
+[10:42:50] [Thread-4/WARN]: 	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:490)
+[10:42:50] [Thread-4/WARN]: 	... 8 more
