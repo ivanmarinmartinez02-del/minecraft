@@ -5,8 +5,8 @@ flymode: true
 muted: false
 jailed: false
 ip-address: 100.67.138.29
-afk: false
-socialspy: false
+afk: true
+socialspy: true
 npc: false
 powertoolsenabled: true
 accepting-pay: true
@@ -18,7 +18,7 @@ timestamps:
   jail: 0
   onlinejail: 0
   logout: 1797851100137
-  login: 1797848903893
+  login: 1797851400170
 money: '0'
 last-account-name: Ivansico
 logoutlocation:
