@@ -1,41 +1,55 @@
 {
   "stats": {
-    "minecraft:used": {
-      "minecraft:stone_sword": 36
+    "minecraft:killed": {
+      "minecraft:creeper": 1
+    },
+    "minecraft:custom": {
+      "minecraft:talked_to_villager": 13,
+      "minecraft:time_since_rest": 74292,
+      "minecraft:walk_one_cm": 40115,
+      "minecraft:leave_game": 4,
+      "minecraft:mob_kills": 1,
+      "minecraft:walk_under_water_one_cm": 1822,
+      "minecraft:damage_taken": 2082,
+      "minecraft:damage_dealt": 1556,
+      "minecraft:play_time": 92960,
+      "minecraft:interact_with_beacon": 3,
+      "minecraft:jump": 183,
+      "minecraft:time_since_death": 74272,
+      "minecraft:drop": 2,
+      "minecraft:sprint_one_cm": 32037,
+      "minecraft:fall_one_cm": 2000,
+      "minecraft:total_world_time": 92960,
+      "minecraft:fly_one_cm": 332525,
+      "minecraft:walk_on_water_one_cm": 200,
+      "minecraft:deaths": 4
+    },
+    "minecraft:dropped": {
+      "minecraft:waxed_copper_bulb": 1,
+      "minecraft:birch_stairs": 1
     },
     "minecraft:killed_by": {
       "minecraft:player": 2,
       "minecraft:zombie": 1
     },
-    "minecraft:custom": {
-      "minecraft:time_since_rest": 46861,
-      "minecraft:walk_one_cm": 17099,
-      "minecraft:leave_game": 3,
-      "minecraft:walk_under_water_one_cm": 1100,
-      "minecraft:damage_taken": 2032,
-      "minecraft:damage_dealt": 851,
-      "minecraft:play_time": 65529,
-      "minecraft:interact_with_beacon": 3,
-      "minecraft:jump": 125,
-      "minecraft:time_since_death": 46841,
-      "minecraft:drop": 1,
-      "minecraft:sprint_one_cm": 16536,
-      "minecraft:fall_one_cm": 1775,
-      "minecraft:total_world_time": 65529,
-      "minecraft:fly_one_cm": 157981,
-      "minecraft:deaths": 4
-    },
-    "minecraft:picked_up": {
-      "minecraft:stone_sword": 2,
-      "minecraft:slime_ball": 6,
-      "minecraft:oak_sapling": 10
-    },
-    "minecraft:dropped": {
-      "minecraft:birch_stairs": 1
+    "minecraft:used": {
+      "minecraft:waxed_copper_bulb": 18,
+      "minecraft:stone_sword": 36,
+      "minecraft:rotten_flesh": 3,
+      "minecraft:diamond_pickaxe": 12
     },
     "minecraft:mined": {
       "minecraft:black_stained_glass": 1,
       "minecraft:oak_leaves": 4
+    },
+    "minecraft:picked_up": {
+      "minecraft:stone_sword": 2,
+      "minecraft:slime_ball": 6,
+      "minecraft:waxed_copper_bulb": 1,
+      "minecraft:gunpowder": 2,
+      "minecraft:oak_sapling": 10,
+      "minecraft:iron_ingot": 2,
+      "minecraft:rotten_flesh": 3
     }
   },
   "DataVersion": 5023
