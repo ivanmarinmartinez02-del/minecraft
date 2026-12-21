@@ -1,7 +1,7 @@
 teleportenabled: true
 teleportauto: false
 godmode: false
-flymode: false
+flymode: true
 muted: false
 jailed: false
 ip-address: 100.67.138.29
@@ -17,8 +17,8 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1797848232081
-  login: 1797846896685
+  logout: 1797851100137
+  login: 1797848903893
 money: '0'
 last-account-name: Ivansico
 logoutlocation:
@@ -32,8 +32,8 @@ logoutlocation:
 lastlocation:
   world: a7e8e47a-295a-47f3-838e-232b5091ced8
   world-name: world
-  x: 51.95261159065397
-  y: 78.61775452850924
-  z: 73.62248928466535
-  yaw: -165.750244140625
-  pitch: 19.350019454956055
+  x: -167.50808516058717
+  y: 61.477301181094454
+  z: 1.6124715292792737
+  yaw: 96.89993286132812
+  pitch: 8.399993896484375
