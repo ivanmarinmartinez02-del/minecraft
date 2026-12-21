@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 100.94.4.104
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1797811776516
+  login: 1797810670900
+money: '0'
+last-account-name: FernandtoKitKat
+lastlocation:
+  world: a7e8e47a-295a-47f3-838e-232b5091ced8
+  world-name: world
+  x: 19.5
+  y: 71.0
+  z: 6.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: a7e8e47a-295a-47f3-838e-232b5091ced8
+  world-name: world
+  x: 9.12595675933164
+  y: 64.0
+  z: -20.244346075978033
+  yaw: 159.60000610351562
+  pitch: -3.2999801635742188

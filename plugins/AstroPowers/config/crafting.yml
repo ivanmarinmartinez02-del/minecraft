@@ -1,0 +1,94 @@
+# Advanced Crafting System
+# Configure ritual system, particles, sounds, boss bars, and custom textures
+
+crafting:
+  # ============================================
+  # Ritual Settings
+  # ============================================
+  ritual_duration: 1800 # 30 minutes in seconds (exact timer)
+  non_cancellable: true # Rituals cannot be cancelled
+  inventory_preservation: true # Inventory is preserved after restart
+  potion_drop_enabled: true # Drop power potions instead of giving directly
+  
+  # ============================================
+  # Visual Effects
+  # ============================================
+  ritual_particles: true # Particle effects during rituals
+  beacon_beam_effect: true # Beacon beam particle effect (bedrock to world height)
+  server_announcements: true # Server-wide announcements at ritual start
+  
+  # Particle Effect Settings
+  particles:
+    beam_density: 2 # How dense the beam particles are (1-5)
+    beam_glow_size: 0.3 # Size of the glow effect (0.1-1.0)
+    beam_pulse_intensity: 10 # Intensity of pulsing effect (5-20)
+    power_particles_enabled: true # Power-specific particles during rituals
+    particle_visibility_range: 100 # Distance at which particles are visible
+  
+  # ============================================
+  # Sound Effects
+  # ============================================
+  ritual_sound: true # Sounds during rituals
+  end_portal_sound: true # End portal sound at ritual start
+  
+  # Sound Effect Settings
+  sounds:
+    ritual_start_volume: 1.0 # Volume of ritual start sounds (0.1-2.0)
+    ritual_ambient_volume: 0.5 # Volume of ambient sounds during ritual (0.1-1.0)
+    ritual_completion_volume: 1.0 # Volume of completion sounds (0.1-2.0)
+    end_portal_pitch: 1.0 # Pitch of end portal sound (0.5-2.0)
+    beacon_ambient_pitch: 1.2 # Pitch of beacon ambient sound (0.5-2.0)
+  
+  # ============================================
+  # Boss Bar Settings
+  # ============================================
+  boss_bars_enabled: true # Boss bars in all worlds
+  
+  boss_bars:
+    update_interval: 20 # How often boss bar is updated (in ticks, 20 = 1 second)
+    show_remaining_time: true # Show remaining time in boss bar
+    show_coordinates: true # Show coordinates in boss bar
+    show_dimension: true # Show dimension in boss bar
+    color: "YELLOW" # Color of boss bar (RED, BLUE, GREEN, YELLOW, PINK, PURPLE, WHITE)
+    style: "SOLID" # Style of boss bar (SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20)
+  
+  # ============================================
+  # Ritual Progress Settings
+  # ============================================
+  progress:
+    show_progress_messages: true # Show progress messages every 2 minutes
+    progress_message_interval: 120 # Interval for progress messages (in seconds)
+    show_boss_bar_progress: true # Show progress in boss bar
+    completion_announcement: true # Server-wide announcement at completion
+  
+  # ============================================
+  # Custom Model Data for Power Potions
+  # ============================================
+  # Set custom model data values to use custom textures for power potions
+  # Leave as null or 0 to use default potion textures
+  # Custom model data values must be integers (e.g., 1000, 1001, 1002)
+  # 
+  # Example:
+  #   flying: 1000    # Uses custom texture with model data 1000
+  #   strength: null   # Uses default potion texture
+  # 
+  # To use custom textures:
+  #   1. Create a resource pack with custom potion textures
+  #   2. Assign model data values to your textures in the resource pack
+  #   3. Set the corresponding values here (e.g., flying: 1000)
+  #   4. Players must have your resource pack installed to see custom textures
+  custom_model_data:
+    flying: null      # Custom model data for Flying power potion
+    strength: null    # Custom model data for Strength power potion
+    speed: null       # Custom model data for Speed power potion
+    glitch: null      # Custom model data for Glitch power potion
+    blindness: null   # Custom model data for Blindness power potion
+    warden: null      # Custom model data for Warden power potion
+    holy: null        # Custom model data for Holy power potion
+    heart: null       # Custom model data for Heart power potion
+    vampire: null     # Custom model data for Vampire power potion
+    arrow: null       # Custom model data for Arrow power potion
+    fire: null        # Custom model data for Fire power potion
+    lightning: null   # Custom model data for Lightning power potion
+    atlantis: null    # Custom model data for Atlantis power potion
+    adaptive: null    # Custom model data for Adaptive power potion

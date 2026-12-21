@@ -1,0 +1,17 @@
+lobby-world: world
+legacy-world-structure: true
+tips: true
+whitelist-worlds: false
+ignored-worlds:
+- world_nether
+- world_the_end
+reset-world: false
+spectating: true
+custom-teams: false
+default-language: en_us
+database:
+  enabled: false
+  url: jdbc:mysql://localhost:3306/hungergames
+  user: ''
+  password: ''
+  interval: 60 # Time in seconds after which data is saved to database

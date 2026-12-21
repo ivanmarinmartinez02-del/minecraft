@@ -1,0 +1,209 @@
+# Power Settings
+# Configure all 12 unique powers and their abilities
+
+powers:
+  flying:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Levitation"
+        description: "Give the nearest player 10 seconds of levitation level 2"
+        cooldown: 120 # 2 minutes in seconds
+        duration: 10 # 10 seconds
+        range: 10 # blocks
+        levitation_level: 2 # levitation level (1 = level 1, 2 = level 2, etc.)
+      ability2:
+        name: "Flight"
+        description: "Fly for 30 seconds at walking speed"
+        cooldown: 180 # 3 minutes in seconds
+        duration: 30 # 30 seconds
+        speed: 0.2 # walking speed
+    passive:
+      no_fall_damage: true
+      
+  strength:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Strength Boost"
+        description: "Get Strength 2 for 2 minutes"
+        cooldown: 300 # 5 minutes in seconds
+        duration: 120 # 2 minutes
+        strength_level: 2
+    passive:
+      double_damage: true
+      shield_cooldown_duration: 10 # seconds - set shield cooldown of opponent
+      
+  speed:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Dash"
+        description: "Dash 7 blocks forward"
+        cooldown: 15 # 30 seconds
+        distance: 7 # blocks
+    passive:
+      permanent_speed: 1
+      attack_speed_multiplier: 2.0
+      
+  glitch:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Teleport"
+        description: "Teleport up to 40 blocks in the direction you're looking (stops at blocks)"
+        cooldown: 90 # 1.5 minutes in seconds
+        distance: 40 # blocks - maximum range, stops at solid blocks
+    passive:
+      glowing_effect: true
+      glowing_range: 10 # blocks - players get glowing within this distance
+      blindness_chance: 0.2 # 20% (1/5)
+      blindness_duration: 5 # seconds
+      
+  blindness:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Blindness Aura"
+        description: "Give all players in 5 block radius 10 seconds of blindness (5 block visibility)"
+        cooldown: 120 # 2 minutes in seconds
+        radius: 5 # blocks
+        duration: 10 # seconds
+    passive:
+      blindness_chance: 0.25 # 25% (1/4)
+      blindness_duration: 5 # seconds
+      visibility_range: 5 # blocks visibility with passive effect
+      
+  warden:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Warden Beam"
+        description: "Shoot a warden beam that always does 7 hearts (14 HP) damage, even through armor. Stops at blocks but doesn't break them."
+        cooldown: 90 # 1 minute 30 seconds
+        damage: 14.0 # 7 hearts = 14 damage (always, regardless of armor)
+        range: 10 # blocks
+    passive:
+      extra_hearts: 4 # +2 hearts = 4 health
+      
+  holy:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Invisibility"
+        description: "Become invisible for 20 seconds"
+        cooldown: 30 # 30 seconds
+        duration: 20 # seconds
+      ability2:
+        name: "Extra Hearts"
+        description: "Get +2 hearts for 1 minute"
+        cooldown: 60 # 1 minute in seconds
+        duration: 60 # 1 minute
+        extra_hearts: 4 # +2 hearts = 4 health
+    passive:
+      pickaxe_efficiency: 10
+      pickaxe_fortune: 4
+      
+  heart:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Full Heal"
+        description: "Heal to 20 hearts (40 HP) for 1 minute"
+        cooldown: 300 # 5 minutes in seconds
+        duration: 60 # 1 minute in seconds
+        target_health: 40 # 20 hearts = 40 HP
+    passive:
+      extra_hearts: 10 # +5 hearts = 10 health
+      absorption_per_food: 0.5 # 0.5 absorption heart = 1 health
+      absorption_duration: 120 # 2 minutes in seconds (like golden apple)
+      
+  vampire:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Bleeding Strike"
+        description: "Make your target bleed (slowness + health loss)"
+        cooldown: 180 # 3 minutes in seconds
+        bleeding_duration: 30 # seconds
+        health_loss_per_second: 0.5
+        slowness_level: 1
+    passive:
+      lifesteal_enabled: true
+      lifesteal_amount: 1.0 # Half heart (1 HP) gained per 5 crits
+      
+  arrow:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Volley"
+        description: "Shoot 3 arrows at once in spread pattern"
+        cooldown: 30 # 30 seconds
+      ability2:
+        name: "Barrage"
+        description: "Shoot 20 arrows around you in all directions"
+        cooldown: 180 # 3 minutes in seconds
+    passive:
+      arrow_damage_boost: 1.0 # +1 damage to all arrows
+      
+  fire:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Fireball"
+        description: "Shoot a fireball like a ghast (3 hearts damage)"
+        cooldown: 30 # 30 seconds
+      ability2:
+        name: "Fire Trap"
+        description: "Set 3x3 blocks under nearest opponent on fire"
+        cooldown: 30 # 30 seconds
+        range: 10 # blocks
+    passive:
+      fire_resistance: true # Fire- and lava-immune
+      
+  lightning:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Lightning Strike"
+        description: "Strike lightning on nearest opponent (4 hearts damage)"
+        cooldown: 60 # 1 minute in seconds
+        range: 20 # blocks
+      ability2:
+        name: "Lightning Launch"
+        description: "Launch yourself 30 blocks into the air"
+        cooldown: 30 # 30 seconds
+    passive:
+      fall_damage_immunity: true # No fall damage
+      
+  atlantis:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Water Prison"
+        description: "Freeze the closest player within 12 blocks for 6 seconds with a particle box"
+        cooldown: 60 # 1 minute in seconds
+        range: 12 # blocks
+        duration: 6 # seconds
+      ability2:
+        name: "Wave Dash"
+        description: "Shoot a water beam from eye location in the direction you're looking, dealing 4 hearts damage and high knockback"
+        cooldown: 45 # 45 seconds
+        range: 12 # blocks - range of the beam
+        damage: 8.0 # 4 hearts = 8 HP
+    passive:
+      water_breathing: true # Permanent water breathing
+      dolphins_grace_in_water: true # Dolphin's Grace when feet in water
+      trident_damage_boost: 2 # +2 damage to tridents when feet in water
+      
+  adaptive:
+    enabled: true
+    abilities:
+      ability1:
+        name: "Adapt"
+        description: "Copy the last ability used against you and use it once (no cooldown, no expiration)"
+        cooldown: 0 # No cooldown
+    passive:
+      resistance_on_damage: true # Resistance I for 5 seconds when taking damage
+      resistance_duration: 5 # seconds
+      resistance_level: 1 # Resistance level (1 = Resistance I)

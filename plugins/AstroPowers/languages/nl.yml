@@ -1,0 +1,348 @@
+# AstroPowers Nederlandse Taalbestand
+# Nederlandse vertaling voor de plugin
+
+# Algemene Berichten
+prefix: "&1&lAstro&6&lPowers &r"
+no_permission: "&cJe hebt geen toestemming om dit commando te gebruiken!"
+power_gained: "&aJe hebt de &6{power} &akracht gekregen!"
+power_lost: "&cJe hebt de &6{power} &ckracht verloren!"
+ability_on_cooldown: "&cDeze vaardigheid heeft nog &6{time} &cseconden cooldown!"
+ability_used: "&aVaardigheid gebruikt: &6{ability}"
+player_not_found: "&cSpeler niet gevonden!"
+trust_added: "&aJe hebt &6{player} &avertrouwd!"
+trust_removed: "&cJe hebt het vertrouwen van &6{player} &cverwijderd!"
+ritual_started: "&aCrafting ritueel gestart! Duur: &630 minuten&a. Je kunt vrij bewegen tijdens het ritueel. &cHet ritueel kan niet worden geannuleerd!"
+ritual_completed: "&aRitueel voltooid! Krachtpotion gedropt!"
+ritual_completed_player: "&aJe {power} &aritueel is voltooid! De power potion is gedropt op de crafting table."
+ritual_completed_server: "&6[AstroPowers] &a{player} &aheeft het {power} &aritueel voltooid! De power potion is beschikbaar voor iedereen!"
+
+# Extra Berichten
+ritual_progress: "&eRitueel voortgang: &6{minutes} &eminuten over..."
+ritual_cannot_cancel: "&cJe kunt het ritueel niet annuleren! Het ritueel eindigt automatisch na 30 minuten."
+ritual_admin_cancelled: "&cAdmin: Alle crafting rituelen zijn geannuleerd!"
+ritual_no_active: "&cGeen actieve rituelen gevonden om te annuleren."
+recipe_created: "&aRecept voor &6{power} &a gemaakt!"
+recipe_removed: "&cRecept voor &6{power} &cverwijderd!"
+recipe_not_found: "&cGeen recept gevonden voor &6{power}&c!"
+config_reloaded: "&aConfiguratie herladen!"
+world_border_setup: "&aWereldgrenzen ingesteld voor alle werelden!"
+backup_created: "&aBackup gemaakt: &6{filename}"
+backup_restored: "&aBackup hersteld: &6{filename}"
+
+# Foutmeldingen
+error_loading_config: "&cFout bij het laden van de configuratie!"
+error_saving_data: "&cFout bij het opslaan van gegevens!"
+error_invalid_power: "&cOngeldige kracht: &6{power}"
+error_invalid_ingredient: "&cOngeldig ingrediënt: &6{ingredient}"
+error_recipe_too_long: "&cRecept heeft te veel ingrediënten (max 9)!"
+error_duplicate_power: "&cSpeler heeft deze kracht al!"
+error_max_powers_reached: "&cSpeler heeft al het maximum aantal krachten!"
+power_not_found: "&cKracht niet gevonden: &6{power}"
+
+# Effect Berichten
+effect_added_primary: "&a{power} &akracht toegevoegd aan &6{player} &aals primaire kracht!"
+effect_received_primary: "&aJe hebt de {power} &akracht ontvangen als je primaire kracht!"
+effect_added_secondary: "&a{power} &akracht toegevoegd aan &6{player} &aals secundaire kracht!"
+effect_received_secondary: "&aJe hebt de {power} &akracht ontvangen als je secundaire kracht!"
+effect_removed: "&a{power} &akracht verwijderd van &6{player}&a!"
+effect_lost: "&cJe hebt de {power} &ckracht verloren!"
+effect_not_found: "&cSpeler &6{player} &cheeft de {power} &ckracht niet!"
+effect_slots_full: "&cSpeler &6{player} &cheeft al het maximum aantal krachten (2)!"
+
+# Random Power Berichten
+random_power_given: "&aWillekeurige kracht {power} gegeven aan {player}!"
+random_power_received: "&aJe hebt een willekeurige kracht ontvangen: {power}!"
+no_available_powers: "&cGeen beschikbare krachten voor {player} (alle krachten al bezeten of uitgeschakeld)!"
+
+# Texture pack (action bar iconen) Berichten
+texturepack_enabled: "&aAction bar texture pack iconen ingeschakeld!"
+texturepack_disabled: "&aAction bar texture pack iconen uitgeschakeld (emoji worden gebruikt)."
+texturepack_beta_only: "&cTexture pack iconen zijn alleen beschikbaar wanneer beta-modus is ingeschakeld. Schakel beta_mode in config/general.yml in."
+
+# Ritueel aankondiging en boss bar (geen prefix)
+ritual_announcement_start: "&6[AstroPowers] &e{player} &eheeft een {power} &eritueel gestart!"
+ritual_location_line: "&7Locatie: &f{dimension} &7X:&f{x} &7Y:&f{y} &7Z:&f{z}"
+ritual_bossbar_title: "&6{power} &eRitueel door {player}"
+ritual_bossbar_time_remaining: "&7Tijd over: &f{time}"
+dimension_overworld: "&aOverworld"
+dimension_nether: "&cNether"
+dimension_end: "&5End"
+
+# Reduced effects (particles/sounds) Berichten
+reducedeffects_enabled: "&aVerminderde effecten ingeschakeld (minder particles en geluiden)."
+reducedeffects_disabled: "&aVerminderde effecten uitgeschakeld (volledige particles en geluiden)."
+
+# Info Berichten
+info_powers_list: "&6{player} &eheeft de volgende krachten: &a{powers}"
+info_trusted_players: "&6{player} &evertrouwt: &a{trusted}"
+info_recipe_help: "&eGebruik &6/astropowers recipe help &evoor meer informatie!"
+info_ability_help: "&eGebruik &6/ability1-4 &evoor vaardigheden!"
+info_trust_help: "&eGebruik &6/trust <add/remove/list> <player> &evoor het vertrouwenssysteem!"
+
+# Command Usage Messages
+usage_main: "&cUsage: /astropowers <help|withdraw|effect|recipe|reload|gui> [action] [args...]"
+usage_effect: "&cUsage: /astropowers effect <add|remove|list> [args...]"
+usage_effect_add: "&cUsage: /astropowers effect add <player> <power>"
+usage_effect_remove: "&cUsage: /astropowers effect remove <player> <power>"
+usage_effect_list: "&cUsage: /astropowers effect list <player>"
+usage_recipe: "&cUsage: /astropowers recipe <list|view> [args...]"
+usage_recipe_view: "&cUsage: /astropowers recipe view <power>"
+usage_withdraw: "&cUsage: /astropowers withdraw <power>"
+usage_trust: "&cUsage: /trust <add|remove|list> [player]"
+usage_debug: "&cUsage: /astropowers debug <cooldowns|data> [player]"
+usage_debug_cooldowns: "&cUsage: /astropowers debug cooldowns <player>"
+usage_debug_data: "&cUsage: /astropowers debug data <player>"
+usage_randompower: "&cUsage: /astropowers randompower <player>"
+usage_clearpowers: "&cUsage: /astropowers clearpowers <player>"
+usage_reset: "&cUsage: /astropowers reset <player|all>"
+
+# Kracht Berichten
+power_disabled: "&cKracht {power} is uitgeschakeld!"
+power_already_has: "&cSpeler {player} heeft de {power} kracht al!"
+power_doesnt_have: "&cSpeler {player} heeft de {power} kracht niet!"
+power_added: "&a{power} kracht toegevoegd aan {player}!"
+power_removed: "&a{power} kracht verwijderd van {player}!"
+power_withdrawn: "&aJe hebt de {power} kracht ingetrokken en ontvangen als potion!"
+power_no_powers: "&7Je hebt geen krachten!"
+power_available: "&7Beschikbare krachten:"
+power_list_header: "&6=== {player}'s Krachten ==="
+power_no_powers_assigned: "&7Geen krachten toegewezen"
+power_primary: "&ePrimair: {power}"
+power_secondary: "&eSecundair: {power}"
+power_trusted_header: "&6=== Vertrouwde Spelers ==="
+power_no_trusted: "&7Geen vertrouwde spelers"
+power_trusted_entry: "&e- {name}"
+
+# Vaardigheid Berichten
+ability_no_primary: "&cJe hebt geen primaire kracht toegewezen!"
+ability_no_secondary: "&cJe hebt geen secundaire kracht toegewezen!"
+ability_no_ability: "&cDeze kracht heeft geen vaardigheid {number}!"
+ability_use_effect_add: "&7Gebruik /astropowers effect add <player> <power> om een kracht toe te voegen."
+
+# Ability Mode Berichten
+ability_mode_set: "&aJe ability mode voor {power} &ais nu ingesteld op: &6{mode}"
+ability_mode_off: "&aJe ability mode voor {power} &ais nu uitgeschakeld (default)"
+ability_mode_invalid: "&cOngeldige power. Gebruik /abilitymode <power>"
+ability_mode_invalid_power: "&cOngeldige power naam: &6{power}"
+ability_mode_no_power: "&cJe hebt de {power} &cpower niet"
+ability_mode_no_arrows: "&cJe hebt geen arrows in je inventory"
+
+# Vertrouwen Berichten
+trust_system_disabled: "&cHet vertrouwenssysteem is uitgeschakeld!"
+trust_cannot_trust_self: "&cJe kunt jezelf niet vertrouwen!"
+trust_already_trusted: "&e{player} is al vertrouwd!"
+trust_not_trusted: "&e{player} is niet vertrouwd!"
+
+# Gevecht Berichten
+combat_shield_cooldown: "&cJe schild heeft een cooldown van {duration} seconden!"
+combat_shield_cooldown_given: "&aJe hebt {player}'s schild een cooldown gegeven!"
+combat_blinded: "&aJe hebt {player} verblind! (Zicht beperkt tot 5 blokken)"
+combat_lifesteal: "&cLevensdiefstal! Je bent een half hart genezen! ({count}/5 crits)"
+combat_vampire_crit: "&7Vampier crit: {count}/5 ({remaining} tot levensdiefstal)"
+combat_cannot_attack_trusted: "&eJe kunt je vertrouwde vrienden niet aanvallen!"
+combat_cannot_attack_teammate: "&eJe kunt geen powers gebruiken tegen je teammates!"
+combat_cannot_attack_creative: "&eJe kunt spelers in creatieve modus niet aanvallen!"
+teams_beta_only: "&cTeams zijn alleen beschikbaar wanneer beta-modus is ingeschakeld. Schakel beta_mode in config/general.yml in."
+teams_disabled: "&cHet teamsysteem is uitgeschakeld in de config!"
+combat_no_target_found: "&cGeen doel gevonden!"
+all_powers_removed: "&aAlle krachten verwijderd van {player}! ({count} krachten verwijderd)"
+all_powers_lost: "&cAl je krachten zijn verwijderd! ({count} krachten verloren)"
+
+# Vlieg Kracht Berichten
+flying_no_player_nearby: "&cGeen speler gevonden in de buurt!"
+flying_levitation_given: "&a{target} krijgt levitatie level {level} voor {duration} seconden!"
+flying_levitation_received: "&aJe krijgt levitatie level {level} van {player}!"
+
+# Teleportatie Berichten
+teleport_no_safe_location: "&cGeen veilige teleportatie locatie gevonden!"
+teleport_success_max: "&aGeteleporteerd {distance} blokken (maximaal bereik)!"
+teleport_success_blocked: "&eGeteleporteerd {distance} blokken (gestopt bij blok)"
+
+# Blindheid Berichten
+blindness_players_blinded: "&a{count} spelers verblind! (Zicht beperkt tot {range} blokken)"
+
+# Warden Berichten
+warden_beam_hit_player: "&cWarden straal raakte je voor 7 harten schade!"
+warden_beam_hit_target: "&aWarden straal raakte {player} voor 7 harten!"
+warden_beam_hit_mob: "&aWarden straal raakte {mob} voor 7 harten!"
+warden_beam_success: "&aWarden straal succesvol afgevuurd!"
+warden_beam_miss: "&eWarden straal geschoten door de lucht!"
+
+# Heilig Berichten
+holy_extra_hearts_gone: "&cJe extra harten zijn verdwenen!"
+holy_extra_hearts_gained: "&aJe hebt nu 20 harten (40 HP) voor {duration} seconden!"
+
+# Vuur Berichten
+fire_no_player_10_blocks: "&cGeen speler gevonden binnen 10 blokken!"
+fire_trap_placed: "&aJe hebt vuur onder {player} geplaatst!"
+fire_trap_received: "&c{player} heeft vuur onder je geplaatst!"
+
+# Bliksem Berichten
+lightning_no_player_20_blocks: "&cGeen speler gevonden binnen 20 blokken!"
+lightning_strike_hit: "&aBliksem raakte {player} voor 4 harten schade!"
+lightning_strike_received: "&c{player}'s bliksem raakte je voor 4 harten schade!"
+lightning_launch: "&aJe wordt 30 blokken de lucht in gelanceerd!"
+
+# Atlantis Berichten
+atlantis_no_player_nearby: "&cGeen speler gevonden in de buurt!"
+atlantis_water_prison_trapped: "&aJe hebt {player} bevroren in een watergevangenis!"
+atlantis_water_prison_received: "&c{player} heeft je bevroren in een watergevangenis voor {duration} seconden!"
+atlantis_wave_dash_hit: "&aWaterstraal raakte {player} voor 4 hartjes schade!"
+atlantis_wave_dash_received: "&c{player}'s waterstraal raakte je voor 4 hartjes schade!"
+
+# Adaptive Berichten
+adaptive_no_ability_copied: "&cEr is nog geen ability tegen je gebruikt!"
+adaptive_ability_expired: "&cDe gekopieerde ability is verlopen!"
+adaptive_ability_used: "&aJe hebt de gekopieerde ability gebruikt: {ability}!"
+adaptive_invalid_ability: "&cDe gekopieerde ability is ongeldig!"
+adaptive_cannot_copy_adaptive: "&cJe kunt de ADAPTIVE ability niet kopiëren!"
+
+# Zicht Berichten
+vision_restored: "&aJe zicht is hersteld!"
+vision_limited: "&cJe zicht is beperkt tot {range} blokken voor {duration} seconden!"
+
+# Recept Berichten
+recipe_ingredients: "&7Ingrediënten: {ingredients}"
+recipe_saved: "&aRecept voor {power} opgeslagen!"
+recipe_ingredients_count: "&7Een recept moet tussen 2 en 9 ingrediënten hebben!"
+recipe_unknown_power: "&cOnbekende kracht: {power}"
+recipe_available_powers: "&cBeschikbare krachten: {powers}"
+recipe_not_found_for_power: "&cGeen recept gevonden voor {power}"
+recipe_removed_success: "&aRecept voor {power} verwijderd!"
+recipe_current: "&aHuidig Recept:"
+recipe_ingredients_list: "&7Ingrediënten: {ingredients}"
+recipe_ingredient_count: "&7Aantal ingrediënten: {count}"
+recipe_edit_instructions: "&eOm dit recept te bewerken:"
+recipe_edit_step1: "&71. Verwijder huidig recept: &c/astropowers recipe remove {power}"
+recipe_edit_step2: "&72. Maak nieuw recept: &a/astropowers recipe create {power} <ingredient1> <ingredient2> ..."
+recipe_edit_step3: "&73. Of bewerk direct in &eplugins/AstroPowers/recipes.yml"
+recipe_no_recipes: "&c⚠️ Geen recepten gevonden!"
+recipe_create_help: "&eGebruik: &a/astropowers recipe create <power> <ingredient1> <ingredient2> ..."
+recipe_total_found: "&a✅ Totaal {count} recepten gevonden!"
+recipe_config_info: "&6🔧 Configuratie:"
+recipe_edit_location: "&7• Bewerk recepten in: &eplugins/AstroPowers/recipes.yml"
+recipe_reload_config: "&7• Herlaad configuratie: &e/astropowers reload"
+recipe_view_no_recipe: "&cGeen recept gevonden voor {power}"
+
+# Herlaad Berichten
+reload_config: "&aConfiguratie herladen!"
+reload_recipes: "&aRecepten herladen!"
+reload_world_borders: "&aWereldgrenzen herladen!"
+reload_all_success: "&aAlle configuraties succesvol herladen!"
+reload_error: "&cFout tijdens herladen: {error}"
+
+# GUI Berichten
+gui_player_only: "&cDit commando kan alleen door spelers worden gebruikt!"
+gui_help_player_only: "&cHulp is alleen beschikbaar voor spelers!"
+
+# Actie Balk Berichten
+action_bar_test: "&aActie balk testen voor {player}..."
+action_bar_test_complete: "&aActie balk test voltooid! Controleer de actie balk boven je hotbar."
+
+# Hulp Berichten
+help_header: "&6═══════════════════════════════════════"
+help_title: "&6           &lAstroPowers Hulp&r &6v2.4.0"
+help_plugin_version: "&7Plugin versie: &f{version}"
+help_minecraft_version: "&7Minecraft versie: &f1.21+"
+help_category_commands: "&e&l📋 Commando's:"
+help_category_powers: "&d&l⚡ Krachten:"
+help_category_admin: "&c&l👑 Admin:"
+help_category_crafting: "&a&l🔨 Crafting:"
+help_general_commands: "&e&l📋 Algemene Commando's:"
+help_show_help: "&7/astropowers help &8- &fToon deze uitgebreide hulp"
+help_withdraw_power: "&7/astropowers withdraw <power> &8- &fTrek een kracht in als drinkbare potion"
+help_player_commands: "&b&l🎮 Speler Commando's:"
+help_ability1: "&7/ability1 &8- &fGebruik eerste vaardigheid van primaire kracht"
+help_ability2: "&7/ability2 &8- &fGebruik tweede vaardigheid van primaire kracht"
+help_ability3: "&7/ability3 &8- &fGebruik eerste vaardigheid van secundaire kracht"
+help_ability4: "&7/ability4 &8- &fGebruik tweede vaardigheid van secundaire kracht"
+help_ability_mode: "&7/abilitymode <power> &8- &fToggle ability mode voor een power (gebruik inventory arrows)"
+help_trust_section: "&a&l🤝 Trust Commando's:"
+help_trust_add: "&7/trust add <player> &8- &fVertrouw een speler (jouw powers raken hen niet)"
+help_trust_remove: "&7/trust remove <player> &8- &fVerwijder vertrouwen van een speler"
+help_trust_list: "&7/trust list &8- &fToon vertrouwde spelers"
+help_trust_system: "&7• &fTrust Systeem &8- &7Eénrichting: jouw powers slaan over wie jij vertrouwt"
+help_tip_trust: "&7• &fGebruik &e/trust add <player> &7zodat jouw powers vrienden niet raken"
+help_team_section: "&3&l👥 Team Commando's:"
+help_team_create: "&7/astropowers team create <naam> &8- &fMaak een nieuw team aan"
+help_team_join: "&7/astropowers team join <naam> &8- &fJoin een team (als uitgenodigd)"
+help_team_accept: "&7/astropowers team accept <naam> &8- &fAccepteer een team uitnodiging"
+help_team_leave: "&7/astropowers team leave <naam> &8- &fVerlaat een team"
+help_team_list: "&7/astropowers team list &8- &fToon al je teams"
+help_team_info: "&7/astropowers team info <naam> &8- &fToon team informatie"
+help_team_invites: "&7/astropowers team invites &8- &fToon openstaande uitnodigingen"
+help_team_settings: "&7/astropowers team settings &8- &fTeam beheer commando's"
+help_team_settings_invite: "&7  settings invite <speler> <team> &8- &fNodig een speler uit (leider/admin)"
+help_team_settings_kick: "&7  settings kick <speler> <team> &8- &fKick een speler (leider/admin)"
+help_team_settings_name: "&7  settings name <nieuwe_naam> <team> &8- &fWijzig team naam (leider)"
+help_team_settings_transfer: "&7  settings transfer <speler> <team> &8- &fDraag leiderschap over (leider)"
+help_team_settings_admin_add: "&7  settings admin add <speler> <team> &8- &fVoeg admin toe (leider)"
+help_team_settings_admin_remove: "&7  settings admin remove <speler> <team> &8- &fVerwijder admin (leider)"
+help_admin_commands: "&c&l👑 Admin Commando's:"
+help_effect_add: "&7/astropowers effect add <player> <power> &8- &fGeef een speler een kracht"
+help_effect_remove: "&7/astropowers effect remove <player> <power> &8- &fVerwijder een kracht van een speler"
+help_effect_list: "&7/astropowers effect list <player> &8- &fToon alle krachten van een speler"
+help_power_management: "&6&l⚡ Kracht Beheer:"
+help_random_power: "&7/astropowers randompower <player> &8- &fGeef een willekeurige kracht aan een speler"
+help_clear_powers: "&7/astropowers clearpowers <player> &8- &fVerwijder alle krachten van een speler"
+help_reset_cooldowns: "&7/astropowers reset <player|all> &8- &fReset ability cooldowns voor speler(s)"
+help_recipe_management: "&a&l🔧 Recept Beheer:"
+help_recipe_list: "&7/astropowers recipe list &8- &fToon alle recepten"
+help_recipe_view: "&7/astropowers recipe view <power> &8- &fBekijk recept in crafting GUI"
+
+# Reset Cooldown Messages
+reset_cooldowns_all_success: "&aReset cooldowns voor &6{count} &aonline spelers."
+reset_cooldowns_all_note: "&eOpmerking: Dit heeft alleen invloed op online spelers. Offline spelers krijgen hun cooldowns gereset wanneer ze joinen."
+reset_cooldowns_player_success: "&aReset &6{count} &acooldowns voor speler: &6{player}"
+reset_cooldowns_player_notification: "&aJe ability cooldowns zijn gereset door een administrator."
+help_gui: "&7/astropowers gui &8- &fOpen interactief recept beheer GUI"
+help_server_management: "&d&l⚙️ Server Beheer:"
+help_reload: "&7/astropowers reload &8- &fHerlaad alle configuraties"
+help_available_powers: "&d&l⚡ Beschikbare Krachten:"
+help_flying_desc: "&bVliegen &8- &fGeen valschade, levitatie (10s) en vlucht (30s)"
+help_strength_desc: "&cKracht &8- &fDubbele schade tegen mobs, schild uitschakelen tegen spelers"
+help_speed_desc: "&eSnelheid &8- &fPermanente Snelheid 1, 2x aanvalssnelheid en dash (7 blokken)"
+help_glitch_desc: "&5Glitch &8- &fGloeiend effect voor anderen, 20% blindheid kans en teleportatie"
+help_blindness_desc: "&8Blindheid &8- &f25% blindheid kans bij aanval, aura (5 blok zicht)"
+help_warden_desc: "&1Warden &8- &f+2 harten en 7-hart warden straal (10 blok bereik, stopt bij blokken)"
+help_holy_desc: "&6Heilig &8- &fEfficiëntie 10 + Fortuin 4 op houwelen, onzichtbaarheid (20s)"
+help_heart_desc: "&dHart &8- &f+5 harten, absorptie per voedsel en volledige genezing vaardigheid"
+help_vampire_desc: "&4Vampier &8- &fLevensdiefstal per crit hit, volledige genezing bij doden en bloeding vaardigheid"
+help_arrow_desc: "&aPijl &8- &f+1 pijl schade, salvo (3 pijlen) en spervuur (20 pijlen). Gebruik /abilitymode arrow om inventory arrow mode te toggle"
+help_fire_desc: "&cVuur &8- &fVuur-immuun, vuurbal en vuur val (3x3 blokken)"
+help_lightning_desc: "&eBliksem &8- &fGeen valschade, blikseminslag en lancering (30 blokken)"
+help_atlantis_desc: "&9Atlantis &8- &fWaterademhaling, Dolphin's Grace in water, +2 drietand schade, bevriezingsval en waterstraal"
+help_adaptive_desc: "&dAdaptief &8- &fWeerstand bij schade, kopieer en gebruik laatste ability gebruikt tegen je (geen cooldown, geen verloop)"
+help_important_features: "&a&l✨ Belangrijke Functies:"
+help_action_bar: "&7• &fReal-time Actie Balk &8- &7Live kracht weergave boven hotbar"
+help_recipe_editor: "&7• &fInteractieve Recept Editor &8- &7Sleep & zet GUI voor recepten"
+help_ritual_system: "&7• &fServer-brede Ritueel Systeem &8- &7Boss balken in alle werelden"
+help_beacon_effects: "&7• &fBaken Straal Effecten &8- &7Visuele effecten tijdens rituelen"
+help_potion_system: "&7• &fKracht Potion Systeem &8- &7Krachten als drinkbare potions"
+help_team_system: "&7• &fTeam Systeem &8- &7Team op met vrienden, geen negatieve effecten tussen members"
+help_crafting_system: "&6&l🔨 Crafting Systeem:"
+help_craft_powers: "&7• &fMaak kracht recepten op crafting table"
+help_custom_textures: "&7• &fCustom textures via custom model data in config/crafting.yml"
+help_start_rituals: "&7• &fStart 30-minuten rituelen voor krachten"
+help_potion_drops: "&7• &fKracht potions worden gedropt na voltooiing"
+help_other_players: "&7• &fAndere spelers kunnen potions oppakken"
+help_tips: "&9&l💡 Tips:"
+help_tip_abilities: "&7• &fGebruik &e/ability1-4 &7voor snelle toegang tot vaardigheden"
+help_tip_ability_mode: "&7• &fGebruik &e/abilitymode <power> &7om ability modes te toggle (bijv. gebruik inventory arrows)"
+help_tip_team: "&7• &fMaak teams met &e/astropowers team create &7om negatieve effecten tussen members te voorkomen"
+help_tip_withdraw: "&7• &fKrachten kunnen worden ingetrokken als potions met &e/astropowers withdraw"
+help_tip_action_bar: "&7• &fActie balk toont je actieve krachten en cooldowns"
+help_footer: "&7Voor meer info: &f/astropowers recipe list"
+
+# Unknown Commands
+unknown_subcommand: "&cUnknown subcommand: {subcommand}"
+available_subcommands: "&7Beschikbare subcommando's: effect, recipe, reload, gui, trust, team, randompower, clearpowers, reset, abilitymode, ability1, ability2, ability3, ability4"
+unknown_action: "&cUnknown action: {action}"
+available_actions: "&7Beschikbare acties: list, view"
+
+# Potion Berichten
+potion_display_name: "{power} Kracht Potion"
+potion_lore_line1: "&7Drink deze potion om de"
+potion_lore_line2: "&7{power} &7kracht te krijgen!"
+potion_lore_line3: ""
+potion_lore_line4: "&eRechts-klik om te consumeren"

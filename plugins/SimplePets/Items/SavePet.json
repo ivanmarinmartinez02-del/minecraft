@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "item": {
+    "components": {
+      "minecraft:lore": [
+        "&7Click here to save your current",
+        "&7pet for you to spawn later"
+      ],
+      "minecraft:custom_name": "&#E3C79A&lSave Pet"
+    },
+    "count": 1,
+    "id": "minecraft:chain_command_block"
+  }
+}

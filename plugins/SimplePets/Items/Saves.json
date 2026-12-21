@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "item": {
+    "components": {
+      "minecraft:lore": [
+        "&7",
+        "&7View the pets you have saved"
+      ],
+      "minecraft:custom_name": "&#E3C79A&lPet Saves"
+    },
+    "count": 1,
+    "id": "minecraft:command_block"
+  }
+}

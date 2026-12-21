@@ -1,0 +1,42 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:stone_sword": 36
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 2,
+      "minecraft:zombie": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 46861,
+      "minecraft:walk_one_cm": 17099,
+      "minecraft:leave_game": 3,
+      "minecraft:walk_under_water_one_cm": 1100,
+      "minecraft:damage_taken": 2032,
+      "minecraft:damage_dealt": 851,
+      "minecraft:play_time": 65529,
+      "minecraft:interact_with_beacon": 3,
+      "minecraft:jump": 125,
+      "minecraft:time_since_death": 46841,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 16536,
+      "minecraft:fall_one_cm": 1775,
+      "minecraft:total_world_time": 65529,
+      "minecraft:fly_one_cm": 157981,
+      "minecraft:deaths": 4
+    },
+    "minecraft:picked_up": {
+      "minecraft:stone_sword": 2,
+      "minecraft:slime_ball": 6,
+      "minecraft:oak_sapling": 10
+    },
+    "minecraft:dropped": {
+      "minecraft:birch_stairs": 1
+    },
+    "minecraft:mined": {
+      "minecraft:black_stained_glass": 1,
+      "minecraft:oak_leaves": 4
+    }
+  },
+  "DataVersion": 5023
+}

@@ -1,0 +1,345 @@
+# ========================================
+# AstroPowers Recipe Configuration
+# ========================================
+# 
+# This configuration file defines custom crafting recipes for powers.
+# Each power can have a unique recipe with 2-9 ingredients.
+#
+# ========================================
+# HOW TO USE:
+# ========================================
+#
+# 1. COMMAND LINE EDITOR:
+#    /astropowers recipe create <power> <ingredient1> <ingredient2> [ingredient3...]
+#    /astropowers recipe edit <power>          # Show current recipe and instructions
+#    /astropowers recipe remove <power>        # Remove a recipe
+#    /astropowers recipe list                  # Show all recipes
+#    /astropowers recipe help                  # Show detailed help
+#
+# 2. DIRECT CONFIG EDIT:
+#    Edit this file directly and use /astropowers reload
+#
+# 3. GUI EDITOR:
+#    /astropowers gui                          # Opens the recipe help interface
+#
+# ========================================
+# RECIPE STRUCTURE:
+# ========================================
+#
+# <power_name>:
+#   power: <POWER_NAME>           # Power name (must match exactly)
+#   ingredients:                  # List of ingredients (2-9 items)
+#     - <MATERIAL_NAME>          # Minecraft material name
+#     - <MATERIAL_NAME>          # Next ingredient
+#     - ...                      # Maximum 9 ingredients
+#
+# ========================================
+# AVAILABLE POWERS:
+# ========================================
+#
+# - FLYING      (Flying)
+# - STRENGTH    (Strength)
+# - SPEED       (Speed)
+# - GLITCH      (Glitch effect)
+# - BLINDNESS   (Blindness)
+# - WARDEN      (Warden effect)
+# - HOLY        (Holy effect)
+# - HEART       (Extra hearts)
+# - VAMPIRE     (Vampire effect)
+# - ARROW       (Arrow effect)
+# - FIRE        (Fire effect)
+# - LIGHTNING   (Lightning effect)
+#
+# ========================================
+# EXAMPLES:
+# ========================================
+#
+# Simple 2-ingredient recipe:
+# flying:
+#   power: FLYING
+#   ingredients:
+#     - FEATHER
+#     - SUGAR
+#
+# Complex 5-ingredient recipe:
+# strength:
+#   power: STRENGTH
+#   ingredients:
+#     - BLAZE_ROD
+#     - IRON_INGOT
+#     - REDSTONE
+#     - GOLD_INGOT
+#     - DIAMOND
+#
+# ========================================
+# CRAFTING GRID LAYOUT:
+# ========================================
+#
+# The ingredients are automatically placed in a 3x3 crafting grid:
+#
+# ┌─────────┬─────────┬─────────┐
+# │ Ingred 1│ Ingred 2│ Ingred 3│
+# ├─────────┼─────────┼─────────┤
+# │ Ingred 4│ Ingred 5│ Ingred 6│
+# ├─────────┼─────────┼─────────┤
+# │ Ingred 7│ Ingred 8│ Ingred 9│
+# └─────────┴─────────┴─────────┘
+#
+# ========================================
+# TIPS:
+# ========================================
+#
+# - Use rare materials for powerful powers
+# - Test recipes in creative mode before going live
+# - Use /astropowers recipe edit <power> to view current recipes
+# - Reload config with /astropowers reload after changes
+# - All Minecraft materials are available as ingredients
+#
+# ========================================
+# EXAMPLE RECIPES:
+# ========================================
+
+recipes:
+  # FLYING Power - Flying
+  # Pattern: Feather | End Crystal | Breeze Rod
+  #          Phantom Membrane | Music Disc (Otherside) | Phantom Membrane
+  #          Breeze Rod | End Crystal | Feather
+  flying:
+    power: FLYING
+    ingredients:
+      - FEATHER                  # Feather (top-left)
+      - END_CRYSTAL              # End crystal (top-middle)
+      - BREEZE_ROD               # Breeze rod (top-right)
+      - PHANTOM_MEMBRANE         # Phantom membrane (middle-left)
+      - MUSIC_DISC_OTHERSIDE     # Music Disc Otherside (center)
+      - PHANTOM_MEMBRANE         # Phantom membrane (middle-right)
+      - BREEZE_ROD               # Breeze rod (bottom-left)
+      - END_CRYSTAL              # End crystal (bottom-middle)
+      - FEATHER                  # Feather (bottom-right)
+
+  # STRENGTH Power - Strength
+  # Pattern: Glistening Melon | Heart of the Sea | Glistening Melon
+  #          Nautilus Shell | Heavy Core | Nautilus Shell
+  #          Glistening Melon | Fire Charge | Glistening Melon
+  strength:
+    power: STRENGTH
+    ingredients:
+      - GLISTERING_MELON_SLICE   # Glistening Melon (top-left)
+      - HEART_OF_THE_SEA         # Heart of the Sea (top-middle)
+      - GLISTERING_MELON_SLICE   # Glistening Melon (top-right)
+      - NAUTILUS_SHELL           # Nautilus Shell (middle-left)
+      - HEAVY_CORE               # Heavy Core (center)
+      - NAUTILUS_SHELL           # Nautilus Shell (middle-right)
+      - GLISTERING_MELON_SLICE   # Glistening Melon (bottom-left)
+      - FIRE_CHARGE              # Fire Charge (bottom-middle)
+      - GLISTERING_MELON_SLICE   # Glistening Melon (bottom-right)
+
+  # SPEED Power - Speed
+  # Pattern: Netherite Scrap | Prismarine Shard | Netherite Scrap
+  #          Wind Charge | Splash Potion of Speed 2 | Wind Charge
+  #          Rabbit's Foot | Blaze Rod | Rabbit's Foot
+  speed:
+    power: SPEED
+    ingredients:
+      - NETHERITE_SCRAP          # Netherite Scrap (top-left)
+      - PRISMARINE_SHARD         # Prismarine Shard (top-middle)
+      - NETHERITE_SCRAP          # Netherite Scrap (top-right)
+      - WIND_CHARGE              # Wind Charge (middle-left)
+      - SPLASH_POTION            # Splash Potion of Speed 2 (center)
+      - WIND_CHARGE              # Wind Charge (middle-right)
+      - RABBIT_FOOT              # Rabbit's Foot (bottom-left)
+      - BLAZE_ROD                # Blaze Rod (bottom-middle)
+      - RABBIT_FOOT              # Rabbit's Foot (bottom-right)
+
+  # GLITCH Power - Glitch Effect
+  # Pattern: Resin Brick | Pitcher Plant | Resin Brick
+  #          TNT | Boat | TNT
+  #          Resin Brick | Sticky Piston | Resin Brick
+  glitch:
+    power: GLITCH
+    ingredients:
+      - RESIN_BRICK              # Resin Brick (top-left)
+      - PITCHER_PLANT            # Pitcher Plant (top-middle)
+      - RESIN_BRICK              # Resin Brick (top-right)
+      - TNT                      # TNT (middle-left)
+      - OAK_BOAT                 # Boat (center)
+      - TNT                      # TNT (middle-right)
+      - RESIN_BRICK              # Resin Brick (bottom-left)
+      - STICKY_PISTON            # Sticky Piston (bottom-middle)
+      - RESIN_BRICK              # Resin Brick (bottom-right)
+
+  # BLINDNESS Power - Blindness
+  # Pattern: Ochre Froglight | Obsidian | Ochre Froglight
+  #          Obsidian | Eye of Ender | Obsidian
+  #          Ochre Froglight | Obsidian | Ochre Froglight
+  blindness:
+    power: BLINDNESS
+    ingredients:
+      - OCHRE_FROGLIGHT
+      - OBSIDIAN
+      - OCHRE_FROGLIGHT
+      - OBSIDIAN
+      - ENDER_EYE
+      - OBSIDIAN
+      - OCHRE_FROGLIGHT
+      - OBSIDIAN
+      - OCHRE_FROGLIGHT
+
+  # WARDEN Power - Warden Effect
+  # Pattern: Calibrated Sculk Sensor | Crossbow | Calibrated Sculk Sensor
+  #          Netherite Scrap | Music Disc (Cat) | Diamond Block
+  #          Sculk Catalyst | Diamond Sword | Sculk Catalyst
+  warden:
+    power: WARDEN
+    ingredients:
+      - CALIBRATED_SCULK_SENSOR   # Calibrated Sculk Sensor (top-left)
+      - CROSSBOW                  # Crossbow (top-middle)
+      - CALIBRATED_SCULK_SENSOR   # Calibrated Sculk Sensor (top-right)
+      - NETHERITE_SCRAP           # Netherite Scrap (middle-left)
+      - MUSIC_DISC_CAT            # Music Disc Cat (center)
+      - DIAMOND_BLOCK             # Diamond Block (middle-right)
+      - SCULK_CATALYST            # Sculk Catalyst (bottom-left)
+      - DIAMOND_SWORD             # Diamond Sword (bottom-middle)
+      - SCULK_CATALYST            # Sculk Catalyst (bottom-right)
+
+  # HOLY Power - Holy Effect
+  # Pattern: Bottle of Enchanting | Spectral Arrow | Bottle of Enchanting
+  #          Splash Potion of Healing 2 | Enchanted Golden Apple | Splash Potion of Healing 2
+  #          Bottle of Enchanting | Netherite Pickaxe | Bottle of Enchanting
+  holy:
+    power: HOLY
+    ingredients:
+      - EXPERIENCE_BOTTLE         # Bottle of Enchanting (top-left)
+      - SPECTRAL_ARROW           # Spectral Arrow (top-middle)
+      - EXPERIENCE_BOTTLE         # Bottle of Enchanting (top-right)
+      - SPLASH_POTION            # Splash Potion of Healing 2 (middle-left)
+      - ENCHANTED_GOLDEN_APPLE   # Enchanted Golden Apple (center)
+      - SPLASH_POTION            # Splash Potion of Healing 2 (middle-right)
+      - EXPERIENCE_BOTTLE         # Bottle of Enchanting (bottom-left)
+      - NETHERITE_PICKAXE        # Netherite Pickaxe (bottom-middle)
+      - EXPERIENCE_BOTTLE         # Bottle of Enchanting (bottom-right)
+
+  # HEART Power - Extra Hearts
+  # Pattern: Golden Apple | Wild Armor Trim | Golden Apple
+  #          Music Disc (Precipice) | Totem of Undying | Music Disc (Pigstep)
+  #          Golden Apple | Golden Carrot | Golden Apple
+  heart:
+    power: HEART
+    ingredients:
+      - GOLDEN_APPLE              # Golden Apple (top-left)
+      - DIAMOND                   # Diamond (top-middle)
+      - GOLDEN_APPLE              # Golden Apple (top-right)
+      - MUSIC_DISC_OTHERSIDE      # Music Disc Otherside (middle-left)
+      - TOTEM_OF_UNDYING          # Totem of Undying (center)
+      - MUSIC_DISC_PIGSTEP        # Music Disc Pigstep (middle-right)
+      - GOLDEN_APPLE              # Golden Apple (bottom-left)
+      - GOLDEN_CARROT             # Golden Carrot (bottom-middle)
+      - GOLDEN_APPLE              # Golden Apple (bottom-right)
+
+  # VAMPIRE Power - Vampire Effect
+  # Pattern: Honeycomb | Sea Lantern | Resin Brick
+  #          Sea Lantern | Zombie Head | Sea Lantern
+  #          Resin Brick | Sea Lantern | Honeycomb
+  vampire:
+    power: VAMPIRE
+    ingredients:
+      - HONEYCOMB                 # Honeycomb (top-left)
+      - SEA_LANTERN               # Sea Lantern (top-middle)
+      - RESIN_BRICKS              # Resin Brick (top-right)
+      - SEA_LANTERN               # Sea Lantern (middle-left)
+      - ZOMBIE_HEAD               # Zombie Head (center)
+      - SEA_LANTERN               # Sea Lantern (middle-right)
+      - RESIN_BRICKS              # Resin Brick (bottom-left)
+      - SEA_LANTERN               # Sea Lantern (bottom-middle)
+      - HONEYCOMB                 # Honeycomb (bottom-right)
+
+  # ARROW Power - Arrow Effect
+  # Pattern: Diamond | Diamond | Diamond
+  #          Anvil | Bow | Enchanting Table
+  #          Diamond | Diamond | Diamond
+  arrow:
+    power: ARROW
+    ingredients:
+      - DIAMOND                   # Diamond (top-left)
+      - DIAMOND                   # Diamond (top-middle)
+      - DIAMOND                   # Diamond (top-right)
+      - ANVIL                     # Anvil (middle-left)
+      - BOW                       # Bow (center)
+      - ENCHANTING_TABLE          # Enchanting Table (middle-right)
+      - DIAMOND                   # Diamond (bottom-left)
+      - DIAMOND                   # Diamond (bottom-middle)
+      - DIAMOND                   # Diamond (bottom-right)
+
+  # FIRE Power - Fire Effect
+  # Pattern: Fire Charge | Magma Cream | Fire Charge
+  #          Fire Resistance Potion | Pearlescent Froglight | Fire Resistance Potion
+  #          Fire Charge | Echo Shard | Fire Charge
+  fire:
+    power: FIRE
+    ingredients:
+      - FIRE_CHARGE               # Fire Charge (top-left)
+      - MAGMA_CREAM               # Magma Cream (top-middle)
+      - FIRE_CHARGE               # Fire Charge (top-right)
+      - POTION                    # Fire Resistance Potion 8min (middle-left)
+      - PEARLESCENT_FROGLIGHT     # Pearlescent Froglight (center)
+      - POTION                    # Fire Resistance Potion 8min (middle-right)
+      - FIRE_CHARGE               # Fire Charge (bottom-left)
+      - ECHO_SHARD                # Echo Shard (bottom-middle)
+      - FIRE_CHARGE               # Fire Charge (bottom-right)
+
+  # LIGHTNING Power - Lightning Effect
+  # Pattern: Lightning Rod | Diamond | Lightning Rod
+  #          Diamond | Trident | Diamond
+  #          Lightning Rod | Diamond Axe | Lightning Rod
+  lightning:
+    power: LIGHTNING
+    ingredients:
+      - LIGHTNING_ROD             # Lightning Rod (top-left)
+      - DIAMOND                   # Diamond (top-middle)
+      - LIGHTNING_ROD             # Lightning Rod (top-right)
+      - DIAMOND                   # Diamond (middle-left)
+      - TRIDENT                   # Trident (center)
+      - DIAMOND                   # Diamond (middle-right)
+      - LIGHTNING_ROD             # Lightning Rod (bottom-left)
+      - DIAMOND_AXE               # Diamond Axe (bottom-middle)
+      - LIGHTNING_ROD             # Lightning Rod (bottom-right)
+
+  # ATLANTIS Power - Water control and aquatic dominance
+  # Pattern: Prismarine Shard | Heart of the Sea | Prismarine Shard
+  #          Nautilus Shell | Trident | Nautilus Shell
+  #          Prismarine Crystal | Conduit | Prismarine Crystal
+  atlantis:
+    power: ATLANTIS
+    ingredients:
+      - PRISMARINE_SHARD          # Prismarine Shard (top-left)
+      - HEART_OF_THE_SEA          # Heart of the Sea (top-middle)
+      - PRISMARINE_SHARD          # Prismarine Shard (top-right)
+      - NAUTILUS_SHELL            # Nautilus Shell (middle-left)
+      - TRIDENT                   # Trident (center)
+      - NAUTILUS_SHELL            # Nautilus Shell (middle-right)
+      - PRISMARINE_CRYSTALS       # Prismarine Crystal (bottom-left)
+      - CONDUIT                   # Conduit (bottom-middle)
+      - PRISMARINE_CRYSTALS       # Prismarine Crystal (bottom-right)
+
+  # ADAPTIVE Power - Reactive defense and ability copying
+  # Pattern: Echo Shard | Nether Star | Echo Shard
+  #          Totem of Undying | Enchanted Book | Totem of Undying
+  #          Echo Shard | Ender Eye | Echo Shard
+  adaptive:
+    power: ADAPTIVE
+    ingredients:
+      - ECHO_SHARD                # Echo Shard (top-left)
+      - NETHER_STAR               # Nether Star (top-middle)
+      - ECHO_SHARD                # Echo Shard (top-right)
+      - TOTEM_OF_UNDYING          # Totem of Undying (middle-left)
+      - ENCHANTED_BOOK            # Enchanted Book (center)
+      - TOTEM_OF_UNDYING          # Totem of Undying (middle-right)
+      - ECHO_SHARD                # Echo Shard (bottom-left)
+      - ENDER_EYE                 # Ender Eye (bottom-middle)
+      - ECHO_SHARD                # Echo Shard (bottom-right)
+
+# ========================================
+# EINDE CONFIGURATIE
+# ========================================
+
+# Made by SnoepieMC

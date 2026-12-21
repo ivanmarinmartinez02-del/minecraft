@@ -1,0 +1,290 @@
+# Messages Configuration
+# All plugin messages and text content
+
+messages:
+  prefix: "&1&lAstro&6&lPowers &r"
+  no_permission: "&cYou don't have permission to use this command!"
+  power_gained: "&aYou have gained the &6{power} &apower!"
+  power_lost: "&cYou have lost the &6{power} &cpower!"
+  ability_on_cooldown: "&cThis ability is still on cooldown for &6{time} &cseconds!"
+  ability_used: "&aAbility used: &6{ability}"
+  player_not_found: "&cPlayer not found!"
+  trust_added: "&aYou have trusted &6{player}&a!"
+  trust_removed: "&cYou have removed trust from &6{player}&c!"
+  ritual_started: "&aCrafting ritual started! Duration: &630 minutes&a. You can move freely during the ritual. &cThe ritual cannot be cancelled!"
+  ritual_completed: "&aRitual completed! Power potion dropped!"
+  
+  # Extra Messages
+  ritual_progress: "&eRitual progress: &6{minutes} &eminutes remaining..."
+  ritual_cannot_cancel: "&cYou cannot cancel the ritual! The ritual ends automatically after 30 minutes."
+  recipe_created: "&aRecipe for &6{power} &acreated!"
+  recipe_removed: "&cRecipe for &6{power} &cremoved!"
+  recipe_not_found: "&cNo recipe found for &6{power}&c!"
+  config_reloaded: "&aConfiguration reloaded!"
+  world_border_setup: "&aWorld borders set up for all worlds!"
+  backup_created: "&aBackup created: &6{filename}"
+  backup_restored: "&aBackup restored: &6{filename}"
+  
+  # Error Messages
+  error_loading_config: "&cError loading configuration!"
+  error_saving_data: "&cError saving data!"
+  error_invalid_power: "&cInvalid power: &6{power}"
+  error_invalid_ingredient: "&cInvalid ingredient: &6{ingredient}"
+  error_recipe_too_long: "&cRecipe has too many ingredients (max 9)!"
+  error_duplicate_power: "&cPlayer already has this power!"
+  error_max_powers_reached: "&cPlayer already has the maximum number of powers!"
+  
+  # Info Messages
+  info_powers_list: "&6{player} &ehas the following powers: &a{powers}"
+  info_trusted_players: "&6{player} &etrusts: &a{trusted}"
+  info_recipe_help: "&eUse &6/astropowers recipe help &efor more information!"
+  info_ability_help: "&eUse &6/ability1-4 &efor abilities!"
+  info_trust_help: "&eUse &6/trust <add/remove/list> <player> &efor trust system!"
+  
+  # Command Usage Messages
+  usage_main: "&cUsage: /astropowers <help|withdraw|effect|recipe|reload|gui> [action] [args...]"
+  usage_effect: "&cUsage: /astropowers effect <add|remove|list> [args...]"
+  usage_effect_add: "&cUsage: /astropowers effect add <player> <power>"
+  usage_effect_remove: "&cUsage: /astropowers effect remove <player> <power>"
+  usage_effect_list: "&cUsage: /astropowers effect list <player>"
+  usage_recipe: "&cUsage: /astropowers recipe <create|list|remove|edit|help> [args...]"
+  usage_recipe_create: "&cUsage: /astropowers recipe create <power> <ingredient1> <ingredient2> [ingredient3...] (max 9 ingredients)"
+  usage_recipe_remove: "&cUsage: /astropowers recipe remove <power>"
+  usage_recipe_edit: "&cUsage: /astropowers recipe edit <power>"
+  usage_withdraw: "&cUsage: /astropowers withdraw <power>"
+  usage_trust: "&cUsage: /trust <add|remove> <player>"
+  
+  # Power Messages
+  power_disabled: "&cPower {power} is disabled!"
+  power_already_has: "&cPlayer {player} already has the {power} power!"
+  power_doesnt_have: "&cPlayer {player} doesn't have the {power} power!"
+  power_added: "&a{power} power added to {player}!"
+  power_removed: "&a{power} power removed from {player}!"
+  power_withdrawn: "&aYou have withdrawn the {power} power and received it as a potion!"
+  power_no_powers: "&7You have no powers!"
+  power_available: "&7Available powers:"
+  power_list_header: "&6=== {player}'s Powers ==="
+  power_no_powers_assigned: "&7No powers assigned"
+  power_primary: "&ePrimary: {power}"
+  power_secondary: "&eSecondary: {power}"
+  power_trusted_header: "&6=== Trusted Players ==="
+  power_no_trusted: "&7No trusted players"
+  power_trusted_entry: "&e- {name}"
+  
+  # Effect Messages
+  effect_added_primary: "&a{power} &apower added to &6{player} &aas primary power!"
+  effect_received_primary: "&aYou have received the {power} &apower as your primary power!"
+  effect_added_secondary: "&a{power} &apower added to &6{player} &aas secondary power!"
+  effect_received_secondary: "&aYou have received the {power} &apower as your secondary power!"
+  effect_removed: "&a{power} &apower removed from &6{player}&a!"
+  effect_lost: "&cYou have lost the {power} &cpower!"
+  effect_not_found: "&cPlayer &6{player} &cdoesn't have the {power} &cpower!"
+  effect_slots_full: "&cPlayer &6{player} &calready has the maximum number of powers (2)!"
+  
+  # Random Power Messages
+  random_power_given: "&aRandom power {power} given to {player}!"
+  random_power_received: "&aYou have received a random power: {power}!"
+  no_available_powers: "&cNo available powers for {player} (all powers already owned or disabled)!"
+  
+  # Clear Powers Messages
+  all_powers_removed: "&aAll powers removed from {player}! ({count} powers removed)"
+  all_powers_lost: "&cAll your powers have been removed! ({count} powers lost)"
+  no_powers_to_remove: "&e{player} has no powers to remove!"
+  
+  # Ability Messages
+  ability_no_primary: "&cYou have no primary power assigned!"
+  ability_no_secondary: "&cYou have no secondary power assigned!"
+  ability_no_ability: "&cThis power has no ability {number}!"
+  ability_use_effect_add: "&7Use /astropowers effect add <player> <power> to add a power."
+  
+  # Ability Mode Messages
+  ability_mode_set: "&aJe ability mode voor {power} &ais nu ingesteld op: &6{mode}"
+  ability_mode_off: "&aJe ability mode voor {power} &ais nu uitgeschakeld (default)"
+  ability_mode_invalid: "&cOngeldige mode. Gebruik /abilitymode <power> [1|2]"
+  ability_mode_invalid_power: "&cOngeldige power naam: &6{power}"
+  ability_mode_no_power: "&cJe hebt de {power} &cpower niet"
+  ability_mode_no_arrows: "&cJe hebt geen arrows in je inventory"
+  
+  # Trust Messages
+  trust_system_disabled: "&cThe trust system is disabled!"
+  trust_cannot_trust_self: "&cYou cannot trust yourself!"
+  trust_already_trusted: "&e{player} is already trusted!"
+  trust_not_trusted: "&e{player} is not trusted!"
+  
+  # Combat Messages
+  combat_shield_cooldown: "&cYour shield has a cooldown of {duration} seconds!"
+  combat_shield_cooldown_given: "&aYou have given {player}'s shield a cooldown!"
+  combat_blinded: "&aYou have blinded {player}! (Vision limited to 5 blocks)"
+  combat_lifesteal: "&cLifesteal! You have healed 1 heart! ({count}/4 crits)"
+  combat_vampire_crit: "&7Vampire crit: {count}/4 ({remaining} until lifesteal)"
+  combat_cannot_attack_trusted: "&eYou cannot attack your trusted friends!"
+  combat_cannot_attack_creative: "&eYou cannot attack players in creative mode!"
+  combat_no_target_found: "&cNo target found!"
+  
+  # Flying Power Messages
+  flying_no_player_nearby: "&cNo player found nearby!"
+  flying_levitation_given: "&a{target} gets levitation level {level} for {duration} seconds!"
+  flying_levitation_received: "&aYou get levitation level {level} from {player}!"
+  
+  # Teleport Messages
+  teleport_no_safe_location: "&cNo safe teleportation location found!"
+  teleport_success_max: "&aTeleported {distance} blocks (maximum range)!"
+  teleport_success_blocked: "&eTeleported {distance} blocks (stopped at block)"
+  
+  # Blindness Messages
+  blindness_players_blinded: "&a{count} players blinded! (Vision limited to {range} blocks)"
+  
+  # Warden Messages
+  warden_beam_hit_player: "&cWarden beam hit you for 7 hearts damage!"
+  warden_beam_hit_target: "&aWarden beam hit {player} for 7 hearts!"
+  warden_beam_hit_mob: "&aWarden beam hit {mob} for 7 hearts!"
+  warden_beam_success: "&aWarden beam successfully fired!"
+  warden_beam_miss: "&eWarden beam shot through the air!"
+  
+  # Holy Messages
+  holy_extra_hearts_gone: "&cYour extra hearts have disappeared!"
+  holy_extra_hearts_gained: "&aYou now have 20 hearts (40 HP) for {duration} seconds!"
+  
+  # Fire Messages
+  fire_no_player_10_blocks: "&cNo player found within 10 blocks!"
+  fire_trap_placed: "&aYou have placed fire under {player}!"
+  fire_trap_received: "&c{player} has placed fire under you!"
+  
+  # Lightning Messages
+  lightning_no_player_20_blocks: "&cNo player found within 20 blocks!"
+  lightning_strike_hit: "&aLightning hit {player} for 4 hearts damage!"
+  lightning_strike_received: "&c{player}'s lightning hit you for 4 hearts damage!"
+  lightning_launch: "&aYou are launched 30 blocks into the air!"
+  
+  # Atlantis Messages
+  atlantis_no_player_nearby: "&cNo player found nearby!"
+  atlantis_water_prison_trapped: "&aYou have trapped {player} in a water prison!"
+  atlantis_water_prison_received: "&c{player} has trapped you in a water prison for {duration} seconds!"
+  
+  # Adaptive Messages
+  adaptive_no_ability_copied: "&cYou have no ability copied! Wait for someone to use an ability against you."
+  adaptive_invalid_ability: "&cInvalid ability copied!"
+  adaptive_cannot_copy_adaptive: "&cYou cannot copy the ADAPTIVE ability!"
+  adaptive_ability_used: "&aYou have used the copied ability: {ability}!"
+  
+  # Vision Messages
+  vision_restored: "&aYour vision has been restored!"
+  vision_limited: "&cYour vision is limited to {range} blocks for {duration} seconds!"
+  
+  # Recipe Messages
+  recipe_ingredients: "&7Ingredients: {ingredients}"
+  recipe_saved: "&aRecipe for {power} saved!"
+  recipe_ingredients_count: "&7A recipe must have between 2 and 9 ingredients!"
+  recipe_unknown_power: "&cUnknown power: {power}"
+  recipe_available_powers: "&cAvailable powers: {powers}"
+  recipe_not_found_for_power: "&cNo recipe found for {power}"
+  recipe_removed_success: "&aRecipe for {power} removed!"
+  recipe_current: "&aCurrent Recipe:"
+  recipe_ingredients_list: "&7Ingredients: {ingredients}"
+  recipe_ingredient_count: "&7Number of ingredients: {count}"
+  recipe_edit_instructions: "&eTo edit this recipe:"
+  recipe_edit_step1: "&71. Remove current recipe: &c/astropowers recipe remove {power}"
+  recipe_edit_step2: "&72. Create new recipe: &a/astropowers recipe create {power} <ingredient1> <ingredient2> ..."
+  recipe_edit_step3: "&73. Or edit directly in &eplugins/AstroPowers/recipes.yml"
+  recipe_no_recipes: "&c⚠️ No recipes found!"
+  recipe_create_help: "&eUse: &a/astropowers recipe create <power> <ingredient1> <ingredient2> ..."
+  recipe_total_found: "&a✅ Total {count} recipes found!"
+  recipe_config_info: "&6🔧 Configuration:"
+  recipe_edit_location: "&7• Edit recipes in: &eplugins/AstroPowers/recipes.yml"
+  recipe_reload_config: "&7• Reload configuration: &e/astropowers reload"
+  recipe_help_command: "&7• Recipe help: &e/astropowers recipe help"
+  
+  # Reload Messages
+  reload_config: "&aConfig reloaded!"
+  reload_recipes: "&aRecipes reloaded!"
+  reload_world_borders: "&aWorld borders reloaded!"
+  reload_all_success: "&aAll configurations successfully reloaded!"
+  reload_error: "&cError during reload: {error}"
+  
+  # GUI Messages
+  gui_player_only: "&cThis command can only be used by players!"
+  gui_help_player_only: "&cHelp is only available for players!"
+  
+  # Action Bar Messages
+  action_bar_test: "&aTesting action bar for {player}..."
+  action_bar_test_complete: "&aAction bar test completed! Check the action bar above your hotbar."
+  
+  # Help Messages
+  help_header: "&6═══════════════════════════════════════"
+  help_title: "&6           &lAstroPowers Help&r &6v2.2.0"
+  help_plugin_version: "&7Plugin version: &f{version}"
+  help_minecraft_version: "&7Minecraft version: &f1.21+"
+  help_general_commands: "&e&l📋 General Commands:"
+  help_show_help: "&7/astropowers help &8- &fShow this extensive help"
+  help_withdraw_power: "&7/astropowers withdraw <power> &8- &fWithdraw a power as a drinkable potion"
+  help_player_commands: "&b&l🎮 Player Commands:"
+  help_ability1: "&7/ability1 &8- &fUse first ability of primary power"
+  help_ability2: "&7/ability2 &8- &fUse second ability of primary power"
+  help_ability3: "&7/ability3 &8- &fUse first ability of secondary power"
+  help_ability4: "&7/ability4 &8- &fUse second ability of secondary power"
+  help_trust_add: "&7/trust add <player> &8- &fTrust a player (no negative effects)"
+  help_trust_remove: "&7/trust remove <player> &8- &fRemove trust from a player"
+  help_trust_list: "&7/trust list &8- &fShow trusted players"
+  help_admin_commands: "&c&l👑 Admin Commands:"
+  help_effect_add: "&7/astropowers effect add <player> <power> &8- &fGive a player a power"
+  help_effect_remove: "&7/astropowers effect remove <player> <power> &8- &fRemove a power from a player"
+  help_effect_list: "&7/astropowers effect list <player> &8- &fShow all powers of a player"
+  help_power_management: "&d&l⚡ Power Management:"
+  help_random_power: "&7/astropowers randompower <player> &8- &fGive a player a random power"
+  help_clear_powers: "&7/astropowers clearpowers <player> &8- &fRemove all powers from a player"
+  help_reset: "&7/astropowers reset &8- &fReset all plugin data for all players (powers, cooldowns, rituals, effects)"
+  help_recipe_management: "&a&l🔧 Recipe Management:"
+  help_recipe_create: "&7/astropowers recipe create <power> <ingredient1> [ingredient2...] &8- &fCreate a new recipe"
+  help_recipe_list: "&7/astropowers recipe list &8- &fShow all recipes"
+  help_recipe_remove: "&7/astropowers recipe remove <power> &8- &fRemove a recipe"
+  help_recipe_edit: "&7/astropowers recipe edit <power> &8- &fEdit a recipe (GUI)"
+  help_recipe_help: "&7/astropowers recipe help &8- &fShow recipe help"
+  help_gui: "&7/astropowers gui &8- &fOpen interactive recipe management GUI"
+  help_server_management: "&d&l⚙️ Server Management:"
+  help_reload: "&7/astropowers reload &8- &fReload all configurations"
+  help_available_powers: "&d&l⚡ Available Powers:"
+  help_flying_desc: "&bFlying &8- &fNo fall damage, levitation (10s) and flight (30s)"
+  help_strength_desc: "&cStrength &8- &fDouble damage against mobs, shield disable against players"
+  help_speed_desc: "&eSpeed &8- &fPermanent Speed 1, 2x attack speed and dash (7 blocks)"
+  help_glitch_desc: "&5Glitch &8- &fGlowing effect for others, 20% blindness chance and teleportation"
+  help_blindness_desc: "&8Blindness &8- &f25% blindness chance on attack, aura (5 block visibility)"
+  help_warden_desc: "&1Warden &8- &f+2 hearts and 7-heart warden beam (10 block range)"
+  help_holy_desc: "&6Holy &8- &fEfficiency 10 + Fortune 4 on pickaxes, invisibility (20s)"
+  help_heart_desc: "&dHeart &8- &f+5 hearts, absorption per food and full heal ability"
+  help_vampire_desc: "&4Vampire &8- &fLifesteal per crit hit, full heal on kill and bleeding ability"
+  help_arrow_desc: "&aArrow &8- &f+1 arrow damage, volley (3 arrows) and barrage (20 arrows)"
+  help_fire_desc: "&cFire &8- &fFire-immune, fireball and fire trap (3x3 blocks)"
+  help_lightning_desc: "&eLightning &8- &fNo fall damage, lightning strike and launch (30 blocks)"
+  help_atlantis_desc: "&bAtlantis &8- &fWater control and aquatic dominance"
+  help_adaptive_desc: "&dAdaptive &8- &fReactive defense and ability copying"
+  help_important_features: "&a&l✨ Important Features:"
+  help_action_bar: "&7• &fReal-time Action Bar &8- &7Live power display above hotbar"
+  help_recipe_editor: "&7• &fInteractive Recipe Editor &8- &7Drag & drop GUI for recipes"
+  help_ritual_system: "&7• &fServer-wide Ritual System &8- &7Boss bars in all worlds"
+  help_beacon_effects: "&7• &fBeacon Beam Effects &8- &7Visual effects during rituals"
+  help_potion_system: "&7• &fPower Potion System &8- &7Powers as drinkable potions"
+  help_team_system: "&7• &fTeam System &8- &7Team up with friends, no negative effects between members"
+  help_crafting_system: "&6&l🔨 Crafting System:"
+  help_craft_powers: "&7• &fCraft power recipes on crafting table"
+  help_start_rituals: "&7• &fStart 30-minute rituals for powers"
+  help_potion_drops: "&7• &fPower potions are dropped after completion"
+  help_other_players: "&7• &fOther players can pick up potions"
+  help_tips: "&9&l💡 Tips:"
+  help_tip_abilities: "&7• &fUse &e/ability1-4 &7for quick ability access"
+  help_tip_team: "&7• &fCreate teams with &e/astropowers team create &7to prevent negative effects between members"
+  help_tip_withdraw: "&7• &fPowers can be withdrawn as potions with &e/astropowers withdraw"
+  help_tip_action_bar: "&7• &fAction bar shows your active powers and cooldowns"
+  help_footer: "&7For more info: &f/astropowers recipe help"
+  
+  # Unknown Commands
+  unknown_subcommand: "&cUnknown subcommand: {subcommand}"
+  available_subcommands: "&7Available subcommands: effect, recipe, reload, gui, team, randompower, clearpowers, reset, abilitymode, ability1, ability2, ability3, ability4"
+  unknown_action: "&cUnknown action: {action}"
+  available_actions: "&7Available actions: create, list, remove, edit, help"
+  
+  # Potion Messages
+  potion_display_name: "{power} Power Potion"
+  potion_lore_line1: "&7Drink this potion to get the"
+  potion_lore_line2: "&7{power} &7power!"
+  potion_lore_line3: ""
+  potion_lore_line4: "&eRight-click to consume"

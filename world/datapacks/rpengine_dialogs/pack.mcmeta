@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": "RP Engine dialogs. Generated — edits are overwritten.",
+    "pack_format": 80,
+    "supported_formats": { "min_inclusive": 80, "max_inclusive": 9999 },
+    "min_format": 80,
+    "max_format": 9999
+  }
+}

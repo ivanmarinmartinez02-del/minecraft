@@ -1,0 +1,45 @@
+# General Settings
+# Core plugin configuration and performance settings
+
+general:
+  max_powers_per_player: 2
+  data_save_interval: 300 # 5 minutes in seconds
+  debug_mode: false
+  beta_mode: false # When true, enables beta features (teams, texture pack action bar icons, /astropowers texturepack). When false, teams are fully unavailable and action bar always uses emoji.
+  trust_system_enabled: true # When true, /trust and one-way power protection against trusted players are active. Does not affect normal melee/PvP hits.
+  teams_enabled: false # Team commands and team power-protection. Only effective when beta_mode is also true. Default false so teams stay locked unless explicitly enabled with beta.
+  ritual_locator_bar: true # Shows active ritual locations on the vanilla Locator Bar with a gold bowtie icon (distinct from player dots) and name "Ritual: <power>". Independent of beta_mode.
+  texture_pack_icons: false # Only applies when beta_mode is true. Default false (emoji action bar). When true, action bar uses resource pack power icons. Players with astropowers.texturepack can toggle per-player via /astropowers texturepack [on|off|toggle] when beta is enabled.
+  reduced_effects_default: false # When false (default), full particles/sounds. Players with astropowers.reducedeffects (or OP) can toggle per-player via /astropowers reducedeffects [on|off|toggle]. Affects sounds and ritual particles for that player only.
+  language: "en" # Language setting: en, nl, fr, es
+  
+  # Performance Settings
+  performance:
+    async_data_saving: true # Save data asynchronously for better performance
+    particle_optimization: true # Optimize particle rendering
+    sound_optimization: true # Optimize sound rendering
+    max_concurrent_rituals: 10 # Maximum number of concurrent rituals
+    cleanup_interval: 600 # How often cleanup is performed (in seconds)
+  
+  # Security Settings
+  security:
+    prevent_duplicate_powers: true # Prevent players from getting the same power multiple times
+    validate_recipe_ingredients: true # Validate recipe ingredients
+  
+  # Database Settings
+  database:
+    auto_backup: true # Automatic backup of player data
+    backup_interval: 3600 # Backup interval (in seconds, 3600 = 1 hour)
+    max_backups: 10 # Maximum number of backups to keep
+    compression_enabled: true # Compress backups for space saving
+
+# Help Command Settings
+help:
+  show_features: true # Show fixed features in help command
+  show_powers: true # Show available powers in help command
+  show_commands: true # Show commands in help command
+  show_version: true # Show plugin version in help command
+  show_permissions: false # Show required permissions in help command
+  show_examples: true # Show examples in help command
+  compact_mode: false # Compact display of help command
+  color_scheme: "default" # Color scheme (default, rainbow, monochrome)

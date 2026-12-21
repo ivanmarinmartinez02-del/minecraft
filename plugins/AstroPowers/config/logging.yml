@@ -1,0 +1,17 @@
+# Logging Settings
+# Configure logging behavior and file management
+
+logging:
+  enabled: true # Enable/disable logging
+  log_level: "INFO" # Log level (DEBUG, INFO, WARN, ERROR)
+  log_to_file: true # Log to file
+  log_to_console: false # Log to console
+  log_file_name: "astropowers.log" # Name of log file
+  max_log_file_size: 10485760 # Maximum size of log file (in bytes, 10MB)
+  max_log_files: 5 # Maximum number of log files
+  
+  # What to log
+  log_player_actions: true # Log player actions
+  log_ritual_events: true # Log ritual events
+  log_errors: true # Log errors
+  log_performance: false # Log performance metrics

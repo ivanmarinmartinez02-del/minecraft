@@ -1,0 +1,18 @@
+# Integration Settings
+# Configure third-party plugin integrations
+
+integrations:
+  # Vault integration
+  vault:
+    enabled: true # Enable/disable Vault integration
+    economy_support: false # Support for economy (for future features)
+  
+  # WorldGuard integration
+  worldguard:
+    enabled: false # Enable/disable WorldGuard integration
+    respect_regions: true # Respect WorldGuard regions
+  
+  # Essentials integration
+  essentials:
+    enabled: false # Enable/disable Essentials integration
+    respect_afk: true # Respect AFK status of players

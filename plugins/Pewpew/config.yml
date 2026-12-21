@@ -1,0 +1,85 @@
+# Config format version. Bumped once per Pewpew release that changes this file.
+# Pewpew migrates it automatically on startup and keeps a .bak of the previous
+# version next to it. Do not edit by hand.
+config-version: 2
+
+# Behaviour that changed in a Pewpew update, so you can keep the old behaviour.
+# Servers upgrading from an older version get the old behaviour switched on here;
+# fresh installs get the new behaviour. Turn a flag off to move to the new one.
+compatibility:
+  # Old spread rotated around the world axes, giving a square spread that shrank
+  # when looking up or down. false = a true cone of 'spread' degrees in every
+  # direction. Turning this off changes where your pellets land: retune 'spread'.
+  legacy-spread: false
+
+# Extra item-file syntax, off by default. Turn a feature on to use it; leaving it
+# off means Pewpew warns instead of silently doing nothing when an item uses it.
+advanced:
+  # 'extends: <other-id>' on an item copies every field from that item first, then
+  # applies its own on top. The parent may live in any file in items/, and may
+  # itself extend something else.
+  extends: false
+  # 'abstract: true' makes an item a template only: it is never registered, never
+  # shows up in /pewpew list and cannot be given, but other items can extend it.
+  # Needs 'extends' to be useful.
+  abstract: false
+  # Ammo items carry stats ('damageMultiplier', 'velocityMultiplier', 'penetration')
+  # that apply to the gun they are loaded into. Off means ammo is only a counter,
+  # exactly as before. Ammo always multiplies the gun's own numbers, it never
+  # replaces them, so 'baseDamage' and 'damageType' stay in charge.
+  ammo-stats: false
+  # Magazines become real items ('type: MAGAZINE') that hold rounds of their own.
+  # Reloading swaps a whole magazine into the gun and ejects the partial one back
+  # into the inventory with its rounds intact, and every gun gains a chamber that
+  # holds one round on top of the magazine. Fill a magazine by picking up ammo and
+  # clicking it in your inventory. Off means ammo loads straight into the gun,
+  # exactly as before.
+  magazines: false
+
+# A shot that lands on a block leaves a small dark square where it hit. Impacts
+# are display entities, never written to disk, and gone after a restart.
+impacts:
+  enabled: true
+  # Newest impacts kept per gun. Firing past this removes that gun's oldest one.
+  # Every impact also disappears on its own after 30 seconds.
+  max-per-gun: 8
+
+# Firing a gun that just ran dry starts a reload on its own, instead of only
+# dry-firing and telling the player to press the reload key. Held automatic fire
+# never auto-reloads either way: the trigger has to be pressed again.
+auto-reload: false
+
+lore:
+  stat-display: true
+
+# Bullets break glass blocks and panes of every colour and fly on. The glass
+# comes back on its own after 'restore-after-seconds' (0 = only on shutdown).
+# Nothing is saved, so a restart always shows the world's original glass.
+glass:
+  breakable: true
+  restore-after-seconds: 300
+
+# Players in a tear gas cloud get the grenade's gasEffects unless their head
+# slot holds one of these items, matched by item model or pewpew item id.
+tear-gas:
+  gas-masks:
+    - "vibe:gas_mask"
+
+# Optional integrations. Each is a no-op unless the matching plugin is installed,
+# so these are safe to leave on. Set enabled to false to hard-disable the hook.
+integrations:
+  # Requires WorldGuard. Registers a region flag 'pewpew-guns' (default: allow).
+  # Deny it in a region (/rg flag <region> pewpew-guns deny) to block weapon use there.
+  worldguard:
+    enabled: true
+  # Requires CombatTagPlus. Combat-tags shooter and victim on a gun hit.
+  combattagplus:
+    enabled: true
+  # Requires OpenMinetopia. Blocks weapon use while handcuffed and in the listed cities/worlds.
+  # Place names are the MTPlace (city, or world if outside a city) names, case-insensitive.
+  # Detection gates need no setup here: list a gun's material + customModelData in
+  # OpenMinetopia's own config to make it show up as a flagged item.
+  openminetopia:
+    enabled: true
+    block-handcuffed: true
+    banned-places: []

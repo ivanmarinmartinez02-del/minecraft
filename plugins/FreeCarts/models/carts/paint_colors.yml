@@ -1,0 +1,39 @@
+# Paint color configuration for FreeCarts
+# Each color can be purchased by players
+
+colors:
+  blue:
+    hex: "#1E90FF"
+    display-name: "Blue"
+    cost: 1000.0
+    material: "BLUE_CONCRETE"
+
+  black:
+    hex: "#282828"
+    display-name: "Black"
+    cost: 1000.0
+    material: "BLACK_CONCRETE"
+
+  green:
+    hex: "#228B22"
+    display-name: "Green"
+    cost: 1000.0
+    material: "GREEN_CONCRETE"
+
+  red:
+    hex: "#DC143C"
+    display-name: "Red"
+    cost: 1000.0
+    material: "RED_CONCRETE"
+
+  yellow:
+    hex: "#FFD700"
+    display-name: "Yellow"
+    cost: 1000.0
+    material: "YELLOW_CONCRETE"
+
+  purple:
+    hex: "#8A2BE2"
+    display-name: "Purple"
+    cost: 1000.0
+    material: "PURPLE_CONCRETE"

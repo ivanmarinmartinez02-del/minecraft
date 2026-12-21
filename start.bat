@@ -1,0 +1,1 @@
+java -Xms2G -Xmx4G -jar paper-26.3-277.jar --nogui

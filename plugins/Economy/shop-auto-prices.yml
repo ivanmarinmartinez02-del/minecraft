@@ -1,0 +1,610 @@
+# Items in this Minecraft version that shopitems.yml does not list, with the prices the plugin gave them.
+# To change a price, copy the line into the right category in shopitems.yml and edit it there.
+# This file is rewritten on every start and /eco reload.
+
+building_blocks:
+  POPLAR_LOG:
+    buy: 10.0
+    sell: 5.0
+  POPLAR_WOOD:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 12.66
+  STRIPPED_POPLAR_LOG:
+    buy: 10.0
+    sell: 5.0
+  STRIPPED_POPLAR_WOOD:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 12.66
+  POPLAR_PLANKS:
+    buy: 10.0
+    sell: 2.37
+    max-sell: 2.37
+  POPLAR_STAIRS:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 14.25
+  POPLAR_SLAB:
+    buy: 10.0
+    sell: 4.75
+    max-sell: 4.75
+  POPLAR_FENCE:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 13.3
+  POPLAR_FENCE_GATE:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 22.79
+  POPLAR_DOOR:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 19.0
+  POPLAR_TRAPDOOR:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 28.5
+  POPLAR_PRESSURE_PLATE:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 19.0
+  POPLAR_BUTTON:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  CINNABAR:
+    buy: 10.0
+    sell: 5.0
+  CINNABAR_STAIRS:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  CINNABAR_SLAB:
+    buy: 10.0
+    sell: 4.75
+    max-sell: 4.75
+  CINNABAR_WALL:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  CHISELED_CINNABAR:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  POLISHED_CINNABAR:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  POLISHED_CINNABAR_STAIRS:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  POLISHED_CINNABAR_SLAB:
+    buy: 10.0
+    sell: 4.75
+    max-sell: 4.75
+  POLISHED_CINNABAR_WALL:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  CINNABAR_BRICKS:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  CINNABAR_BRICK_STAIRS:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  CINNABAR_BRICK_SLAB:
+    buy: 10.0
+    sell: 4.75
+    max-sell: 4.75
+  CINNABAR_BRICK_WALL:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  SULFUR:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 38.0
+  SULFUR_STAIRS:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  SULFUR_SLAB:
+    buy: 10.0
+    sell: 4.75
+    max-sell: 4.75
+  SULFUR_WALL:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  CHISELED_SULFUR:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  POLISHED_SULFUR:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  POLISHED_SULFUR_STAIRS:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  POLISHED_SULFUR_SLAB:
+    buy: 10.0
+    sell: 4.75
+    max-sell: 4.75
+  POLISHED_SULFUR_WALL:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  SULFUR_BRICKS:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  SULFUR_BRICK_STAIRS:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  SULFUR_BRICK_SLAB:
+    buy: 10.0
+    sell: 4.75
+    max-sell: 4.75
+  SULFUR_BRICK_WALL:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+colored_blocks:
+  WHITE_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  LIGHT_GRAY_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  GRAY_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  BLACK_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  BROWN_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  RED_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  ORANGE_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  YELLOW_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  LIME_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  GREEN_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  CYAN_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  LIGHT_BLUE_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  BLUE_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  PURPLE_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  MAGENTA_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  PINK_WOOL_STAIRS:
+    buy: 13.2
+    sell: 5.4
+    max-sell: 10.8
+  WHITE_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  LIGHT_GRAY_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  GRAY_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  BLACK_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  BROWN_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  RED_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  ORANGE_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  YELLOW_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  LIME_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  GREEN_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  CYAN_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  LIGHT_BLUE_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  BLUE_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  PURPLE_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  MAGENTA_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  PINK_WOOL_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  WHITE_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  LIGHT_GRAY_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  GRAY_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  BLACK_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  BROWN_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  RED_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  ORANGE_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  YELLOW_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  LIME_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  GREEN_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  CYAN_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  LIGHT_BLUE_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  BLUE_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  PURPLE_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  MAGENTA_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  PINK_CONCRETE_STAIRS:
+    buy: 8.8
+    sell: 3.6
+    max-sell: 7.2
+  WHITE_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  LIGHT_GRAY_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  GRAY_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  BLACK_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  BROWN_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  RED_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  ORANGE_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  YELLOW_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  LIME_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  GREEN_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  CYAN_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  LIGHT_BLUE_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  BLUE_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  PURPLE_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  MAGENTA_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  PINK_CONCRETE_SLAB:
+    buy: 4.4
+    sell: 1.8
+    max-sell: 3.6
+  WHITE_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  LIGHT_GRAY_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  GRAY_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  BLACK_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  BROWN_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  RED_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  ORANGE_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  YELLOW_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  LIME_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  GREEN_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  CYAN_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  LIGHT_BLUE_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  BLUE_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  PURPLE_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  MAGENTA_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+  PINK_CUSHION:
+    buy: 14.52
+    sell: 5.94
+    max-sell: 11.88
+natural:
+  CINNABAR:
+    buy: 10.0
+    sell: 5.0
+  SULFUR:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 38.0
+  SULFUR_SPIKE:
+    buy: 10.0
+    sell: 5.0
+  POTENT_SULFUR:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 85.5
+  POPLAR_LOG:
+    buy: 10.0
+    sell: 5.0
+  RED_POPLAR_LEAVES:
+    buy: 10.0
+    sell: 5.0
+  ORANGE_POPLAR_LEAVES:
+    buy: 10.0
+    sell: 5.0
+  YELLOW_POPLAR_LEAVES:
+    buy: 10.0
+    sell: 5.0
+  POPLAR_SAPLING:
+    buy: 10.0
+    sell: 5.0
+  SHELF_MUSHROOM:
+    buy: 10.0
+    sell: 5.0
+  RED_SHRUB:
+    buy: 10.0
+    sell: 5.0
+functional:
+  POPLAR_SHELF:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 9.5
+  POPLAR_SIGN:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 19.31
+  POPLAR_HANGING_SIGN:
+    buy: 10.0
+    sell: 5.0
+    max-sell: 14.25
+  STRAW_BED:
+    buy: 24.5
+    sell: 10.02
+    max-sell: 20.05
+tools_utilities:
+  SULFUR_CUBE_BUCKET:
+    buy: 50.0
+    sell: 25.0
+  POPLAR_BOAT:
+    buy: 50.0
+    sell: 25.0
+    max-sell: 47.5
+  POPLAR_CHEST_BOAT:
+    buy: 50.0
+    sell: 25.0
+    max-sell: 66.5
+  MUSIC_DISC_BOUNCE:
+    buy: 50.0
+    sell: 25.0
+combat:
+  NETHERITE_SPEAR:
+    buy: 50.0
+    sell: 25.0
+  NETHERITE_HORSE_ARMOR:
+    buy: 50.0
+    sell: 25.0
+  NETHERITE_NAUTILUS_ARMOR:
+    buy: 50.0
+    sell: 25.0
+  TIPPED_ARROW:mundane:
+    buy: 50.0
+    sell: 25.0
+  TIPPED_ARROW:thick:
+    buy: 50.0
+    sell: 25.0
+  TIPPED_ARROW:awkward:
+    buy: 50.0
+    sell: 25.0
+  TIPPED_ARROW:luck:
+    buy: 50.0
+    sell: 25.0
+food:
+  GOLDEN_DANDELION:
+    buy: 46.2
+    sell: 18.9
+    max-sell: 37.8
+  POTION:mundane:
+    buy: 50.0
+    sell: 25.0
+  POTION:thick:
+    buy: 50.0
+    sell: 25.0
+  POTION:awkward:
+    buy: 50.0
+    sell: 25.0
+  POTION:luck:
+    buy: 50.0
+    sell: 25.0
+  SPLASH_POTION:mundane:
+    buy: 50.0
+    sell: 25.0
+  SPLASH_POTION:thick:
+    buy: 50.0
+    sell: 25.0
+  SPLASH_POTION:awkward:
+    buy: 50.0
+    sell: 25.0
+  SPLASH_POTION:luck:
+    buy: 50.0
+    sell: 25.0
+  LINGERING_POTION:mundane:
+    buy: 50.0
+    sell: 25.0
+  LINGERING_POTION:thick:
+    buy: 50.0
+    sell: 25.0
+  LINGERING_POTION:awkward:
+    buy: 50.0
+    sell: 25.0
+  LINGERING_POTION:luck:
+    buy: 50.0
+    sell: 25.0

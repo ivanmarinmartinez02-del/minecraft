@@ -1,0 +1,400 @@
+# ── Config Version ────────────────────────────────────────────────────────────
+# Do not edit this value. It is used by the plugin to detect outdated configs.
+config-version: 2
+
+combatgun:
+  stations:
+    mechanical_crafting_table:
+      display_name: Mechanical Crafting Table
+      item_id: mechanical_crafting_table
+      craft_source: vanilla_crafting_table
+      recipe:
+        ingredients:
+          crafting_table: 1
+          iron_ingot: 4
+          redstone: 2
+          piston: 1
+          smooth_stone: 1
+
+  ammo_types:
+    ar_ammo:
+      display_name: AR Ammo
+      output: 24
+      recipe:
+        station: mechanical_crafting_table
+        ingredients:
+          brass_casing: 24
+          gunpowder: 6
+          steel_scrap: 4
+          primer_cap: 24
+
+    smg_ammo:
+      display_name: SMG Ammo
+      output: 32
+      recipe:
+        station: mechanical_crafting_table
+        ingredients:
+          brass_casing: 32
+          gunpowder: 6
+          steel_scrap: 4
+          primer_cap: 32
+
+    sniper_ammo:
+      display_name: Sniper Ammo
+      output: 8
+      recipe:
+        station: mechanical_crafting_table
+        ingredients:
+          brass_casing: 8
+          gunpowder: 4
+          tungsten_core: 2
+          primer_cap: 8
+
+    sg_ammo:
+      display_name: SG Ammo
+      output: 12
+      recipe:
+        station: mechanical_crafting_table
+        ingredients:
+          shotgun_shell: 12
+          gunpowder: 4
+          lead_pellet: 12
+          primer_cap: 12
+
+    hg_ammo:
+      display_name: HG Ammo
+      output: 16
+      recipe:
+        station: mechanical_crafting_table
+        ingredients:
+          brass_casing: 16
+          gunpowder: 4
+          steel_scrap: 2
+          primer_cap: 16
+
+# Individual weapon configs live in the guns/ folder.
+# Each gun has its own YAML file, e.g. guns/ak47.yml
+# Run /gun reload in-game to apply changes without restarting.
+
+  worlds:
+    # blacklist = ban worlds in the list
+    # whitelist = only allow worlds in the list
+    mode: blacklist
+    list: []
+    # list:
+    #   - world_nether
+    #   - world_the_end
+
+  mob_drops:
+    enabled: true
+    chance: 0.18         # 18% chance per hostile mob kill (zombies, skeletons, pillagers, etc.)
+    drops:
+      - { type: hg_ammo,      min: 4, max: 8,  weight: 20 }
+      - { type: smg_ammo,     min: 6, max: 12, weight: 18 }
+      - { type: ar_ammo,      min: 5, max: 10, weight: 18 }
+      - { type: sg_ammo,      min: 2, max: 4,  weight: 12 }
+      - { type: sniper_ammo,  min: 2, max: 3,  weight: 7  }
+      - { type: steel_scrap,  min: 2, max: 4,  weight: 16 }
+      - { type: brass_casing, min: 3, max: 6,  weight: 16 }
+      - { type: primer_cap,   min: 3, max: 6,  weight: 14 }
+      - { type: steel_ingot,  min: 1, max: 2,  weight: 12 }
+      - { type: polymer,      min: 1, max: 2,  weight: 10 }
+      - { type: spring,       min: 1, max: 2,  weight: 8  }
+      - { type: weapon_parts, min: 1, max: 2,  weight: 8  }
+      - { type: tungsten_core, min: 1, max: 1, weight: 4  }
+
+  # Natural world chest loot (villages, dungeons, mineshafts, temples, outposts, strongholds, shipwrecks)
+  chest_loot:
+    enabled: true
+    chance: 0.45         # 45% of structure chests contain CombatGunSSS ammo/materials
+    min_rolls: 1
+    max_rolls: 3
+    items:
+      # Ammo
+      - { id: hg_ammo,            min: 8,  max: 16, weight: 18 }
+      - { id: smg_ammo,           min: 10, max: 20, weight: 16 }
+      - { id: ar_ammo,            min: 8,  max: 16, weight: 16 }
+      - { id: sg_ammo,            min: 4,  max: 8,  weight: 12 }
+      - { id: sniper_ammo,        min: 3,  max: 6,  weight: 8  }
+      # Raw materials
+      - { id: steel_ingot,        min: 2,  max: 5,  weight: 16 }
+      - { id: steel_scrap,        min: 4,  max: 8,  weight: 14 }
+      - { id: brass_casing,       min: 6,  max: 12, weight: 14 }
+      - { id: primer_cap,         min: 6,  max: 12, weight: 14 }
+      - { id: polymer,            min: 2,  max: 4,  weight: 12 }
+      - { id: spring,             min: 1,  max: 3,  weight: 10 }
+      - { id: weapon_parts,       min: 1,  max: 3,  weight: 12 }
+      - { id: tungsten_core,      min: 1,  max: 2,  weight: 6  }
+      # Pre-built gun parts (rare bonus finds)
+      - { id: pistol_receiver,    min: 1,  max: 1,  weight: 5  }
+      - { id: pistol_barrel,      min: 1,  max: 1,  weight: 5  }
+      - { id: smg_receiver,       min: 1,  max: 1,  weight: 4  }
+      - { id: smg_barrel,         min: 1,  max: 1,  weight: 4  }
+      - { id: rifle_receiver,     min: 1,  max: 1,  weight: 4  }
+      - { id: heavy_rifle_barrel, min: 1,  max: 1,  weight: 3  }
+      - { id: shotgun_receiver,   min: 1,  max: 1,  weight: 4  }
+      - { id: shotgun_barrel,     min: 1,  max: 1,  weight: 4  }
+      - { id: sniper_receiver,    min: 1,  max: 1,  weight: 2  }
+      - { id: sniper_barrel,      min: 1,  max: 1,  weight: 2  }
+      - { id: precision_scope,    min: 1,  max: 1,  weight: 2  }
+      - { id: wood_stock,         min: 1,  max: 1,  weight: 5  }
+      - { id: tactical_stock,     min: 1,  max: 1,  weight: 4  }
+      - { id: reinforced_stock,   min: 1,  max: 1,  weight: 2  }
+      # Rare weapon attachments (drag & click onto guns in inventory!)
+      - { id: silencer,           min: 1,  max: 1,  weight: 3  }
+      - { id: tactical_grip,      min: 1,  max: 1,  weight: 3  }
+      - { id: extended_mag_smg,   min: 1,  max: 1,  weight: 2  }
+      - { id: extended_mag_ar,    min: 1,  max: 1,  weight: 2  }
+      - { id: acog_scope,         min: 1,  max: 1,  weight: 2  }
+
+  # Rare Armed Zombies: low chance for zombies to spawn holding a real 3D gun and shoot players
+  armed_zombies:
+    enabled: true
+    spawn_chance: 0.025        # 2.5% of adult zombies spawn armed
+    drop_gun_chance: 0.45      # 45% chance to drop their scavenged gun + ammo when killed by a player
+    damage_multiplier: 0.35    # 35% of player gun damage (fair for Survival)
+    fire_interval_ticks: 24    # ~1.2s base delay between shots (slower for snipers/shotguns)
+    max_range: 24.0            # max shooting range in blocks
+    guns:
+      - { id: usp,          weight: 25 }
+      - { id: g18,          weight: 20 }
+      - { id: mp40,         weight: 15 }
+      - { id: mp5,          weight: 14 }
+      - { id: desert_eagle, weight: 12 }
+      - { id: ump,          weight: 12 }
+      - { id: mac10,        weight: 10 }
+      - { id: ak47,         weight: 8  }
+      - { id: m4a1,         weight: 8  }
+      - { id: m1014,        weight: 7  }
+      - { id: spas12,       weight: 6  }
+      - { id: awm,          weight: 2  }
+
+  # ── Friendly fire ────────────────────────────────────────────────────────
+  # Set to false to prevent players on the same team from shooting each other.
+  friendly_fire: true
+
+  # How teams are determined when friendly_fire is false.
+  #   scoreboard       — uses vanilla Minecraft scoreboard teams (/team add ...)
+  #   permission_group — players sharing any combatgun.team.<n> permission are teammates
+  #   none             — friendly fire is always enabled regardless of the setting above
+  team_provider: scoreboard
+
+  # ── Auto-reload ──────────────────────────────────────────────────────────
+  # When true, automatically starts reloading after a gun fires its last round.
+  # Set to false for hardcore / manual-reload server modes.
+  auto_reload_when_empty: true
+  controls:
+    # Set true for WeaponMechanics-style controls (Right-Click Shoot = 0% arm swing, Left-Click Scope/ADS)
+    right_click_shoot: true
+
+  # ── HUD ──────────────────────────────────────────────────────────────────
+  # Persistent action-bar showing gun name, visual ammo bar, current/max ammo,
+  # and reserve ammo while holding a gun.
+  #
+  # Example: 🔫 AK47  ▐████████████░░░░▌  22 / 30  •  90
+  hud:
+    enabled: true
+    update_interval_ticks: 5   # how often to refresh (ticks). Min 1.
+
+  # ── WorldGuard ───────────────────────────────────────────────────────────
+  # Requires WorldGuard to be installed (soft-depend).
+  # When active, shooting is blocked in regions with:
+  #   /rg flag <region> gun-shooting deny
+  # Falls back to checking the built-in PVP flag if gun-shooting is not set.
+  # No config needed here — everything is controlled via WorldGuard region flags.
+
+  # ── Shop (Vault) ─────────────────────────────────────────────────────────
+  # Requires Vault + an economy plugin (e.g. EssentialsX, CMI).
+  # Players run: /gun buy <gun_id>
+  # Admins can give for free: /gun buy <gun_id> free
+  shop:
+    enabled: false              # set to true to activate the shop
+    currency_symbol: "$"        # shown in chat messages only (cosmetic)
+    # Price list — add any gun/melee ID here with its price.
+    # Guns not listed here cannot be purchased via /gun buy.
+    guns:
+      # Pistols (cheap)
+      g18:          150.0
+      usp:          200.0
+      desert_eagle: 350.0
+      m1873:        180.0
+      m1917:        180.0
+      m500:         300.0
+      # SMGs
+      mp5:          400.0
+      p90:          500.0
+      ump:          420.0
+      mac10:        380.0
+      bizon:        450.0
+      thompson:     480.0
+      mp40:         460.0
+      vector:       550.0
+      cg15:         520.0
+      vss:          600.0
+      # Assault Rifles
+      ak47:         700.0
+      m4a1:         750.0
+      scar:         800.0
+      aug:          780.0
+      famas:        720.0
+      g36:          740.0
+      groza:        820.0
+      an94:         850.0
+      m14:          700.0
+      parafal:      760.0
+      xm8:          830.0
+      kingfisher:   880.0
+      # Shotguns
+      m1014:        500.0
+      spas12:       550.0
+      mag7:         520.0
+      m1887:        480.0
+      m590:         490.0
+      trogon:       600.0
+      # Snipers (expensive)
+      kar98k:      1000.0
+      m24:         1100.0
+      awm:         2500.0
+      m82b:        2000.0
+      m107:        2200.0
+      vsk94:       1500.0
+      # Melee
+      knife:        100.0
+      bat:          120.0
+      pan:          200.0
+      parang:       250.0
+      katana:       500.0
+      scythe:       800.0
+
+  # ── Anti-cheat ────────────────────────────────────────────────────────────
+  # Exempts players from anti-cheat checks for a short window after shooting.
+  # Prevents Vulcan / Matrix from flagging recoil camera movement or knockback velocity.
+  # Supported: Vulcan, Matrix (auto-detected from server plugins).
+  anticheat:
+    exempt_ticks: 3             # how many ticks the exemption lasts after each shot
+
+
+
+  # ── Attachments ───────────────────────────────────────────────────────────
+  # Define attachment items here. Apply via: /gun attach <id>
+  # Remove via: /gun detach <TYPE>   (types: SILENCER, SCOPE, EXTENDED_MAG, GRIP)
+  attachments:
+    silencer:
+      type: SILENCER
+      display_name: "Silencer"
+      sound_radius_multiplier: 0.3    # 70% quieter shot
+      damage_multiplier: 0.92         # -8% damage tradeoff
+      custom_model_data: 7001
+
+    extended_mag_ar:
+      type: EXTENDED_MAG
+      display_name: "Extended AR Mag"
+      magazine_bonus: 15              # +15 rounds
+      custom_model_data: 7002
+
+    extended_mag_smg:
+      type: EXTENDED_MAG
+      display_name: "Extended SMG Mag"
+      magazine_bonus: 20
+      custom_model_data: 7003
+
+    tactical_grip:
+      type: GRIP
+      display_name: "Tactical Grip"
+      recoil_pitch_multiplier: 0.65   # 35% less pitch recoil
+      spread_multiplier: 0.75         # 25% tighter spread
+      custom_model_data: 7004
+
+    acog_scope:
+      type: SCOPE
+      display_name: "ACOG Scope"
+      custom_model_data: 7005
+
+  # ── Throwables ────────────────────────────────────────────────────────────
+  # Give via: /gun givethrowable <id> [player]
+  throwables:
+    frag_grenade:
+      type: FRAG
+      display_name: "Frag Grenade"
+      fuse_ticks: 60                  # 3 seconds (20 ticks/s)
+      explosion_radius: 5.0
+      explosion_damage: 8.0
+      custom_model_data: 9001
+
+    smoke_grenade:
+      type: SMOKE
+      display_name: "Smoke Grenade"
+      fuse_ticks: 20                  # 1 second
+      duration_ticks: 200             # 10 second smoke cloud
+      cloud_radius: 4.0
+      custom_model_data: 9002
+
+    flashbang:
+      type: FLASHBANG
+      display_name: "Flashbang"
+      fuse_ticks: 20
+      effect_radius: 6.0
+      blind_ticks: 100                # 5 seconds blind
+      deaf_ticks: 60                  # 3 seconds "deaf"
+      custom_model_data: 9003
+
+  # ── Language (i18n) ──────────────────────────────────────────────────────
+  # Language code matching a file in lang/<code>.yml
+  # Bundled: en (English), vi (Tiếng Việt)
+  # Add your own lang/xx.yml to the plugin data folder for custom translations.
+  language: en
+
+  # ── Bleeding ──────────────────────────────────────────────────────────────
+  # When a bullet hits a player there is a chance to apply a bleed DoT effect.
+  # The affected player loses HP each second until the duration ends or they
+  # use the cure item (default: bandage component).
+  bleeding:
+    enabled: false              # set true to activate
+    chance: 0.15                # 15% chance per bullet hit on a player
+    damage_per_second: 1.0      # HP lost per second while bleeding
+    duration_seconds: 10        # total bleed duration
+    cure_item: bandage           # component ID that cures bleeding (set "" to disable)
+
+  # ── Ammo Pouch ────────────────────────────────────────────────────────────
+  # Compressed ammo container. Shift+Right-click to unpack into inventory.
+  # Create via: /gun givepouch <ammo_id> <amount> [player]
+  ammo_pouch:
+    enabled: true
+    material: BUNDLE            # Bukkit Material for the pouch item
+    custom_model_data: 8001     # 0 = no custom model
+
+  # ── Effects ──────────────────────────────────────────────────────────────
+  effects:
+    bullet_trail: true
+    muzzle_flash: true
+    hit_particles: true
+    block_impact: true
+    headshot_particles: true
+    gun_sound: true
+    melee_sound: true
+    melee_particles: true
+    sound_volume: 1.5           # master volume (0.0 – 2.0)
+
+  # ── Update Checker (Modrinth) ────────────────────────────────────────────
+  update_checker: true
+
+  # ── Dual-Wield & Off-Hand Firing ─────────────────────────────────────────
+  # When holding a firearm in BOTH hands, both fire together with multiplied
+  # recoil/spread unless either weapon is in blocked_categories/blocked_guns.
+  # Heavy weapons can still fire from the off-hand if the main hand has no gun.
+  dual_wield:
+    enabled: true
+    recoil_multiplier: 2.0
+    spread_multiplier: 1.35
+    blocked_categories:
+      - sniper
+      - shotgun
+    blocked_guns:
+      - m249
+      - mg42
+      - barrett
+      - barrett_m82
+      - awp
+      - rpk
+      - scar_h
+      - fal

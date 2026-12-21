@@ -1,0 +1,423 @@
+{
+  "premium_purchase": true,
+  "reloaded": false,
+  "worldguard_config_check": true,
+  "server": {
+    "java": "25",
+    "server-information": {
+      "server-type": "Paper",
+      "minecraft-version": "26.3",
+      "server-build": "277",
+      "bukkit-version": "26.3.build.277-stable",
+      "raw-version": "26.3-277-1f0289c (MC: 26.3)",
+      "paper": true,
+      "mojang-mapped": true
+    },
+    "server-version": {
+      "nms": "",
+      "name": "v26_3"
+    },
+    "simplepets": {
+      "version": "R5-B321",
+      "legacy-pathfinding": false
+    }
+  },
+  "plugins": [
+    "Essentials (2.22.0)",
+    "FastAsyncWorldEdit (2.16.4-SNAPSHOT+00ff928)",
+    "Geyser-Spigot (2.12.2-SNAPSHOT)",
+    "LuckPerms (5.5.95)",
+    "Multiverse-Core (5.9.0)",
+    "MythicMobs (5.14.0-SNAPSHOT-local)",
+    "ProtocolLib (5.4.0)",
+    "SkinsRestorer (15.12.7)",
+    "ToolStats (2.0.8-fix)",
+    "ViaBackwards (5.13.2)",
+    "ViaVersion (5.13.2)",
+    "WorldGuard (7.0.22+2435-44efcc1)",
+    "packetevents (2.15.1)",
+    "voicechat (2.6.25)"
+  ],
+  "loaded_addons": [
+    
+  ],
+  "debug_log": [
+    {
+      "time/date": "2026/12/20 | 23:39:17:514",
+      "level": "Warning",
+      "message": [
+        " *** This version is still under development any issues found please report",
+        " *** On the Github: https://tiny.bsdevelopment.org/pet-issues"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 107)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:17:522",
+      "level": "Debug",
+      "message": [
+        "Targeting version: 26.3"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 121)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:17:523",
+      "level": "Debug",
+      "message": [
+        "Setting API instance"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 134)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:17:523",
+      "level": "Debug",
+      "message": [
+        "Initializing Message file"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 139)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:17:540",
+      "level": "Debug",
+      "message": [
+        "Initializing Config file"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 143)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:17:563",
+      "level": "Debug",
+      "message": [
+        "Plugin reloaded: false"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 149)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:17:901",
+      "level": "Debug",
+      "message": [
+        "Successfully Linked to v26_3 SpawnUtil Class"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 162)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:17:901",
+      "level": "Debug",
+      "message": [
+        "Initializing plugin managers"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 163)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:18:793",
+      "level": "Debug",
+      "message": [
+        "Initializing Menu Items..."
+      ],
+      "caller": "ItemManager(method: initiate() | line: 31)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:18:795",
+      "level": "Debug",
+      "message": [
+        "Loading Customizable Item Files..."
+      ],
+      "caller": "ItemManager(method: initiate() | line: 34)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:18:843",
+      "level": "Debug",
+      "message": [
+        "Files have been loaded."
+      ],
+      "caller": "ItemManager(method: initiate() | line: 60)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:18:847",
+      "level": "Debug",
+      "message": [
+        "Initializing Inventories..."
+      ],
+      "caller": "PetCore(method: onEnable() | line: 163)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:18:849",
+      "level": "Debug",
+      "message": [
+        "Loading Customizable Inventories Files..."
+      ],
+      "caller": "PetCore(method: onEnable() | line: 163)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:18:883",
+      "level": "Debug",
+      "message": [
+        "Files have been loaded."
+      ],
+      "caller": "PetCore(method: onEnable() | line: 163)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:18:884",
+      "level": "Debug",
+      "message": [
+        "Initializing SQL Handler"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 165)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:18:911",
+      "level": "Debug",
+      "message": [
+        "Registering commands"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 176)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:18:974",
+      "level": "Debug",
+      "message": [
+        "Registering plugin listeners"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 211)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:19:008",
+      "level": "Debug",
+      "message": [
+        "Initializing update checker"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 212)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:19:008",
+      "level": "ADDON",
+      "message": [
+        "Loading addons in '5 SECONDS'"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 231)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:19:013",
+      "level": "Critical Error",
+      "message": [
+        "Your server is using WorldGuard and the 'mobs.block-plugin-spawning' is set to true",
+        "This causes issues with the plugin not being able to spawn pets",
+        "Please set this to 'false' in the WorldGuard config so pets can spawn"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 240)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:39:34:276",
+      "level": "Debug",
+      "message": [
+        "Loading Metrics"
+      ],
+      "caller": "FoliaScheduler(method: runTaskLater() | line: 58)"
+    },
+    {
+      "time/date": "2026/12/20 | 23:44:41:694",
+      "level": "Debug",
+      "message": [
+        "Saving player pets (if there are any)"
+      ],
+      "caller": "PetCore(method: onDisable() | line: 270)"
+    }
+  ],
+  "was_reloaded": false,
+  "config": {
+    "Reload-Detected": false,
+    "Simpler-Pet-GUI-Command": false,
+    "Update-Checking.Enabled": true,
+    "Permissions.Ignored-List": [
+      
+    ],
+    "Permissions.Enabled": true,
+    "Permissions.Needs-Pet-Permission-for-GUI": false,
+    "Permissions.Data-Permissions": true,
+    "Permissions.Only-Show-Pets-Player-Can-Access": true,
+    "addon-initialization.unit": "SECONDS",
+    "addon-initialization.time": 5,
+    "RemovePetsOnWorldChange": true,
+    "Respawn-Last-Pet-On-Login": true,
+    "Utilize-Purchased-Pets": false,
+    "auto-remove.enabled": true,
+    "auto-remove.tick-delay": 10000,
+    "Particles.Summon": true,
+    "Particles.Failed": true,
+    "Particles.Remove": true,
+    "Particles.Name-Change": true,
+    "Particles.Teleport": true,
+    "Particles.Failed-Task": true,
+    "pathfinding.min-distance-to-player": 5,
+    "pathfinding.max-distance-to-player": 10,
+    "pathfinding.follow-when-inside-vehicle": true,
+    "pathfinding.distance-till-teleport": 1000,
+    "legacy-pathfinding.enabled": false,
+    "legacy-pathfinding.distance-to-player.large.walk": 7,
+    "legacy-pathfinding.distance-to-player.small.walk": 7,
+    "legacy-pathfinding.update-interval": 10,
+    "Worlds.Enabled": false,
+    "Worlds.Allowed-Worlds": [
+      "world"
+    ],
+    "Worlds.fail-message": "&cPets are not allowed to spawn in this world",
+    "MySQL.Enabled": false,
+    "MySQL.Table": "simplepets",
+    "MySQL.Host": "[REDACTED]",
+    "MySQL.Port": 3306,
+    "MySQL.DatabaseName": "SimplePets",
+    "MySQL.Login.Username": "[REDACTED]",
+    "MySQL.Login.Password": "[REDACTED]",
+    "MySQL.Options.UseSSL": false,
+    "Debug.Enabled": true,
+    "Debug.Levels.NORMAL": true,
+    "Debug.Levels.WARNING": true,
+    "Debug.Levels.ERROR": true,
+    "misc-toggles.ignore-allows-default": false,
+    "misc-toggles.restrict-pet-list": false,
+    "misc-toggles.auto-closing.on-pet-remove": true,
+    "misc-toggles.auto-closing.on-pet-ride": true,
+    "misc-toggles.auto-closing.on-pet-hat": true,
+    "misc-toggles.remove-all-pets": true,
+    "misc-toggles.remove-all-placeholders": false,
+    "misc-toggles.console-bypasses-pet-limit": true,
+    "misc-toggles.disable-pet-right-clicking": false,
+    "misc-toggles.vanishing.pet-visibility": true,
+    "misc-toggles.vanishing.remove-pet-when-vanished": false,
+    "misc-toggles.world-confines-pet-limits.enabled": false,
+    "misc-toggles.world-confines-pet-limits.spawning-error-message": "&cPets are not allowed to be spawned outside of the worlds vertical confines",
+    "misc-toggles.spawn-failure-diagnostics": true,
+    "pet-toggles.mob-spawn-bypass": true,
+    "pet-toggles.allow-in-development-mobs": false,
+    "pet-toggles.move-pets-get-out-da-way": false,
+    "pet-toggles.fall-damage.non-flying-pets": true,
+    "pet-toggles.fall-damage.flying-pets": true,
+    "pet-toggles.traits.spider-wall-climbing": true,
+    "pet-toggles.traits.warden-animations": true,
+    "pet-toggles.traits.glow-when-vanished": true,
+    "pet-toggles.show-pet-names": true,
+    "pet-toggles.hide-pet-names-when-shifting": true,
+    "pet-toggles.all-pets-are-mountable": true,
+    "pet-toggles.all-pets-hat": true,
+    "pet-toggles.all-pets-flyable": false,
+    "pet-toggles.pet-spawn-limit": 3,
+    "pet-toggles.default-pet-walk-speed": 0.580804838418579,
+    "pet-toggles.default-pet-ride-speed": 0.200004838418579,
+    "pet-toggles.default-pet-fly-speed": 0.300000438418579,
+    "pet-toggles.default-pet-water-speed": 0.15,
+    "pet-saves.enabled": true,
+    "pet-saves.default-limit": -1,
+    "pet-saves.pet-type-limits": [
+      ""
+    ],
+    "RenamePet.Enabled": true,
+    "RenamePet.Type": "ANVIL",
+    "RenamePet.Trim-Name": false,
+    "RenamePet.Character-Limit.Enabled": false,
+    "RenamePet.Character-Limit.Limit": 10,
+    "RenamePet.Blocked-Words": [
+      "jeb_"
+    ],
+    "RenamePet.Blocked-RegexPattern": "",
+    "RenamePet.Allow-&k": false,
+    "RenamePet.ColorCodes.Enabled": true,
+    "RenamePet.ColorCodes.Allow-HEX-Colors": true,
+    "pet-cooldown.enabled": false,
+    "pet-cooldown.duration": 5
+  },
+  "pet_types": {
+    "available": [
+      "allay",
+      "armadillo",
+      "axolotl",
+      "bat",
+      "bee",
+      "blaze",
+      "breeze",
+      "bogged",
+      "camel",
+      "camel_husk",
+      "cat",
+      "cave_spider",
+      "chicken",
+      "cod",
+      "cow",
+      "creeper",
+      "creaking",
+      "copper_golem",
+      "dolphin",
+      "donkey",
+      "drowned",
+      "elder_guardian",
+      "enderman",
+      "endermite",
+      "evoker",
+      "fox",
+      "frog",
+      "ghast",
+      "giant",
+      "glow_squid",
+      "goat",
+      "guardian",
+      "happy_ghast",
+      "hoglin",
+      "horse",
+      "husk",
+      "illusioner",
+      "iron_golem",
+      "llama",
+      "magma_cube",
+      "mooshroom",
+      "mule",
+      "nautilus",
+      "ocelot",
+      "panda",
+      "parched",
+      "parrot",
+      "phantom",
+      "pig",
+      "piglin",
+      "piglin_brute",
+      "pillager",
+      "polarbear",
+      "pufferfish",
+      "rabbit",
+      "ravager",
+      "salmon",
+      "sheep",
+      "silverfish",
+      "skeleton",
+      "skeleton_horse",
+      "slime",
+      "sniffer",
+      "snowman",
+      "spider",
+      "squid",
+      "stray",
+      "strider",
+      "sulfur_cube",
+      "tadpole",
+      "trader_llama",
+      "tropical_fish",
+      "turtle",
+      "vex",
+      "villager",
+      "vindicator",
+      "wandering_trader",
+      "warden",
+      "witch",
+      "wither",
+      "wither_skeleton",
+      "wolf",
+      "zoglin",
+      "zombie",
+      "zombie_horse",
+      "zombie_nautilus",
+      "zombie_villager",
+      "zombified_piglin"
+    ],
+    "in_development": [
+      "armor_stand",
+      "shulker"
+    ]
+  }
+}

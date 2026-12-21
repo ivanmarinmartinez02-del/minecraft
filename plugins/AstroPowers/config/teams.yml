@@ -1,0 +1,11 @@
+# Team System Configuration
+# Configureer hier de instellingen voor het team systeem
+
+# Maximum aantal spelers per team
+# Stel in op -1 voor onbeperkt
+max_team_size: -1
+
+# Maximum aantal teams per speler
+# Stel in op -1 voor onbeperkt
+max_teams_per_player: -1
+

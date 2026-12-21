@@ -1,0 +1,20 @@
+mine_diamonds:
+  name: 'Mine 64 Diamonds'
+  type: MINE
+  target: DIAMOND_ORE
+  required: 64
+  reward: 10000
+
+kill_zombies:
+  name: 'Kill 50 Zombies'
+  type: KILL
+  target: ZOMBIE
+  required: 50
+  reward: 5000
+
+mine_stone:
+  name: 'Mine 512 Stone'
+  type: MINE
+  target: STONE
+  required: 512
+  reward: 2000

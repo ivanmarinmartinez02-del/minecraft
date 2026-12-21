@@ -1,0 +1,348 @@
+# AstroPowers French Language File
+# Fichier de langue française pour le plugin
+
+# Messages Généraux
+prefix: "&1&lAstro&6&lPowers &r"
+no_permission: "&cVous n'avez pas la permission d'utiliser cette commande !"
+power_gained: "&aVous avez obtenu le pouvoir &6{power} &a!"
+power_lost: "&cVous avez perdu le pouvoir &6{power} &c!"
+ability_on_cooldown: "&cCette capacité est encore en cooldown pour &6{time} &csecondes !"
+ability_used: "&aCapacité utilisée : &6{ability}"
+player_not_found: "&cJoueur introuvable !"
+trust_added: "&aVous avez fait confiance à &6{player}&a !"
+trust_removed: "&cVous avez retiré votre confiance à &6{player}&c !"
+ritual_started: "&aRituel de craft commencé ! Durée : &630 minutes&a. Vous pouvez vous déplacer librement pendant le rituel. &cLe rituel ne peut pas être annulé !"
+ritual_completed: "&aRituel terminé ! Potion de pouvoir larguée !"
+ritual_completed_player: "&aVotre rituel {power} &aest terminé ! La potion de pouvoir a été larguée à la table de craft."
+ritual_completed_server: "&6[AstroPowers] &a{player} &aa terminé le rituel {power} &a! La potion de pouvoir est disponible pour tous !"
+
+# Messages Supplémentaires
+ritual_progress: "&eProgression du rituel : &6{minutes} &eminutes restantes..."
+ritual_cannot_cancel: "&cVous ne pouvez pas annuler le rituel ! Le rituel se termine automatiquement après 30 minutes."
+ritual_admin_cancelled: "&cAdmin : Tous les rituels de craft ont été annulés !"
+ritual_no_active: "&cAucun rituel actif trouvé à annuler."
+recipe_created: "&aRecette pour &6{power} &acréée !"
+recipe_removed: "&cRecette pour &6{power} &csupprimée !"
+recipe_not_found: "&cAucune recette trouvée pour &6{power}&c !"
+config_reloaded: "&aConfiguration rechargée !"
+world_border_setup: "&aBordures du monde configurées pour tous les mondes !"
+backup_created: "&aSauvegarde créée : &6{filename}"
+backup_restored: "&aSauvegarde restaurée : &6{filename}"
+
+# Messages d'Erreur
+error_loading_config: "&cErreur lors du chargement de la configuration !"
+error_saving_data: "&cErreur lors de la sauvegarde des données !"
+error_invalid_power: "&cPouvoir invalide : &6{power}"
+error_invalid_ingredient: "&cIngrédient invalide : &6{ingredient}"
+error_recipe_too_long: "&cLa recette a trop d'ingrédients (max 9) !"
+error_duplicate_power: "&cLe joueur a déjà ce pouvoir !"
+error_max_powers_reached: "&cLe joueur a déjà le nombre maximum de pouvoirs !"
+power_not_found: "&cPouvoir introuvable : &6{power}"
+
+# Messages d'Effet
+effect_added_primary: "&aPouvoir {power} &aajouté à &6{player} &acomme pouvoir primaire !"
+effect_received_primary: "&aVous avez reçu le pouvoir {power} &acomme votre pouvoir primaire !"
+effect_added_secondary: "&aPouvoir {power} &aajouté à &6{player} &acomme pouvoir secondaire !"
+effect_received_secondary: "&aVous avez reçu le pouvoir {power} &acomme votre pouvoir secondaire !"
+effect_removed: "&aPouvoir {power} &aretiré de &6{player}&a !"
+effect_lost: "&cVous avez perdu le pouvoir {power} &c!"
+effect_not_found: "&cLe joueur &6{player} &cn'a pas le pouvoir {power} &c!"
+effect_slots_full: "&cLe joueur &6{player} &ca déjà le nombre maximum de pouvoirs (2) !"
+
+# Messages de Pouvoir Aléatoire
+random_power_given: "&aPouvoir aléatoire {power} donné à {player} !"
+random_power_received: "&aVous avez reçu un pouvoir aléatoire : {power} !"
+no_available_powers: "&cAucun pouvoir disponible pour {player} (tous les pouvoirs déjà possédés ou désactivés) !"
+
+# Messages Texture pack (icônes action bar)
+texturepack_enabled: "&aIcônes texture pack de la barre d'action activées !"
+texturepack_disabled: "&aIcônes texture pack désactivées (utilisation des emoji)."
+texturepack_beta_only: "&cLes icônes texture pack ne sont disponibles qu'en mode bêta. Activez beta_mode dans config/general.yml."
+
+# Annonce de rituel et barre de boss (sans préfixe)
+ritual_announcement_start: "&6[AstroPowers] &e{player} &ea commencé un rituel {power} &e!"
+ritual_location_line: "&7Emplacement : &f{dimension} &7X:&f{x} &7Y:&f{y} &7Z:&f{z}"
+ritual_bossbar_title: "&6{power} &eRituel par {player}"
+ritual_bossbar_time_remaining: "&7Temps restant : &f{time}"
+dimension_overworld: "&aMonde normal"
+dimension_nether: "&cNether"
+dimension_end: "&5End"
+
+# Messages effets réduits (particules/sons)
+reducedeffects_enabled: "&aEffets réduits activés (moins de particules et de sons) !"
+reducedeffects_disabled: "&aEffets réduits désactivés (particules et sons complets)."
+
+# Messages d'Information
+info_powers_list: "&6{player} &ea les pouvoirs suivants : &a{powers}"
+info_trusted_players: "&6{player} &efait confiance à : &a{trusted}"
+info_recipe_help: "&eUtilisez &6/astropowers recipe help &epour plus d'informations !"
+info_ability_help: "&eUtilisez &6/ability1-4 &epour les capacités !"
+info_trust_help: "&eUtilisez &6/trust <add/remove/list> <player> &epour le système de confiance !"
+
+# Messages d'Utilisation des Commandes
+usage_main: "&cUtilisation : /astropowers <help|withdraw|effect|recipe|reload|gui> [action] [args...]"
+usage_effect: "&cUtilisation : /astropowers effect <add|remove|list> [args...]"
+usage_effect_add: "&cUtilisation : /astropowers effect add <player> <power>"
+usage_effect_remove: "&cUtilisation : /astropowers effect remove <player> <power>"
+usage_effect_list: "&cUtilisation : /astropowers effect list <player>"
+usage_recipe: "&cUtilisation : /astropowers recipe <list|view> [args...]"
+usage_recipe_view: "&cUtilisation : /astropowers recipe view <power>"
+usage_withdraw: "&cUtilisation : /astropowers withdraw <power>"
+usage_trust: "&cUtilisation : /trust <add|remove|list> [player]"
+usage_debug: "&cUtilisation : /astropowers debug <cooldowns|data> [player]"
+usage_debug_cooldowns: "&cUtilisation : /astropowers debug cooldowns <player>"
+usage_debug_data: "&cUtilisation : /astropowers debug data <player>"
+usage_randompower: "&cUtilisation : /astropowers randompower <player>"
+usage_clearpowers: "&cUtilisation : /astropowers clearpowers <player>"
+usage_reset: "&cUtilisation : /astropowers reset <player|all>"
+
+# Messages de Pouvoirs
+power_disabled: "&cLe pouvoir {power} est désactivé !"
+power_already_has: "&cLe joueur {player} a déjà le pouvoir {power} !"
+power_doesnt_have: "&cLe joueur {player} n'a pas le pouvoir {power} !"
+power_added: "&aPouvoir {power} ajouté à {player} !"
+power_removed: "&aPouvoir {power} retiré de {player} !"
+power_withdrawn: "&aVous avez retiré le pouvoir {power} et l'avez reçu comme potion !"
+power_no_powers: "&7Vous n'avez aucun pouvoir !"
+power_available: "&7Pouvoirs disponibles :"
+power_list_header: "&6=== Pouvoirs de {player} ==="
+power_no_powers_assigned: "&7Aucun pouvoir assigné"
+power_primary: "&ePrimaire : {power}"
+power_secondary: "&eSecondaire : {power}"
+power_trusted_header: "&6=== Joueurs de Confiance ==="
+power_no_trusted: "&7Aucun joueur de confiance"
+power_trusted_entry: "&e- {name}"
+
+# Messages de Capacités
+ability_no_primary: "&cVous n'avez aucun pouvoir primaire assigné !"
+ability_no_secondary: "&cVous n'avez aucun pouvoir secondaire assigné !"
+ability_no_ability: "&cCe pouvoir n'a pas de capacité {number} !"
+ability_use_effect_add: "&7Utilisez /astropowers effect add <player> <power> pour ajouter un pouvoir."
+
+# Messages de Mode de Capacité
+ability_mode_set: "&aVotre mode de capacité pour {power} &aest maintenant défini sur : &6{mode}"
+ability_mode_off: "&aVotre mode de capacité pour {power} &aest maintenant désactivé (par défaut)"
+ability_mode_invalid: "&cPouvoir invalide. Utilisez /abilitymode <power>"
+ability_mode_invalid_power: "&cNom de pouvoir invalide : &6{power}"
+ability_mode_no_power: "&cVous n'avez pas le pouvoir {power}"
+ability_mode_no_arrows: "&cVous n'avez pas de flèches dans votre inventaire"
+
+# Messages de Confiance
+trust_system_disabled: "&cLe système de confiance est désactivé !"
+trust_cannot_trust_self: "&cVous ne pouvez pas vous faire confiance à vous-même !"
+trust_already_trusted: "&e{player} est déjà en confiance !"
+trust_not_trusted: "&e{player} n'est pas en confiance !"
+
+# Messages de Combat
+combat_shield_cooldown: "&cVotre bouclier a un cooldown de {duration} secondes !"
+combat_shield_cooldown_given: "&aVous avez donné un cooldown au bouclier de {player} !"
+combat_blinded: "&aVous avez aveuglé {player} ! (Vision limitée à 5 blocs)"
+combat_lifesteal: "&cVol de vie ! Vous avez guéri un demi-cœur ! ({count}/5 critiques)"
+combat_vampire_crit: "&7Critique vampire : {count}/5 ({remaining} jusqu'au vol de vie)"
+combat_cannot_attack_trusted: "&eVous ne pouvez pas attaquer vos amis de confiance !"
+combat_cannot_attack_teammate: "&eVous ne pouvez pas utiliser des pouvoirs contre vos coéquipiers !"
+combat_cannot_attack_creative: "&eVous ne pouvez pas attaquer les joueurs en mode créatif !"
+teams_beta_only: "&cLes équipes ne sont disponibles qu'en mode bêta. Activez beta_mode dans config/general.yml."
+teams_disabled: "&cLe système d'équipes est désactivé dans la config !"
+combat_no_target_found: "&cAucune cible trouvée !"
+all_powers_removed: "&aTous les pouvoirs retirés de {player} ! ({count} pouvoirs retirés)"
+all_powers_lost: "&cTous vos pouvoirs ont été retirés ! ({count} pouvoirs perdus)"
+
+# Messages du Pouvoir Vol
+flying_no_player_nearby: "&cAucun joueur trouvé à proximité !"
+flying_levitation_given: "&a{target} reçoit la lévitation niveau {level} pendant {duration} secondes !"
+flying_levitation_received: "&aVous recevez la lévitation niveau {level} de {player} !"
+
+# Messages de Téléportation
+teleport_no_safe_location: "&cAucun lieu de téléportation sûr trouvé !"
+teleport_success_max: "&aTéléporté de {distance} blocs (portée maximale) !"
+teleport_success_blocked: "&eTéléporté de {distance} blocs (arrêté par un bloc)"
+
+# Messages de Cécité
+blindness_players_blinded: "&a{count} joueurs aveuglés ! (Vision limitée à {range} blocs)"
+
+# Messages du Gardien
+warden_beam_hit_player: "&cLe rayon du Gardien vous a touché pour 7 cœurs de dégâts !"
+warden_beam_hit_target: "&aLe rayon du Gardien a touché {player} pour 7 cœurs !"
+warden_beam_hit_mob: "&aLe rayon du Gardien a touché {mob} pour 7 cœurs !"
+warden_beam_success: "&aRayon du Gardien tiré avec succès !"
+warden_beam_miss: "&eRayon du Gardien tiré dans le vide !"
+
+# Messages du Pouvoir Saint
+holy_extra_hearts_gone: "&cVos cœurs supplémentaires ont disparu !"
+holy_extra_hearts_gained: "&aVous avez maintenant 20 cœurs (40 PV) pendant {duration} secondes !"
+
+# Messages du Pouvoir Feu
+fire_no_player_10_blocks: "&cAucun joueur trouvé dans un rayon de 10 blocs !"
+fire_trap_placed: "&aVous avez placé du feu sous {player} !"
+fire_trap_received: "&c{player} a placé du feu sous vous !"
+
+# Messages du Pouvoir Foudre
+lightning_no_player_20_blocks: "&cAucun joueur trouvé dans un rayon de 20 blocs !"
+lightning_strike_hit: "&aLa foudre a touché {player} pour 4 cœurs de dégâts !"
+lightning_strike_received: "&cLa foudre de {player} vous a touché pour 4 cœurs de dégâts !"
+lightning_launch: "&aVous êtes propulsé de 30 blocs dans les airs !"
+
+# Messages du Pouvoir Atlantis
+atlantis_no_player_nearby: "&cAucun joueur trouvé à proximité !"
+atlantis_water_prison_trapped: "&aVous avez gelé {player} dans une prison d'eau !"
+atlantis_water_prison_received: "&c{player} vous a gelé dans une prison d'eau pendant {duration} secondes !"
+atlantis_wave_dash_hit: "&aLe faisceau d'eau a frappé {player} pour 4 cœurs de dégâts !"
+atlantis_wave_dash_received: "&cLe faisceau d'eau de {player} vous a frappé pour 4 cœurs de dégâts !"
+
+# Messages du Pouvoir Adaptive
+adaptive_no_ability_copied: "&cAucune capacité n'a encore été utilisée contre vous !"
+adaptive_ability_expired: "&cLa capacité copiée a expiré !"
+adaptive_ability_used: "&aVous avez utilisé la capacité copiée : {ability} !"
+adaptive_invalid_ability: "&cLa capacité copiée est invalide !"
+adaptive_cannot_copy_adaptive: "&cVous ne pouvez pas copier la capacité ADAPTIVE !"
+
+# Messages de Vision
+vision_restored: "&aVotre vision a été restaurée !"
+vision_limited: "&cVotre vision est limitée à {range} blocs pendant {duration} secondes !"
+
+# Messages de Recettes
+recipe_ingredients: "&7Ingrédients : {ingredients}"
+recipe_saved: "&aRecette pour {power} sauvegardée !"
+recipe_ingredients_count: "&7Une recette doit avoir entre 2 et 9 ingrédients !"
+recipe_unknown_power: "&cPouvoir inconnu : {power}"
+recipe_available_powers: "&cPouvoirs disponibles : {powers}"
+recipe_not_found_for_power: "&cAucune recette trouvée pour {power}"
+recipe_removed_success: "&aRecette pour {power} supprimée !"
+recipe_current: "&aRecette Actuelle :"
+recipe_ingredients_list: "&7Ingrédients : {ingredients}"
+recipe_ingredient_count: "&7Nombre d'ingrédients : {count}"
+recipe_edit_instructions: "&ePour modifier cette recette :"
+recipe_edit_step1: "&71. Supprimer la recette actuelle : &c/astropowers recipe remove {power}"
+recipe_edit_step2: "&72. Créer une nouvelle recette : &a/astropowers recipe create {power} <ingredient1> <ingredient2> ..."
+recipe_edit_step3: "&73. Ou modifier directement dans &eplugins/AstroPowers/recipes.yml"
+recipe_no_recipes: "&c⚠️ Aucune recette trouvée !"
+recipe_create_help: "&eUtilisez : &a/astropowers recipe create <power> <ingredient1> <ingredient2> ..."
+recipe_total_found: "&a✅ Total de {count} recettes trouvées !"
+recipe_config_info: "&6🔧 Configuration :"
+recipe_edit_location: "&7• Modifier les recettes dans : &eplugins/AstroPowers/recipes.yml"
+recipe_reload_config: "&7• Recharger la configuration : &e/astropowers reload"
+recipe_view_no_recipe: "&cAucune recette trouvée pour {power}"
+
+# Messages de Rechargement
+reload_config: "&aConfiguration rechargée !"
+reload_recipes: "&aRecettes rechargées !"
+reload_world_borders: "&aBordures du monde rechargées !"
+reload_all_success: "&aToutes les configurations rechargées avec succès !"
+reload_error: "&cErreur lors du rechargement : {error}"
+
+# Messages GUI
+gui_player_only: "&cCette commande ne peut être utilisée que par les joueurs !"
+gui_help_player_only: "&cL'aide n'est disponible que pour les joueurs !"
+
+# Messages Action Bar
+action_bar_test: "&aTest de la barre d'action pour {player}..."
+action_bar_test_complete: "&aTest de la barre d'action terminé ! Vérifiez la barre d'action au-dessus de votre barre d'outils."
+
+# Messages d'Aide
+help_header: "&6═══════════════════════════════"
+help_title: "&6           &lAstroPowers Aide&r &6v2.4.0"
+help_plugin_version: "&7Version du plugin : &f{version}"
+help_minecraft_version: "&7Version Minecraft : &f1.21+"
+help_category_commands: "&e&l📋 Commandes :"
+help_category_powers: "&d&l⚡ Pouvoirs :"
+help_category_admin: "&c&l👑 Admin :"
+help_category_crafting: "&a&l🔨 Crafting :"
+help_general_commands: "&e&l📋 Commandes Générales :"
+help_show_help: "&7/astropowers help &8- &fAfficher cette aide complète"
+help_withdraw_power: "&7/astropowers withdraw <power> &8- &fRetirer un pouvoir comme potion buvable"
+help_player_commands: "&b&l🎮 Commandes Joueur :"
+help_ability1: "&7/ability1 &8- &fUtiliser la première capacité du pouvoir primaire"
+help_ability2: "&7/ability2 &8- &fUtiliser la deuxième capacité du pouvoir primaire"
+help_ability3: "&7/ability3 &8- &fUtiliser la première capacité du pouvoir secondaire"
+help_ability4: "&7/ability4 &8- &fUtiliser la deuxième capacité du pouvoir secondaire"
+help_ability_mode: "&7/abilitymode <power> &8- &fActiver/désactiver le mode de capacité pour un pouvoir (utiliser les flèches de l'inventaire)"
+help_trust_section: "&a&l🤝 Commandes de Confiance :"
+help_trust_add: "&7/trust add <player> &8- &fFaire confiance (vos pouvoirs ne les affectent pas)"
+help_trust_remove: "&7/trust remove <player> &8- &fRetirer la confiance"
+help_trust_list: "&7/trust list &8- &fAfficher les joueurs de confiance"
+help_trust_system: "&7• &fSystème de Confiance &8- &7Unidirectionnel : vos pouvoirs ignorent ceux en qui vous avez confiance"
+help_tip_trust: "&7• &fUtilisez &e/trust add <player> &7pour que vos pouvoirs n'atteignent pas vos amis"
+help_team_section: "&3&l👥 Commandes d'Équipe :"
+help_team_create: "&7/astropowers team create <nom> &8- &fCréer une nouvelle équipe"
+help_team_join: "&7/astropowers team join <nom> &8- &fRejoindre une équipe (si invité)"
+help_team_accept: "&7/astropowers team accept <nom> &8- &fAccepter une invitation d'équipe"
+help_team_leave: "&7/astropowers team leave <nom> &8- &fQuitter une équipe"
+help_team_list: "&7/astropowers team list &8- &fLister toutes vos équipes"
+help_team_info: "&7/astropowers team info <nom> &8- &fAfficher les informations de l'équipe"
+help_team_invites: "&7/astropowers team invites &8- &fAfficher les invitations en attente"
+help_team_settings: "&7/astropowers team settings &8- &fCommandes de gestion d'équipe"
+help_team_settings_invite: "&7  settings invite <joueur> <équipe> &8- &fInviter un joueur (chef/admin)"
+help_team_settings_kick: "&7  settings kick <joueur> <équipe> &8- &fExpulser un joueur (chef/admin)"
+help_team_settings_name: "&7  settings name <nouveau_nom> <équipe> &8- &fChanger le nom de l'équipe (chef)"
+help_team_settings_transfer: "&7  settings transfer <joueur> <équipe> &8- &fTransférer le leadership (chef)"
+help_team_settings_admin_add: "&7  settings admin add <joueur> <équipe> &8- &fAjouter un admin (chef)"
+help_team_settings_admin_remove: "&7  settings admin remove <joueur> <équipe> &8- &fRetirer un admin (chef)"
+help_admin_commands: "&c&l👑 Commandes Admin :"
+help_effect_add: "&7/astropowers effect add <player> <power> &8- &fDonner un pouvoir à un joueur"
+help_effect_remove: "&7/astropowers effect remove <player> <power> &8- &fRetirer un pouvoir d'un joueur"
+help_effect_list: "&7/astropowers effect list <player> &8- &fAfficher tous les pouvoirs d'un joueur"
+help_power_management: "&6&l⚡ Gestion des Pouvoirs :"
+help_random_power: "&7/astropowers randompower <player> &8- &fDonner un pouvoir aléatoire à un joueur"
+help_clear_powers: "&7/astropowers clearpowers <player> &8- &fRetirer tous les pouvoirs d'un joueur"
+help_reset_cooldowns: "&7/astropowers reset <player|all> &8- &fRéinitialiser les cooldowns des capacités pour le(s) joueur(s)"
+help_recipe_management: "&a&l🔧 Gestion des Recettes :"
+help_recipe_list: "&7/astropowers recipe list &8- &fAfficher toutes les recettes"
+help_recipe_view: "&7/astropowers recipe view <power> &8- &fVoir la recette dans l'interface de craft"
+
+# Messages de Reset Cooldown
+reset_cooldowns_all_success: "&aCooldowns réinitialisés pour &6{count} &ajoueurs en ligne."
+reset_cooldowns_all_note: "&eNote : Cela n'affecte que les joueurs en ligne. Les cooldowns des joueurs hors ligne seront réinitialisés quand ils se connecteront."
+reset_cooldowns_player_success: "&aRéinitialisé &6{count} &acooldowns pour le joueur : &6{player}"
+reset_cooldowns_player_notification: "&aVos cooldowns de capacités ont été réinitialisés par un administrateur."
+help_gui: "&7/astropowers gui &8- &fOuvrir l'interface de gestion des recettes"
+help_server_management: "&d&l⚙️ Gestion du Serveur :"
+help_reload: "&7/astropowers reload &8- &fRecharger toutes les configurations"
+help_available_powers: "&d&l⚡ Pouvoirs Disponibles :"
+help_flying_desc: "&bVol &8- &fPas de dégâts de chute, lévitation (10s) et vol (30s)"
+help_strength_desc: "&cForce &8- &fDouble dégâts contre les mobs, désactivation du bouclier contre les joueurs"
+help_speed_desc: "&eVitesse &8- &fVitesse 1 permanente, 2x vitesse d'attaque et dash (7 blocs)"
+help_glitch_desc: "&5Glitch &8- &fEffet lumineux pour les autres, 20% chance de cécité et téléportation"
+help_blindness_desc: "&8Cécité &8- &f25% chance de cécité à l'attaque, aura (visibilité 5 blocs)"
+help_warden_desc: "&1Gardien &8- &f+2 cœurs et rayon de gardien 7 cœurs (portée 10 blocs, s'arrête aux blocs)"
+help_holy_desc: "&6Saint &8- &fEfficacité 10 + Fortune 4 sur les pioches, invisibilité (20s)"
+help_heart_desc: "&dCœur &8- &f+5 cœurs, absorption par nourriture et capacité de soin complet"
+help_vampire_desc: "&4Vampire &8- &fVol de vie par critique, soin complet au kill et capacité de saignement"
+help_arrow_desc: "&aFlèche &8- &f+1 dégât de flèche, volée (3 flèches) et barrage (20 flèches). Utilisez /abilitymode arrow pour activer/désactiver le mode flèches de l'inventaire"
+help_fire_desc: "&cFeu &8- &fImmunité au feu, boule de feu et piège de feu (3x3 blocs)"
+help_lightning_desc: "&eFoudre &8- &fPas de dégâts de chute, frappe de foudre et lancement (30 blocs)"
+help_atlantis_desc: "&9Atlantis &8- &fRespiration aquatique, Grâce du dauphin dans l'eau, +2 dégâts de trident, piège de gel et faisceau d'eau"
+help_adaptive_desc: "&dAdaptatif &8- &fRésistance aux dégâts, copier et utiliser la dernière capacité utilisée contre vous (pas de cooldown, pas d'expiration)"
+help_important_features: "&a&l✨ Fonctionnalités Importantes :"
+help_action_bar: "&7• &fBarre d'Action en Temps Réel &8- &7Affichage des pouvoirs en direct au-dessus de la barre d'outils"
+help_recipe_editor: "&7• &fÉditeur de Recettes Interactif &8- &7Interface glisser-déposer pour les recettes"
+help_ritual_system: "&7• &fSystème de Rituel Serveur &8- &7Barres de boss dans tous les mondes"
+help_beacon_effects: "&7• &fEffets de Faisceau de Balise &8- &7Effets visuels pendant les rituels"
+help_potion_system: "&7• &fSystème de Potion de Pouvoir &8- &7Pouvoirs comme potions buvables"
+help_team_system: "&7• &fSystème d'Équipe &8- &7Former une équipe avec des amis, pas d'effets négatifs entre membres"
+help_crafting_system: "&6&l🔨 Système de Craft :"
+help_craft_powers: "&7• &fCraft des recettes de pouvoirs sur la table de craft"
+help_custom_textures: "&7• &fTextures personnalisées via custom model data dans config/crafting.yml"
+help_start_rituals: "&7• &fCommencer des rituels de 30 minutes pour les pouvoirs"
+help_potion_drops: "&7• &fLes potions de pouvoir sont larguées après completion"
+help_other_players: "&7• &fLes autres joueurs peuvent ramasser les potions"
+help_tips: "&9&l💡 Conseils :"
+help_tip_abilities: "&7• &fUtilisez &e/ability1-4 &7pour un accès rapide aux capacités"
+help_tip_ability_mode: "&7• &fUtilisez &e/abilitymode <power> &7pour activer/désactiver les modes de capacité (ex: utiliser les flèches de l'inventaire)"
+help_tip_team: "&7• &fCréez des équipes avec &e/astropowers team create &7pour empêcher les effets négatifs entre membres"
+help_tip_withdraw: "&7• &fLes pouvoirs peuvent être retirés comme potions avec &e/astropowers withdraw"
+help_tip_action_bar: "&7• &fLa barre d'action affiche vos pouvoirs actifs et cooldowns"
+help_footer: "&7Pour plus d'infos : &f/astropowers recipe list"
+
+# Commandes Inconnues
+unknown_subcommand: "&cSous-commande inconnue : {subcommand}"
+available_subcommands: "&7Sous-commandes disponibles : effect, recipe, reload, gui, trust, team, randompower, clearpowers, reset, abilitymode, ability1, ability2, ability3, ability4"
+unknown_action: "&cAction inconnue : {action}"
+available_actions: "&7Actions disponibles : list, view"
+
+# Messages de Potion
+potion_display_name: "Potion de Pouvoir {power}"
+potion_lore_line1: "&7Buvez cette potion pour obtenir le"
+potion_lore_line2: "&7pouvoir {power} &7!"
+potion_lore_line3: ""
+potion_lore_line4: "&eClic droit pour consommer"

@@ -1,0 +1,14 @@
+# World Border Settings
+# Configure world borders for all dimensions
+
+world_border:
+  enabled: true
+  size: 15000 # blocks in each direction (total size becomes 30000x30000)
+  center_x: 0
+  center_z: 0
+  auto_setup: true # Automatically set up world borders at plugin start
+  apply_to_all_worlds: true # Apply to all worlds
+  warning_distance: 1000 # Warn players if they are within X blocks of border
+  damage_amount: 0.5 # Damage per second if player is outside border (0 = no damage)
+  damage_interval: 20 # Interval for border damage (in ticks, 20 = 1 second)
+  teleport_to_safety: true # Teleport players to safety if they are outside border

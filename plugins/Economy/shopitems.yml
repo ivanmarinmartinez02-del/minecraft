@@ -1,0 +1,2160 @@
+# Shop items and prices.
+#
+# Category order below is the order of the shop pages.
+# creative-tab: the category lists every item of that creative inventory tab, in creative order,
+#   for the Minecraft version the server runs. Items that do not exist in that version are left
+#   out automatically, and creative-only items (bedrock, command blocks, spawn eggs...) are never sold.
+#   Use "none" to list exactly the items written in the category instead.
+# Items the game has but this file does not list get a price from their recipe; see shop-auto-prices.yml.
+# max-sell: the most one item can sell for with a rank sell bonus.
+building_blocks:
+  name: 'Building Blocks'
+  icon: BRICKS
+  creative-tab: building_blocks
+  items:
+    OAK_LOG: {buy: 5, sell: 2.5}
+    OAK_WOOD: {buy: 5, sell: 2.5}
+    STRIPPED_OAK_LOG: {buy: 6, sell: 3}
+    STRIPPED_OAK_WOOD: {buy: 6, sell: 3}
+    OAK_PLANKS: {buy: 3, sell: 1.18, max-sell: 1.18}
+    OAK_STAIRS: {buy: 4, sell: 2}
+    OAK_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    OAK_FENCE: {buy: 4, sell: 2}
+    OAK_FENCE_GATE: {buy: 5, sell: 2.5}
+    OAK_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    OAK_TRAPDOOR: {buy: 6, sell: 3}
+    OAK_PRESSURE_PLATE: {buy: 4, sell: 2}
+    OAK_BUTTON: {buy: 2, sell: 1}
+    SPRUCE_LOG: {buy: 5, sell: 2.5}
+    SPRUCE_WOOD: {buy: 5, sell: 2.5}
+    STRIPPED_SPRUCE_LOG: {buy: 6, sell: 3}
+    STRIPPED_SPRUCE_WOOD: {buy: 6, sell: 3}
+    SPRUCE_PLANKS: {buy: 3, sell: 1.18, max-sell: 1.18}
+    SPRUCE_STAIRS: {buy: 4, sell: 2}
+    SPRUCE_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    SPRUCE_FENCE: {buy: 4, sell: 2}
+    SPRUCE_FENCE_GATE: {buy: 5, sell: 2.5}
+    SPRUCE_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    SPRUCE_TRAPDOOR: {buy: 6, sell: 3}
+    SPRUCE_PRESSURE_PLATE: {buy: 4, sell: 2}
+    SPRUCE_BUTTON: {buy: 2, sell: 1}
+    BIRCH_LOG: {buy: 5, sell: 2.5}
+    BIRCH_WOOD: {buy: 5, sell: 2.5}
+    STRIPPED_BIRCH_LOG: {buy: 6, sell: 3}
+    STRIPPED_BIRCH_WOOD: {buy: 6, sell: 3}
+    BIRCH_PLANKS: {buy: 3, sell: 1.18, max-sell: 1.18}
+    BIRCH_STAIRS: {buy: 4, sell: 2}
+    BIRCH_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    BIRCH_FENCE: {buy: 4, sell: 2}
+    BIRCH_FENCE_GATE: {buy: 5, sell: 2.5}
+    BIRCH_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    BIRCH_TRAPDOOR: {buy: 6, sell: 3}
+    BIRCH_PRESSURE_PLATE: {buy: 4, sell: 2}
+    BIRCH_BUTTON: {buy: 2, sell: 1}
+    JUNGLE_LOG: {buy: 5, sell: 2.5}
+    JUNGLE_WOOD: {buy: 5, sell: 2.5}
+    STRIPPED_JUNGLE_LOG: {buy: 6, sell: 3}
+    STRIPPED_JUNGLE_WOOD: {buy: 6, sell: 3}
+    JUNGLE_PLANKS: {buy: 3, sell: 1.18, max-sell: 1.18}
+    JUNGLE_STAIRS: {buy: 4, sell: 2}
+    JUNGLE_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    JUNGLE_FENCE: {buy: 4, sell: 2}
+    JUNGLE_FENCE_GATE: {buy: 5, sell: 2.5}
+    JUNGLE_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    JUNGLE_TRAPDOOR: {buy: 6, sell: 3}
+    JUNGLE_PRESSURE_PLATE: {buy: 4, sell: 2}
+    JUNGLE_BUTTON: {buy: 2, sell: 1}
+    ACACIA_LOG: {buy: 5, sell: 2.5}
+    ACACIA_WOOD: {buy: 5, sell: 2.5}
+    STRIPPED_ACACIA_LOG: {buy: 6, sell: 3}
+    STRIPPED_ACACIA_WOOD: {buy: 6, sell: 3}
+    ACACIA_PLANKS: {buy: 3, sell: 1.18, max-sell: 1.18}
+    ACACIA_STAIRS: {buy: 4, sell: 2}
+    ACACIA_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    ACACIA_FENCE: {buy: 4, sell: 2}
+    ACACIA_FENCE_GATE: {buy: 5, sell: 2.5}
+    ACACIA_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    ACACIA_TRAPDOOR: {buy: 6, sell: 3}
+    ACACIA_PRESSURE_PLATE: {buy: 4, sell: 2}
+    ACACIA_BUTTON: {buy: 2, sell: 1}
+    DARK_OAK_LOG: {buy: 5, sell: 2.5}
+    DARK_OAK_WOOD: {buy: 5, sell: 2.5}
+    STRIPPED_DARK_OAK_LOG: {buy: 6, sell: 3}
+    STRIPPED_DARK_OAK_WOOD: {buy: 6, sell: 3}
+    DARK_OAK_PLANKS: {buy: 3, sell: 1.18, max-sell: 1.18}
+    DARK_OAK_STAIRS: {buy: 4, sell: 2}
+    DARK_OAK_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    DARK_OAK_FENCE: {buy: 4, sell: 2}
+    DARK_OAK_FENCE_GATE: {buy: 5, sell: 2.5}
+    DARK_OAK_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    DARK_OAK_TRAPDOOR: {buy: 6, sell: 3}
+    DARK_OAK_PRESSURE_PLATE: {buy: 4, sell: 2}
+    DARK_OAK_BUTTON: {buy: 2, sell: 1}
+    MANGROVE_LOG: {buy: 5, sell: 2.5}
+    MANGROVE_WOOD: {buy: 5, sell: 2.5}
+    STRIPPED_MANGROVE_LOG: {buy: 6, sell: 3}
+    STRIPPED_MANGROVE_WOOD: {buy: 6, sell: 3}
+    MANGROVE_PLANKS: {buy: 3, sell: 1.18, max-sell: 1.18}
+    MANGROVE_STAIRS: {buy: 4, sell: 2}
+    MANGROVE_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    MANGROVE_FENCE: {buy: 4, sell: 2}
+    MANGROVE_FENCE_GATE: {buy: 5, sell: 2.5}
+    MANGROVE_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    MANGROVE_TRAPDOOR: {buy: 6, sell: 3}
+    MANGROVE_PRESSURE_PLATE: {buy: 4, sell: 2}
+    MANGROVE_BUTTON: {buy: 2, sell: 1}
+    CHERRY_LOG: {buy: 5, sell: 2.5}
+    CHERRY_WOOD: {buy: 5, sell: 2.5}
+    STRIPPED_CHERRY_LOG: {buy: 6, sell: 3}
+    STRIPPED_CHERRY_WOOD: {buy: 6, sell: 3}
+    CHERRY_PLANKS: {buy: 3, sell: 1.18, max-sell: 1.18}
+    CHERRY_STAIRS: {buy: 4, sell: 2}
+    CHERRY_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    CHERRY_FENCE: {buy: 4, sell: 2}
+    CHERRY_FENCE_GATE: {buy: 5, sell: 2.5}
+    CHERRY_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    CHERRY_TRAPDOOR: {buy: 6, sell: 3}
+    CHERRY_PRESSURE_PLATE: {buy: 4, sell: 2}
+    CHERRY_BUTTON: {buy: 2, sell: 1}
+    BAMBOO_BLOCK: {buy: 4, sell: 2}
+    STRIPPED_BAMBOO_BLOCK: {buy: 5, sell: 2.5}
+    BAMBOO_PLANKS: {buy: 3, sell: 1.5, max-sell: 1.9}
+    BAMBOO_MOSAIC: {buy: 4, sell: 2, max-sell: 3.8}
+    BAMBOO_STAIRS: {buy: 4, sell: 0.95, max-sell: 0.95}
+    BAMBOO_MOSAIC_STAIRS: {buy: 4, sell: 2, max-sell: 3.8}
+    BAMBOO_SLAB: {buy: 2, sell: 0.47, max-sell: 0.47}
+    BAMBOO_MOSAIC_SLAB: {buy: 2, sell: 1, max-sell: 1.89}
+    BAMBOO_FENCE: {buy: 4, sell: 2}
+    BAMBOO_FENCE_GATE: {buy: 5, sell: 2.5}
+    BAMBOO_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    BAMBOO_TRAPDOOR: {buy: 6, sell: 3}
+    BAMBOO_PRESSURE_PLATE: {buy: 4, sell: 2}
+    BAMBOO_BUTTON: {buy: 2, sell: 1}
+    CRIMSON_STEM: {buy: 5, sell: 2.5}
+    CRIMSON_HYPHAE: {buy: 5, sell: 2.5}
+    STRIPPED_CRIMSON_STEM: {buy: 6, sell: 3}
+    STRIPPED_CRIMSON_HYPHAE: {buy: 6, sell: 3}
+    CRIMSON_PLANKS: {buy: 3, sell: 1.18, max-sell: 1.18}
+    CRIMSON_STAIRS: {buy: 4, sell: 2}
+    CRIMSON_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    CRIMSON_FENCE: {buy: 4, sell: 2}
+    CRIMSON_FENCE_GATE: {buy: 5, sell: 2.5}
+    CRIMSON_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    CRIMSON_TRAPDOOR: {buy: 6, sell: 3}
+    CRIMSON_PRESSURE_PLATE: {buy: 4, sell: 2}
+    CRIMSON_BUTTON: {buy: 2, sell: 1}
+    WARPED_STEM: {buy: 5, sell: 2.5}
+    WARPED_HYPHAE: {buy: 5, sell: 2.5}
+    STRIPPED_WARPED_STEM: {buy: 6, sell: 3}
+    STRIPPED_WARPED_HYPHAE: {buy: 6, sell: 3}
+    WARPED_PLANKS: {buy: 3, sell: 1.18, max-sell: 1.18}
+    WARPED_STAIRS: {buy: 4, sell: 2}
+    WARPED_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    WARPED_FENCE: {buy: 4, sell: 2}
+    WARPED_FENCE_GATE: {buy: 5, sell: 2.5}
+    WARPED_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    WARPED_TRAPDOOR: {buy: 6, sell: 3}
+    WARPED_PRESSURE_PLATE: {buy: 4, sell: 2}
+    WARPED_BUTTON: {buy: 2, sell: 1}
+    STONE: {buy: 3, sell: 0.95, max-sell: 0.95}
+    STONE_STAIRS: {buy: 4, sell: 2, max-sell: 2.84}
+    STONE_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    STONE_PRESSURE_PLATE: {buy: 5, sell: 2.5}
+    STONE_BUTTON: {buy: 3, sell: 1.5, max-sell: 2.84}
+    COBBLESTONE: {buy: 1, sell: 0.5}
+    COBBLESTONE_STAIRS: {buy: 2, sell: 0.95, max-sell: 0.95}
+    COBBLESTONE_SLAB: {buy: 1, sell: 0.47, max-sell: 0.47}
+    COBBLESTONE_WALL: {buy: 2, sell: 0.94, max-sell: 0.94}
+    MOSSY_COBBLESTONE: {buy: 4, sell: 2, max-sell: 3.8}
+    MOSSY_COBBLESTONE_STAIRS: {buy: 5, sell: 2.5, max-sell: 3.8}
+    MOSSY_COBBLESTONE_SLAB: {buy: 2.5, sell: 1.25, max-sell: 1.89}
+    MOSSY_COBBLESTONE_WALL: {buy: 5, sell: 2.5, max-sell: 3.79}
+    SMOOTH_STONE: {buy: 5, sell: 2.5, max-sell: 2.84}
+    SMOOTH_STONE_SLAB: {buy: 3, sell: 1.5, max-sell: 2.37}
+    STONE_BRICKS: {buy: 5, sell: 2.5, max-sell: 2.84}
+    CRACKED_STONE_BRICKS: {buy: 6, sell: 3, max-sell: 4.75}
+    STONE_BRICK_STAIRS: {buy: 6, sell: 2.84, max-sell: 2.84}
+    STONE_BRICK_SLAB: {buy: 3, sell: 1.5, max-sell: 2.37}
+    STONE_BRICK_WALL: {buy: 6, sell: 2.84, max-sell: 2.84}
+    CHISELED_STONE_BRICKS: {buy: 7, sell: 2.84, max-sell: 2.84}
+    MOSSY_STONE_BRICKS: {buy: 8, sell: 4, max-sell: 7.6}
+    MOSSY_STONE_BRICK_STAIRS: {buy: 9, sell: 4.5, max-sell: 7.6}
+    MOSSY_STONE_BRICK_SLAB: {buy: 4.5, sell: 2.25, max-sell: 3.79}
+    MOSSY_STONE_BRICK_WALL: {buy: 9, sell: 4.5, max-sell: 7.59}
+    GRANITE: {buy: 3, sell: 1.5}
+    GRANITE_STAIRS: {buy: 4, sell: 2, max-sell: 2.84}
+    GRANITE_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    GRANITE_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    POLISHED_GRANITE: {buy: 5, sell: 2.5, max-sell: 2.84}
+    POLISHED_GRANITE_STAIRS: {buy: 6, sell: 3, max-sell: 4.75}
+    POLISHED_GRANITE_SLAB: {buy: 3, sell: 1.5, max-sell: 2.37}
+    DIORITE: {buy: 3, sell: 1.5}
+    DIORITE_STAIRS: {buy: 4, sell: 2, max-sell: 2.84}
+    DIORITE_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    DIORITE_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    POLISHED_DIORITE: {buy: 5, sell: 2.5, max-sell: 2.84}
+    POLISHED_DIORITE_STAIRS: {buy: 6, sell: 3, max-sell: 4.75}
+    POLISHED_DIORITE_SLAB: {buy: 3, sell: 1.5, max-sell: 2.37}
+    ANDESITE: {buy: 3, sell: 1.5, max-sell: 1.9}
+    ANDESITE_STAIRS: {buy: 4, sell: 2, max-sell: 2.84}
+    ANDESITE_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    ANDESITE_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    POLISHED_ANDESITE: {buy: 5, sell: 2.5, max-sell: 2.84}
+    POLISHED_ANDESITE_STAIRS: {buy: 6, sell: 3, max-sell: 4.75}
+    POLISHED_ANDESITE_SLAB: {buy: 3, sell: 1.5, max-sell: 2.37}
+    DEEPSLATE: {buy: 4, sell: 2, max-sell: 2.84}
+    COBBLED_DEEPSLATE: {buy: 3, sell: 1.5}
+    COBBLED_DEEPSLATE_STAIRS: {buy: 4, sell: 2, max-sell: 2.84}
+    COBBLED_DEEPSLATE_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    COBBLED_DEEPSLATE_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    CHISELED_DEEPSLATE: {buy: 8, sell: 2.84, max-sell: 2.84}
+    POLISHED_DEEPSLATE: {buy: 6, sell: 2.84, max-sell: 2.84}
+    POLISHED_DEEPSLATE_STAIRS: {buy: 7, sell: 3.5, max-sell: 5.69}
+    POLISHED_DEEPSLATE_SLAB: {buy: 3.5, sell: 1.75, max-sell: 2.84}
+    POLISHED_DEEPSLATE_WALL: {buy: 7, sell: 3.5, max-sell: 5.69}
+    DEEPSLATE_BRICKS: {buy: 8, sell: 2.84, max-sell: 2.84}
+    CRACKED_DEEPSLATE_BRICKS: {buy: 7, sell: 3.5}
+    DEEPSLATE_BRICK_STAIRS: {buy: 9, sell: 4.5, max-sell: 7.6}
+    DEEPSLATE_BRICK_SLAB: {buy: 4.5, sell: 2.25, max-sell: 3.79}
+    DEEPSLATE_BRICK_WALL: {buy: 9, sell: 4.5, max-sell: 7.59}
+    DEEPSLATE_TILES: {buy: 10, sell: 2.84, max-sell: 2.84}
+    CRACKED_DEEPSLATE_TILES: {buy: 9, sell: 4.5}
+    DEEPSLATE_TILE_STAIRS: {buy: 11, sell: 5.5, max-sell: 9.5}
+    DEEPSLATE_TILE_SLAB: {buy: 5.5, sell: 2.75, max-sell: 4.75}
+    DEEPSLATE_TILE_WALL: {buy: 11, sell: 5.5, max-sell: 9.5}
+    TUFF: {buy: 3, sell: 1.5}
+    TUFF_STAIRS: {buy: 4, sell: 2, max-sell: 2.84}
+    TUFF_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    TUFF_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    CHISELED_TUFF: {buy: 7, sell: 2.84, max-sell: 2.84}
+    POLISHED_TUFF: {buy: 5, sell: 2.5, max-sell: 2.84}
+    POLISHED_TUFF_STAIRS: {buy: 6, sell: 3, max-sell: 4.75}
+    POLISHED_TUFF_SLAB: {buy: 3, sell: 1.5, max-sell: 2.37}
+    POLISHED_TUFF_WALL: {buy: 6, sell: 3, max-sell: 4.75}
+    TUFF_BRICKS: {buy: 7, sell: 2.84, max-sell: 2.84}
+    TUFF_BRICK_STAIRS: {buy: 8, sell: 4, max-sell: 6.65}
+    TUFF_BRICK_SLAB: {buy: 4, sell: 2, max-sell: 3.32}
+    TUFF_BRICK_WALL: {buy: 8, sell: 4, max-sell: 6.65}
+    CHISELED_TUFF_BRICKS: {buy: 9, sell: 4.5, max-sell: 7.6}
+    BRICKS: {buy: 8, sell: 4}
+    BRICK_STAIRS: {buy: 9, sell: 2.09, max-sell: 2.09}
+    BRICK_SLAB: {buy: 4.5, sell: 1.04, max-sell: 1.04}
+    BRICK_WALL: {buy: 9, sell: 2.09, max-sell: 2.09}
+    PACKED_MUD: {buy: 5, sell: 2.5}
+    MUD_BRICKS: {buy: 8, sell: 4, max-sell: 4.75}
+    MUD_BRICK_STAIRS: {buy: 9, sell: 4.5, max-sell: 7.6}
+    MUD_BRICK_SLAB: {buy: 4.5, sell: 2.25, max-sell: 3.79}
+    MUD_BRICK_WALL: {buy: 9, sell: 4.5, max-sell: 7.59}
+    SANDSTONE: {buy: 4, sell: 2}
+    SANDSTONE_STAIRS: {buy: 5, sell: 2.5, max-sell: 3.8}
+    SANDSTONE_SLAB: {buy: 2.5, sell: 1.25, max-sell: 1.89}
+    SANDSTONE_WALL: {buy: 5, sell: 2.5, max-sell: 3.79}
+    CHISELED_SANDSTONE: {buy: 6, sell: 3, max-sell: 3.8}
+    SMOOTH_SANDSTONE: {buy: 6, sell: 3, max-sell: 3.8}
+    SMOOTH_SANDSTONE_STAIRS: {buy: 7, sell: 3.5, max-sell: 5.69}
+    SMOOTH_SANDSTONE_SLAB: {buy: 3.5, sell: 1.75, max-sell: 2.84}
+    CUT_SANDSTONE: {buy: 5, sell: 2.5, max-sell: 3.8}
+    CUT_SANDSTONE_SLAB: {buy: 3, sell: 1.5, max-sell: 2.37}
+    RED_SANDSTONE: {buy: 4, sell: 2}
+    RED_SANDSTONE_STAIRS: {buy: 5, sell: 2.5, max-sell: 3.8}
+    RED_SANDSTONE_SLAB: {buy: 2.5, sell: 1.25, max-sell: 1.89}
+    RED_SANDSTONE_WALL: {buy: 5, sell: 2.5, max-sell: 3.79}
+    CHISELED_RED_SANDSTONE: {buy: 6, sell: 3, max-sell: 3.8}
+    SMOOTH_RED_SANDSTONE: {buy: 6, sell: 3, max-sell: 3.8}
+    SMOOTH_RED_SANDSTONE_STAIRS: {buy: 7, sell: 3.5, max-sell: 5.69}
+    SMOOTH_RED_SANDSTONE_SLAB: {buy: 3.5, sell: 1.75, max-sell: 2.84}
+    CUT_RED_SANDSTONE: {buy: 5, sell: 2.5, max-sell: 3.8}
+    CUT_RED_SANDSTONE_SLAB: {buy: 3, sell: 1.5, max-sell: 2.37}
+    SEA_LANTERN: {buy: 25, sell: 12.5}
+    PRISMARINE: {buy: 15, sell: 7.5}
+    PRISMARINE_STAIRS: {buy: 16, sell: 8, max-sell: 14.25}
+    PRISMARINE_SLAB: {buy: 8, sell: 4, max-sell: 7.12}
+    PRISMARINE_WALL: {buy: 16, sell: 8, max-sell: 14.25}
+    PRISMARINE_BRICKS: {buy: 20, sell: 10}
+    PRISMARINE_BRICK_STAIRS: {buy: 21, sell: 10.5, max-sell: 19}
+    PRISMARINE_BRICK_SLAB: {buy: 10.5, sell: 5.25, max-sell: 9.5}
+    DARK_PRISMARINE: {buy: 25, sell: 12.5}
+    DARK_PRISMARINE_STAIRS: {buy: 26, sell: 13, max-sell: 23.75}
+    DARK_PRISMARINE_SLAB: {buy: 13, sell: 6.5, max-sell: 11.87}
+    NETHERRACK: {buy: 2, sell: 1}
+    NETHER_BRICKS: {buy: 10, sell: 5, max-sell: 8.36}
+    CRACKED_NETHER_BRICKS: {buy: 10, sell: 5, max-sell: 9.5}
+    NETHER_BRICK_STAIRS: {buy: 11, sell: 2.09, max-sell: 2.09}
+    NETHER_BRICK_SLAB: {buy: 5.5, sell: 1.04, max-sell: 1.04}
+    NETHER_BRICK_WALL: {buy: 11, sell: 2.09, max-sell: 2.09}
+    NETHER_BRICK_FENCE: {buy: 11, sell: 5.5, max-sell: 7.03}
+    CHISELED_NETHER_BRICKS: {buy: 12, sell: 6, max-sell: 10.45}
+    RED_NETHER_BRICKS: {buy: 12, sell: 6}
+    RED_NETHER_BRICK_STAIRS: {buy: 13, sell: 6.5, max-sell: 11.39}
+    RED_NETHER_BRICK_SLAB: {buy: 6.5, sell: 3.25, max-sell: 5.69}
+    RED_NETHER_BRICK_WALL: {buy: 13, sell: 6.5, max-sell: 11.39}
+    BASALT: {buy: 4, sell: 2}
+    SMOOTH_BASALT: {buy: 5, sell: 2.5, max-sell: 3.8}
+    POLISHED_BASALT: {buy: 5, sell: 2.5, max-sell: 3.8}
+    BLACKSTONE: {buy: 3, sell: 1.5}
+    GILDED_BLACKSTONE: {buy: 15, sell: 7.5}
+    BLACKSTONE_STAIRS: {buy: 4, sell: 2, max-sell: 2.84}
+    BLACKSTONE_SLAB: {buy: 2, sell: 1, max-sell: 1.42}
+    BLACKSTONE_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    CHISELED_POLISHED_BLACKSTONE: {buy: 8, sell: 2.84, max-sell: 2.84}
+    POLISHED_BLACKSTONE: {buy: 6, sell: 2.84, max-sell: 2.84}
+    POLISHED_BLACKSTONE_STAIRS: {buy: 7, sell: 3.5, max-sell: 5.69}
+    POLISHED_BLACKSTONE_SLAB: {buy: 3.5, sell: 1.75, max-sell: 2.84}
+    POLISHED_BLACKSTONE_WALL: {buy: 7, sell: 3.5, max-sell: 5.69}
+    POLISHED_BLACKSTONE_PRESSURE_PLATE: {buy: 6, sell: 3}
+    POLISHED_BLACKSTONE_BUTTON: {buy: 4, sell: 2}
+    POLISHED_BLACKSTONE_BRICKS: {buy: 8, sell: 2.84, max-sell: 2.84}
+    CRACKED_POLISHED_BLACKSTONE_BRICKS: {buy: 7, sell: 3.5}
+    POLISHED_BLACKSTONE_BRICK_STAIRS: {buy: 9, sell: 4.5, max-sell: 7.6}
+    POLISHED_BLACKSTONE_BRICK_SLAB: {buy: 4.5, sell: 2.25, max-sell: 3.79}
+    POLISHED_BLACKSTONE_BRICK_WALL: {buy: 9, sell: 4.5, max-sell: 7.59}
+    END_STONE: {buy: 8, sell: 4}
+    END_STONE_BRICKS: {buy: 12, sell: 6, max-sell: 7.6}
+    END_STONE_BRICK_STAIRS: {buy: 13, sell: 6.5, max-sell: 11.39}
+    END_STONE_BRICK_SLAB: {buy: 6.5, sell: 3.25, max-sell: 5.69}
+    END_STONE_BRICK_WALL: {buy: 13, sell: 6.5, max-sell: 11.39}
+    PURPUR_BLOCK: {buy: 15, sell: 7.5, max-sell: 8.36}
+    PURPUR_PILLAR: {buy: 15, sell: 7.5, max-sell: 14.25}
+    PURPUR_STAIRS: {buy: 16, sell: 8, max-sell: 14.25}
+    PURPUR_SLAB: {buy: 8, sell: 4, max-sell: 7.12}
+    COAL_BLOCK: {buy: 70, sell: 35, max-sell: 68.39}
+    IRON_BLOCK: {buy: 200, sell: 100}
+    IRON_BARS: {buy: 10, sell: 5, max-sell: 8.9}
+    IRON_CHAIN: {buy: 15, sell: 7.5}
+    IRON_DOOR: {buy: 30, sell: 15}
+    IRON_TRAPDOOR: {buy: 30, sell: 15}
+    HEAVY_WEIGHTED_PRESSURE_PLATE: {buy: 50, sell: 25, max-sell: 47.5}
+    GOLD_BLOCK: {buy: 350, sell: 175, max-sell: 342}
+    LIGHT_WEIGHTED_PRESSURE_PLATE: {buy: 30, sell: 15}
+    REDSTONE_BLOCK: {buy: 70, sell: 17.09, max-sell: 17.09}
+    EMERALD_BLOCK: {buy: 900, sell: 450, max-sell: 855}
+    LAPIS_BLOCK: {buy: 100, sell: 50}
+    DIAMOND_BLOCK: {buy: 1350, sell: 675, max-sell: 1282.5}
+    QUARTZ_BLOCK: {buy: 15, sell: 7.5}
+    QUARTZ_STAIRS: {buy: 16, sell: 7.6, max-sell: 7.6}
+    QUARTZ_SLAB: {buy: 8, sell: 3.8, max-sell: 3.8}
+    CHISELED_QUARTZ_BLOCK: {buy: 16, sell: 8, max-sell: 14.25}
+    QUARTZ_BRICKS: {buy: 16, sell: 8, max-sell: 14.25}
+    QUARTZ_PILLAR: {buy: 16, sell: 8, max-sell: 14.25}
+    SMOOTH_QUARTZ: {buy: 18, sell: 9, max-sell: 14.25}
+    SMOOTH_QUARTZ_STAIRS: {buy: 19, sell: 9.5, max-sell: 17.09}
+    SMOOTH_QUARTZ_SLAB: {buy: 9.5, sell: 4.75, max-sell: 8.54}
+    AMETHYST_BLOCK: {buy: 40, sell: 20, max-sell: 30.4}
+    COPPER_BLOCK: {buy: 100, sell: 50, max-sell: 85.5}
+    CHISELED_COPPER: {buy: 25, sell: 12.5, max-sell: 22.79}
+    COPPER_GRATE: {buy: 20, sell: 10}
+    CUT_COPPER: {buy: 22, sell: 11}
+    CUT_COPPER_STAIRS: {buy: 23, sell: 11.5, max-sell: 20.9}
+    CUT_COPPER_SLAB: {buy: 12, sell: 6, max-sell: 10.45}
+    COPPER_DOOR: {buy: 20, sell: 10, max-sell: 19}
+    COPPER_TRAPDOOR: {buy: 20, sell: 10}
+    COPPER_BULB: {buy: 30, sell: 15}
+    EXPOSED_COPPER: {buy: 100, sell: 50}
+    EXPOSED_CHISELED_COPPER: {buy: 25, sell: 12.5, max-sell: 22.79}
+    EXPOSED_COPPER_GRATE: {buy: 20, sell: 10}
+    EXPOSED_CUT_COPPER: {buy: 22, sell: 11}
+    EXPOSED_CUT_COPPER_STAIRS: {buy: 23, sell: 11.5, max-sell: 20.9}
+    EXPOSED_CUT_COPPER_SLAB: {buy: 12, sell: 6, max-sell: 10.45}
+    EXPOSED_COPPER_DOOR: {buy: 20, sell: 10}
+    EXPOSED_COPPER_TRAPDOOR: {buy: 20, sell: 10}
+    EXPOSED_COPPER_BULB: {buy: 30, sell: 15}
+    WEATHERED_COPPER: {buy: 100, sell: 50}
+    WEATHERED_CHISELED_COPPER: {buy: 25, sell: 12.5, max-sell: 22.79}
+    WEATHERED_COPPER_GRATE: {buy: 20, sell: 10}
+    WEATHERED_CUT_COPPER: {buy: 22, sell: 11}
+    WEATHERED_CUT_COPPER_STAIRS: {buy: 23, sell: 11.5, max-sell: 20.9}
+    WEATHERED_CUT_COPPER_SLAB: {buy: 12, sell: 6, max-sell: 10.45}
+    WEATHERED_COPPER_DOOR: {buy: 20, sell: 10}
+    WEATHERED_COPPER_TRAPDOOR: {buy: 20, sell: 10}
+    WEATHERED_COPPER_BULB: {buy: 30, sell: 15}
+    OXIDIZED_COPPER: {buy: 100, sell: 50}
+    OXIDIZED_CHISELED_COPPER: {buy: 25, sell: 12.5, max-sell: 22.79}
+    OXIDIZED_COPPER_GRATE: {buy: 20, sell: 10}
+    OXIDIZED_CUT_COPPER: {buy: 22, sell: 11}
+    OXIDIZED_CUT_COPPER_STAIRS: {buy: 23, sell: 11.5, max-sell: 20.9}
+    OXIDIZED_CUT_COPPER_SLAB: {buy: 12, sell: 6, max-sell: 10.45}
+    OXIDIZED_COPPER_DOOR: {buy: 20, sell: 10}
+    OXIDIZED_COPPER_TRAPDOOR: {buy: 20, sell: 10}
+    OXIDIZED_COPPER_BULB: {buy: 30, sell: 15}
+    WAXED_COPPER_BLOCK: {buy: 110, sell: 55, max-sell: 99.75}
+    WAXED_CHISELED_COPPER: {buy: 28, sell: 14, max-sell: 26.6}
+    WAXED_COPPER_GRATE: {buy: 22, sell: 11}
+    WAXED_CUT_COPPER: {buy: 25, sell: 12.5}
+    WAXED_CUT_COPPER_STAIRS: {buy: 27, sell: 13.5, max-sell: 23.75}
+    WAXED_CUT_COPPER_SLAB: {buy: 14, sell: 7, max-sell: 11.87}
+    WAXED_COPPER_DOOR: {buy: 22, sell: 11}
+    WAXED_COPPER_TRAPDOOR: {buy: 22, sell: 11}
+    WAXED_COPPER_BULB: {buy: 32, sell: 16}
+    WAXED_EXPOSED_COPPER: {buy: 110, sell: 55, max-sell: 99.75}
+    WAXED_EXPOSED_CHISELED_COPPER: {buy: 28, sell: 14, max-sell: 26.6}
+    WAXED_EXPOSED_COPPER_GRATE: {buy: 22, sell: 11}
+    WAXED_EXPOSED_CUT_COPPER: {buy: 25, sell: 12.5}
+    WAXED_EXPOSED_CUT_COPPER_STAIRS: {buy: 27, sell: 13.5, max-sell: 23.75}
+    WAXED_EXPOSED_CUT_COPPER_SLAB: {buy: 14, sell: 7, max-sell: 11.87}
+    WAXED_EXPOSED_COPPER_DOOR: {buy: 22, sell: 11}
+    WAXED_EXPOSED_COPPER_TRAPDOOR: {buy: 22, sell: 11}
+    WAXED_EXPOSED_COPPER_BULB: {buy: 32, sell: 16}
+    WAXED_WEATHERED_COPPER: {buy: 110, sell: 55, max-sell: 99.75}
+    WAXED_WEATHERED_CHISELED_COPPER: {buy: 28, sell: 14, max-sell: 26.6}
+    WAXED_WEATHERED_COPPER_GRATE: {buy: 22, sell: 11}
+    WAXED_WEATHERED_CUT_COPPER: {buy: 25, sell: 12.5}
+    WAXED_WEATHERED_CUT_COPPER_STAIRS: {buy: 27, sell: 13.5, max-sell: 23.75}
+    WAXED_WEATHERED_CUT_COPPER_SLAB: {buy: 14, sell: 7, max-sell: 11.87}
+    WAXED_WEATHERED_COPPER_DOOR: {buy: 22, sell: 11}
+    WAXED_WEATHERED_COPPER_TRAPDOOR: {buy: 22, sell: 11}
+    WAXED_WEATHERED_COPPER_BULB: {buy: 32, sell: 16}
+    WAXED_OXIDIZED_COPPER: {buy: 110, sell: 55, max-sell: 99.75}
+    WAXED_OXIDIZED_CHISELED_COPPER: {buy: 28, sell: 14, max-sell: 26.6}
+    WAXED_OXIDIZED_COPPER_GRATE: {buy: 22, sell: 11}
+    WAXED_OXIDIZED_CUT_COPPER: {buy: 25, sell: 12.5}
+    WAXED_OXIDIZED_CUT_COPPER_STAIRS: {buy: 27, sell: 13.5, max-sell: 23.75}
+    WAXED_OXIDIZED_CUT_COPPER_SLAB: {buy: 14, sell: 7, max-sell: 11.87}
+    WAXED_OXIDIZED_COPPER_DOOR: {buy: 22, sell: 11}
+    WAXED_OXIDIZED_COPPER_TRAPDOOR: {buy: 22, sell: 11}
+    WAXED_OXIDIZED_COPPER_BULB: {buy: 32, sell: 16}
+    CHISELED_RESIN_BRICKS: {buy: 21.3, sell: 8.71}
+    COPPER_BARS: {buy: 4.12, sell: 1.69}
+    COPPER_CHAIN: {buy: 13.68, sell: 5.6}
+    EXPOSED_COPPER_BARS: {buy: 4.12, sell: 2.06}
+    EXPOSED_COPPER_CHAIN: {buy: 13.68, sell: 6.84}
+    HAY_BLOCK: {buy: 29.7, sell: 12.15}
+    HONEYCOMB_BLOCK: {buy: 22, sell: 9}
+    OXIDIZED_COPPER_BARS: {buy: 4.12, sell: 2.06}
+    OXIDIZED_COPPER_CHAIN: {buy: 13.68, sell: 6.84}
+    PALE_OAK_BUTTON: {buy: 1.52, sell: 0.62}
+    PALE_OAK_DOOR: {buy: 3.04, sell: 1.24}
+    PALE_OAK_FENCE: {buy: 2.76, sell: 1.13}
+    PALE_OAK_FENCE_GATE: {buy: 7.44, sell: 3.04}
+    PALE_OAK_LOG: {buy: 5, sell: 2.5}
+    PALE_OAK_PLANKS: {buy: 1.38, sell: 0.56}
+    PALE_OAK_PRESSURE_PLATE: {buy: 3.04, sell: 1.24}
+    PALE_OAK_SLAB: {buy: 0.76, sell: 0.31}
+    PALE_OAK_STAIRS: {buy: 2.28, sell: 0.93}
+    PALE_OAK_TRAPDOOR: {buy: 4.55, sell: 1.86}
+    PALE_OAK_WOOD: {buy: 7.33, sell: 3}
+    RESIN_BLOCK: {buy: 39.6, sell: 16.2}
+    RESIN_BRICK: {buy: 4.4, sell: 1.8}
+    RESIN_BRICKS: {buy: 19.36, sell: 7.92}
+    RESIN_BRICK_SLAB: {buy: 10.65, sell: 2.09, max-sell: 2.09}
+    RESIN_BRICK_STAIRS: {buy: 21.3, sell: 4.18, max-sell: 4.18}
+    RESIN_BRICK_WALL: {buy: 21.3, sell: 4.18, max-sell: 4.18}
+    STRIPPED_PALE_OAK_LOG: {buy: 5, sell: 2.5}
+    STRIPPED_PALE_OAK_WOOD: {buy: 7.33, sell: 3}
+    WAXED_COPPER_BARS: {buy: 10.03, sell: 4.1}
+    WAXED_COPPER_CHAIN: {buy: 20.55, sell: 8.41}
+    WAXED_EXPOSED_COPPER_BARS: {buy: 9.12, sell: 4.56, max-sell: 8.66}
+    WAXED_EXPOSED_COPPER_CHAIN: {buy: 18.68, sell: 9.34, max-sell: 17.74}
+    WAXED_OXIDIZED_COPPER_BARS: {buy: 9.12, sell: 4.56, max-sell: 8.66}
+    WAXED_OXIDIZED_COPPER_CHAIN: {buy: 18.68, sell: 9.34, max-sell: 17.74}
+    WAXED_WEATHERED_COPPER_BARS: {buy: 9.12, sell: 4.56, max-sell: 8.66}
+    WAXED_WEATHERED_COPPER_CHAIN: {buy: 18.68, sell: 9.34, max-sell: 17.74}
+    WEATHERED_COPPER_BARS: {buy: 4.12, sell: 2.06}
+    WEATHERED_COPPER_CHAIN: {buy: 13.68, sell: 6.84}
+
+colored_blocks:
+  name: 'Colored Blocks'
+  icon: CYAN_WOOL
+  creative-tab: colored_blocks
+  items:
+    WHITE_WOOL: {buy: 8, sell: 4}
+    LIGHT_GRAY_WOOL: {buy: 8, sell: 4}
+    GRAY_WOOL: {buy: 8, sell: 4}
+    BLACK_WOOL: {buy: 8, sell: 4}
+    BROWN_WOOL: {buy: 8, sell: 4}
+    RED_WOOL: {buy: 8, sell: 4}
+    ORANGE_WOOL: {buy: 8, sell: 4}
+    YELLOW_WOOL: {buy: 8, sell: 4}
+    LIME_WOOL: {buy: 8, sell: 4}
+    GREEN_WOOL: {buy: 8, sell: 4}
+    CYAN_WOOL: {buy: 8, sell: 4}
+    LIGHT_BLUE_WOOL: {buy: 8, sell: 4}
+    BLUE_WOOL: {buy: 8, sell: 4}
+    PURPLE_WOOL: {buy: 8, sell: 4}
+    MAGENTA_WOOL: {buy: 8, sell: 4}
+    PINK_WOOL: {buy: 8, sell: 4}
+    WHITE_TERRACOTTA: {buy: 8, sell: 4}
+    LIGHT_GRAY_TERRACOTTA: {buy: 8, sell: 4}
+    GRAY_TERRACOTTA: {buy: 8, sell: 4}
+    BLACK_TERRACOTTA: {buy: 8, sell: 4}
+    BROWN_TERRACOTTA: {buy: 8, sell: 4}
+    RED_TERRACOTTA: {buy: 8, sell: 4}
+    ORANGE_TERRACOTTA: {buy: 8, sell: 4}
+    YELLOW_TERRACOTTA: {buy: 8, sell: 4}
+    LIME_TERRACOTTA: {buy: 8, sell: 4}
+    GREEN_TERRACOTTA: {buy: 8, sell: 4}
+    CYAN_TERRACOTTA: {buy: 8, sell: 4}
+    LIGHT_BLUE_TERRACOTTA: {buy: 8, sell: 4}
+    BLUE_TERRACOTTA: {buy: 8, sell: 4}
+    PURPLE_TERRACOTTA: {buy: 8, sell: 4}
+    MAGENTA_TERRACOTTA: {buy: 8, sell: 4}
+    PINK_TERRACOTTA: {buy: 8, sell: 4}
+    WHITE_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    LIGHT_GRAY_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    GRAY_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    BLACK_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    BROWN_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    RED_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    ORANGE_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    YELLOW_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    LIME_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    GREEN_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    CYAN_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    LIGHT_BLUE_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    BLUE_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    PURPLE_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    MAGENTA_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    PINK_STAINED_GLASS: {buy: 10, sell: 5, max-sell: 8.07}
+    WHITE_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    LIGHT_GRAY_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    GRAY_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    BLACK_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    BROWN_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    RED_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    ORANGE_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    YELLOW_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    LIME_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    GREEN_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    CYAN_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    LIGHT_BLUE_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    BLUE_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    PURPLE_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    MAGENTA_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    PINK_STAINED_GLASS_PANE: {buy: 3, sell: 1.5, max-sell: 2.37}
+    WHITE_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    LIGHT_GRAY_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    GRAY_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    BLACK_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    BROWN_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    RED_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    ORANGE_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    YELLOW_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    LIME_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    GREEN_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    CYAN_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    LIGHT_BLUE_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    BLUE_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    PURPLE_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    MAGENTA_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    PINK_GLAZED_TERRACOTTA: {buy: 10, sell: 5, max-sell: 7.6}
+    WHITE_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    LIGHT_GRAY_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    GRAY_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    BLACK_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    BROWN_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    RED_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    ORANGE_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    YELLOW_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    LIME_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    GREEN_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    CYAN_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    LIGHT_BLUE_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    BLUE_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    PURPLE_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    MAGENTA_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    PINK_CONCRETE: {buy: 8, sell: 4, max-sell: 5.69}
+    WHITE_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    LIGHT_GRAY_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    GRAY_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    BLACK_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    BROWN_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    RED_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    ORANGE_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    YELLOW_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    LIME_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    GREEN_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    CYAN_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    LIGHT_BLUE_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    BLUE_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    PURPLE_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    MAGENTA_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    PINK_CONCRETE_POWDER: {buy: 6, sell: 2.37, max-sell: 2.37}
+    SHULKER_BOX: {buy: 50, sell: 25}
+    WHITE_SHULKER_BOX: {buy: 50, sell: 25}
+    LIGHT_GRAY_SHULKER_BOX: {buy: 50, sell: 25}
+    GRAY_SHULKER_BOX: {buy: 50, sell: 25}
+    BLACK_SHULKER_BOX: {buy: 50, sell: 25}
+    BROWN_SHULKER_BOX: {buy: 50, sell: 25}
+    RED_SHULKER_BOX: {buy: 50, sell: 25}
+    ORANGE_SHULKER_BOX: {buy: 50, sell: 25}
+    YELLOW_SHULKER_BOX: {buy: 50, sell: 25}
+    LIME_SHULKER_BOX: {buy: 50, sell: 25}
+    GREEN_SHULKER_BOX: {buy: 50, sell: 25}
+    CYAN_SHULKER_BOX: {buy: 50, sell: 25}
+    LIGHT_BLUE_SHULKER_BOX: {buy: 50, sell: 25}
+    BLUE_SHULKER_BOX: {buy: 50, sell: 25}
+    PURPLE_SHULKER_BOX: {buy: 50, sell: 25}
+    MAGENTA_SHULKER_BOX: {buy: 50, sell: 25}
+    PINK_SHULKER_BOX: {buy: 50, sell: 25}
+    WHITE_BED: {buy: 15, sell: 7.5}
+    LIGHT_GRAY_BED: {buy: 15, sell: 7.5}
+    GRAY_BED: {buy: 15, sell: 7.5}
+    BLACK_BED: {buy: 15, sell: 7.5}
+    BROWN_BED: {buy: 15, sell: 7.5}
+    RED_BED: {buy: 15, sell: 7.5}
+    ORANGE_BED: {buy: 15, sell: 7.5}
+    YELLOW_BED: {buy: 15, sell: 7.5}
+    LIME_BED: {buy: 15, sell: 7.5}
+    GREEN_BED: {buy: 15, sell: 7.5}
+    CYAN_BED: {buy: 15, sell: 7.5}
+    LIGHT_BLUE_BED: {buy: 15, sell: 7.5}
+    BLUE_BED: {buy: 15, sell: 7.5}
+    PURPLE_BED: {buy: 15, sell: 7.5}
+    MAGENTA_BED: {buy: 15, sell: 7.5}
+    PINK_BED: {buy: 15, sell: 7.5}
+    CANDLE: {buy: 10, sell: 5, max-sell: 9.5}
+    WHITE_CANDLE: {buy: 10, sell: 5}
+    LIGHT_GRAY_CANDLE: {buy: 10, sell: 5}
+    GRAY_CANDLE: {buy: 10, sell: 5}
+    BLACK_CANDLE: {buy: 10, sell: 5}
+    BROWN_CANDLE: {buy: 10, sell: 5}
+    RED_CANDLE: {buy: 10, sell: 5}
+    ORANGE_CANDLE: {buy: 10, sell: 5}
+    YELLOW_CANDLE: {buy: 10, sell: 5}
+    LIME_CANDLE: {buy: 10, sell: 5}
+    GREEN_CANDLE: {buy: 10, sell: 5}
+    CYAN_CANDLE: {buy: 10, sell: 5}
+    LIGHT_BLUE_CANDLE: {buy: 10, sell: 5}
+    BLUE_CANDLE: {buy: 10, sell: 5}
+    PURPLE_CANDLE: {buy: 10, sell: 5}
+    MAGENTA_CANDLE: {buy: 10, sell: 5}
+    PINK_CANDLE: {buy: 10, sell: 5}
+    WHITE_BANNER: {buy: 8, sell: 4}
+    LIGHT_GRAY_BANNER: {buy: 8, sell: 4}
+    GRAY_BANNER: {buy: 8, sell: 4}
+    BLACK_BANNER: {buy: 8, sell: 4}
+    BROWN_BANNER: {buy: 8, sell: 4}
+    RED_BANNER: {buy: 8, sell: 4}
+    ORANGE_BANNER: {buy: 8, sell: 4}
+    YELLOW_BANNER: {buy: 8, sell: 4}
+    LIME_BANNER: {buy: 8, sell: 4}
+    GREEN_BANNER: {buy: 8, sell: 4}
+    CYAN_BANNER: {buy: 8, sell: 4}
+    LIGHT_BLUE_BANNER: {buy: 8, sell: 4}
+    BLUE_BANNER: {buy: 8, sell: 4}
+    PURPLE_BANNER: {buy: 8, sell: 4}
+    MAGENTA_BANNER: {buy: 8, sell: 4}
+    PINK_BANNER: {buy: 8, sell: 4}
+    BLACK_CARPET: {buy: 5.87, sell: 2.4}
+    BLUE_CARPET: {buy: 5.87, sell: 2.4}
+    BROWN_CARPET: {buy: 5.87, sell: 2.4}
+    CYAN_CARPET: {buy: 5.87, sell: 2.4}
+    GRAY_CARPET: {buy: 5.87, sell: 2.4}
+    GREEN_CARPET: {buy: 5.87, sell: 2.4}
+    LIGHT_BLUE_CARPET: {buy: 5.87, sell: 2.4}
+    LIGHT_GRAY_CARPET: {buy: 5.87, sell: 2.4}
+    LIME_CARPET: {buy: 5.87, sell: 2.4}
+    MAGENTA_CARPET: {buy: 5.87, sell: 2.4}
+    ORANGE_CARPET: {buy: 5.87, sell: 2.4}
+    PALE_MOSS_CARPET: {buy: 2.2, sell: 0.9}
+    PINK_CARPET: {buy: 5.87, sell: 2.4}
+    PURPLE_CARPET: {buy: 5.87, sell: 2.4}
+    RED_CARPET: {buy: 5.87, sell: 2.4}
+    WHITE_CARPET: {buy: 5.87, sell: 2.4}
+    YELLOW_CARPET: {buy: 5.87, sell: 2.4}
+
+natural:
+  name: 'Natural Blocks'
+  icon: GRASS_BLOCK
+  creative-tab: natural_blocks
+  items:
+    GRASS_BLOCK: {buy: 3, sell: 1.5}
+    DIRT: {buy: 1, sell: 0.5}
+    COARSE_DIRT: {buy: 2, sell: 1, max-sell: 1.42}
+    ROOTED_DIRT: {buy: 3, sell: 1.5}
+    PODZOL: {buy: 4, sell: 2}
+    MYCELIUM: {buy: 5, sell: 2.5}
+    MUD: {buy: 3, sell: 1.5}
+    MUDDY_MANGROVE_ROOTS: {buy: 4, sell: 2}
+    MOSS_BLOCK: {buy: 5, sell: 2.5}
+    STONE: {buy: 3, sell: 0.95, max-sell: 0.95}
+    COBBLESTONE: {buy: 1, sell: 0.5}
+    MOSSY_COBBLESTONE: {buy: 4, sell: 2, max-sell: 3.8}
+    SMOOTH_STONE: {buy: 5, sell: 2.5, max-sell: 2.84}
+    STONE_BRICKS: {buy: 5, sell: 2.5, max-sell: 2.84}
+    MOSSY_STONE_BRICKS: {buy: 8, sell: 4, max-sell: 7.6}
+    CRACKED_STONE_BRICKS: {buy: 6, sell: 3, max-sell: 4.75}
+    CHISELED_STONE_BRICKS: {buy: 7, sell: 2.84, max-sell: 2.84}
+    INFESTED_STONE: {buy: 5, sell: 2.5}
+    INFESTED_COBBLESTONE: {buy: 5, sell: 2.5}
+    INFESTED_STONE_BRICKS: {buy: 5, sell: 2.5}
+    INFESTED_MOSSY_STONE_BRICKS: {buy: 5, sell: 2.5}
+    INFESTED_CRACKED_STONE_BRICKS: {buy: 5, sell: 2.5}
+    INFESTED_CHISELED_STONE_BRICKS: {buy: 5, sell: 2.5}
+    COBBLED_DEEPSLATE: {buy: 3, sell: 1.5}
+    DEEPSLATE: {buy: 4, sell: 2, max-sell: 2.84}
+    CHISELED_DEEPSLATE: {buy: 8, sell: 2.84, max-sell: 2.84}
+    DEEPSLATE_BRICKS: {buy: 8, sell: 2.84, max-sell: 2.84}
+    CRACKED_DEEPSLATE_BRICKS: {buy: 7, sell: 3.5}
+    DEEPSLATE_TILES: {buy: 10, sell: 2.84, max-sell: 2.84}
+    CRACKED_DEEPSLATE_TILES: {buy: 9, sell: 4.5}
+    SAND: {buy: 2, sell: 1}
+    RED_SAND: {buy: 2, sell: 1}
+    GRAVEL: {buy: 2, sell: 1}
+    SNOW_BLOCK: {buy: 3, sell: 1.5}
+    ICE: {buy: 5, sell: 2.5}
+    PACKED_ICE: {buy: 10, sell: 5}
+    BLUE_ICE: {buy: 20, sell: 10}
+    COAL_ORE: {buy: 8, sell: 4}
+    DEEPSLATE_COAL_ORE: {buy: 10, sell: 5}
+    IRON_ORE: {buy: 20, sell: 10}
+    DEEPSLATE_IRON_ORE: {buy: 22, sell: 11}
+    COPPER_ORE: {buy: 12, sell: 6}
+    DEEPSLATE_COPPER_ORE: {buy: 14, sell: 7}
+    GOLD_ORE: {buy: 35, sell: 17.5}
+    DEEPSLATE_GOLD_ORE: {buy: 38, sell: 19}
+    REDSTONE_ORE: {buy: 20, sell: 10}
+    DEEPSLATE_REDSTONE_ORE: {buy: 22, sell: 11}
+    EMERALD_ORE: {buy: 80, sell: 40}
+    DEEPSLATE_EMERALD_ORE: {buy: 85, sell: 42.5}
+    LAPIS_ORE: {buy: 25, sell: 12.5}
+    DEEPSLATE_LAPIS_ORE: {buy: 27, sell: 13.5}
+    DIAMOND_ORE: {buy: 100, sell: 50}
+    DEEPSLATE_DIAMOND_ORE: {buy: 110, sell: 55}
+    NETHER_GOLD_ORE: {buy: 30, sell: 15}
+    NETHER_QUARTZ_ORE: {buy: 12, sell: 6}
+    IRON_BLOCK: {buy: 200, sell: 100}
+    GOLD_BLOCK: {buy: 350, sell: 175, max-sell: 342}
+    COPPER_BLOCK: {buy: 100, sell: 50, max-sell: 85.5}
+    CUT_COPPER: {buy: 22, sell: 11}
+    EXPOSED_COPPER: {buy: 100, sell: 50}
+    EXPOSED_CUT_COPPER: {buy: 22, sell: 11}
+    WEATHERED_COPPER: {buy: 100, sell: 50}
+    WEATHERED_CUT_COPPER: {buy: 22, sell: 11}
+    OXIDIZED_COPPER: {buy: 100, sell: 50}
+    OXIDIZED_CUT_COPPER: {buy: 22, sell: 11}
+    RAW_IRON_BLOCK: {buy: 180, sell: 90, max-sell: 171}
+    RAW_GOLD_BLOCK: {buy: 320, sell: 160, max-sell: 299.25}
+    RAW_COPPER_BLOCK: {buy: 90, sell: 45, max-sell: 68.39}
+    AMETHYST_BLOCK: {buy: 40, sell: 20, max-sell: 30.4}
+    BUDDING_AMETHYST: {buy: 60, sell: 30}
+    DIAMOND_BLOCK: {buy: 1350, sell: 675, max-sell: 1282.5}
+    EMERALD_BLOCK: {buy: 900, sell: 450, max-sell: 855}
+    LAPIS_BLOCK: {buy: 100, sell: 50}
+    REDSTONE_BLOCK: {buy: 70, sell: 17.09, max-sell: 17.09}
+    COAL_BLOCK: {buy: 70, sell: 35, max-sell: 68.39}
+    QUARTZ_BLOCK: {buy: 15, sell: 7.5}
+    SMOOTH_QUARTZ: {buy: 18, sell: 9, max-sell: 14.25}
+    QUARTZ_BRICKS: {buy: 16, sell: 8, max-sell: 14.25}
+    CHISELED_QUARTZ_BLOCK: {buy: 16, sell: 8, max-sell: 14.25}
+    OAK_LOG: {buy: 5, sell: 2.5}
+    SPRUCE_LOG: {buy: 5, sell: 2.5}
+    BIRCH_LOG: {buy: 5, sell: 2.5}
+    JUNGLE_LOG: {buy: 5, sell: 2.5}
+    ACACIA_LOG: {buy: 5, sell: 2.5}
+    DARK_OAK_LOG: {buy: 5, sell: 2.5}
+    MANGROVE_LOG: {buy: 5, sell: 2.5}
+    CHERRY_LOG: {buy: 5, sell: 2.5}
+    BAMBOO_BLOCK: {buy: 4, sell: 2}
+    STRIPPED_OAK_LOG: {buy: 6, sell: 3}
+    STRIPPED_SPRUCE_LOG: {buy: 6, sell: 3}
+    STRIPPED_BIRCH_LOG: {buy: 6, sell: 3}
+    STRIPPED_JUNGLE_LOG: {buy: 6, sell: 3}
+    STRIPPED_ACACIA_LOG: {buy: 6, sell: 3}
+    STRIPPED_DARK_OAK_LOG: {buy: 6, sell: 3}
+    STRIPPED_MANGROVE_LOG: {buy: 6, sell: 3}
+    STRIPPED_CHERRY_LOG: {buy: 6, sell: 3}
+    STRIPPED_BAMBOO_BLOCK: {buy: 5, sell: 2.5}
+    OAK_WOOD: {buy: 5, sell: 2.5}
+    SPRUCE_WOOD: {buy: 5, sell: 2.5}
+    BIRCH_WOOD: {buy: 5, sell: 2.5}
+    JUNGLE_WOOD: {buy: 5, sell: 2.5}
+    ACACIA_WOOD: {buy: 5, sell: 2.5}
+    DARK_OAK_WOOD: {buy: 5, sell: 2.5}
+    MANGROVE_WOOD: {buy: 5, sell: 2.5}
+    CHERRY_WOOD: {buy: 5, sell: 2.5}
+    STRIPPED_OAK_WOOD: {buy: 6, sell: 3}
+    STRIPPED_SPRUCE_WOOD: {buy: 6, sell: 3}
+    STRIPPED_BIRCH_WOOD: {buy: 6, sell: 3}
+    STRIPPED_JUNGLE_WOOD: {buy: 6, sell: 3}
+    STRIPPED_ACACIA_WOOD: {buy: 6, sell: 3}
+    STRIPPED_DARK_OAK_WOOD: {buy: 6, sell: 3}
+    STRIPPED_MANGROVE_WOOD: {buy: 6, sell: 3}
+    STRIPPED_CHERRY_WOOD: {buy: 6, sell: 3}
+    CRIMSON_STEM: {buy: 5, sell: 2.5}
+    WARPED_STEM: {buy: 5, sell: 2.5}
+    STRIPPED_CRIMSON_STEM: {buy: 6, sell: 3}
+    STRIPPED_WARPED_STEM: {buy: 6, sell: 3}
+    CRIMSON_HYPHAE: {buy: 5, sell: 2.5}
+    WARPED_HYPHAE: {buy: 5, sell: 2.5}
+    STRIPPED_CRIMSON_HYPHAE: {buy: 6, sell: 3}
+    STRIPPED_WARPED_HYPHAE: {buy: 6, sell: 3}
+    OAK_LEAVES: {buy: 3, sell: 1.5}
+    SPRUCE_LEAVES: {buy: 3, sell: 1.5}
+    BIRCH_LEAVES: {buy: 3, sell: 1.5}
+    JUNGLE_LEAVES: {buy: 3, sell: 1.5}
+    ACACIA_LEAVES: {buy: 3, sell: 1.5}
+    DARK_OAK_LEAVES: {buy: 3, sell: 1.5}
+    MANGROVE_LEAVES: {buy: 3, sell: 1.5}
+    CHERRY_LEAVES: {buy: 3, sell: 1.5}
+    AZALEA_LEAVES: {buy: 4, sell: 2}
+    FLOWERING_AZALEA_LEAVES: {buy: 5, sell: 2.5}
+    OAK_SAPLING: {buy: 3, sell: 1.5}
+    SPRUCE_SAPLING: {buy: 3, sell: 1.5}
+    BIRCH_SAPLING: {buy: 3, sell: 1.5}
+    JUNGLE_SAPLING: {buy: 3, sell: 1.5}
+    ACACIA_SAPLING: {buy: 3, sell: 1.5}
+    DARK_OAK_SAPLING: {buy: 3, sell: 1.5}
+    MANGROVE_PROPAGULE: {buy: 4, sell: 2}
+    CHERRY_SAPLING: {buy: 3, sell: 1.5}
+    AZALEA: {buy: 5, sell: 2.5}
+    FLOWERING_AZALEA: {buy: 6, sell: 3}
+    DANDELION: {buy: 2, sell: 1}
+    POPPY: {buy: 2, sell: 1}
+    BLUE_ORCHID: {buy: 3, sell: 1.5}
+    ALLIUM: {buy: 3, sell: 1.5}
+    AZURE_BLUET: {buy: 2, sell: 1}
+    RED_TULIP: {buy: 2, sell: 1}
+    ORANGE_TULIP: {buy: 2, sell: 1}
+    WHITE_TULIP: {buy: 2, sell: 1}
+    PINK_TULIP: {buy: 2, sell: 1}
+    OXEYE_DAISY: {buy: 2, sell: 1}
+    CORNFLOWER: {buy: 2, sell: 1}
+    LILY_OF_THE_VALLEY: {buy: 3, sell: 1.5}
+    WITHER_ROSE: {buy: 10, sell: 5}
+    TORCHFLOWER: {buy: 15, sell: 7.5}
+    PITCHER_PLANT: {buy: 15, sell: 7.5}
+    SUNFLOWER: {buy: 4, sell: 2}
+    LILAC: {buy: 4, sell: 2}
+    PEONY: {buy: 4, sell: 2}
+    ROSE_BUSH: {buy: 4, sell: 2}
+    TALL_GRASS: {buy: 1, sell: 0.5}
+    LARGE_FERN: {buy: 2, sell: 1}
+    SHORT_GRASS: {buy: 1, sell: 0.5}
+    FERN: {buy: 2, sell: 1}
+    DEAD_BUSH: {buy: 2, sell: 1}
+    HANGING_ROOTS: {buy: 3, sell: 1.5}
+    MOSS_CARPET: {buy: 3, sell: 1.5}
+    BROWN_MUSHROOM: {buy: 5, sell: 2.5}
+    RED_MUSHROOM: {buy: 5, sell: 2.5}
+    BROWN_MUSHROOM_BLOCK: {buy: 10, sell: 5}
+    RED_MUSHROOM_BLOCK: {buy: 10, sell: 5}
+    MUSHROOM_STEM: {buy: 8, sell: 4}
+    CRIMSON_FUNGUS: {buy: 4, sell: 2}
+    WARPED_FUNGUS: {buy: 4, sell: 2}
+    CRIMSON_ROOTS: {buy: 3, sell: 1.5}
+    WARPED_ROOTS: {buy: 3, sell: 1.5}
+    SEAGRASS: {buy: 2, sell: 1}
+    KELP: {buy: 3, sell: 1.5}
+    DRIED_KELP_BLOCK: {buy: 5, sell: 2.5}
+    SEA_PICKLE: {buy: 8, sell: 4}
+    TUBE_CORAL_FAN: {buy: 6, sell: 3}
+    BRAIN_CORAL_FAN: {buy: 6, sell: 3}
+    BUBBLE_CORAL_FAN: {buy: 6, sell: 3}
+    FIRE_CORAL_FAN: {buy: 6, sell: 3}
+    HORN_CORAL_FAN: {buy: 6, sell: 3}
+    DEAD_TUBE_CORAL_FAN: {buy: 1, sell: 0.5}
+    DEAD_BRAIN_CORAL_FAN: {buy: 1, sell: 0.5}
+    DEAD_BUBBLE_CORAL_FAN: {buy: 1, sell: 0.5}
+    DEAD_FIRE_CORAL_FAN: {buy: 1, sell: 0.5}
+    DEAD_HORN_CORAL_FAN: {buy: 1, sell: 0.5}
+    TUBE_CORAL_BLOCK: {buy: 15, sell: 7.5}
+    BRAIN_CORAL_BLOCK: {buy: 15, sell: 7.5}
+    BUBBLE_CORAL_BLOCK: {buy: 15, sell: 7.5}
+    FIRE_CORAL_BLOCK: {buy: 15, sell: 7.5}
+    HORN_CORAL_BLOCK: {buy: 15, sell: 7.5}
+    DEAD_TUBE_CORAL_BLOCK: {buy: 3, sell: 1.5}
+    DEAD_BRAIN_CORAL_BLOCK: {buy: 3, sell: 1.5}
+    DEAD_BUBBLE_CORAL_BLOCK: {buy: 3, sell: 1.5}
+    DEAD_FIRE_CORAL_BLOCK: {buy: 3, sell: 1.5}
+    DEAD_HORN_CORAL_BLOCK: {buy: 3, sell: 1.5}
+    TUBE_CORAL: {buy: 8, sell: 4}
+    BRAIN_CORAL: {buy: 8, sell: 4}
+    BUBBLE_CORAL: {buy: 8, sell: 4}
+    FIRE_CORAL: {buy: 8, sell: 4}
+    HORN_CORAL: {buy: 8, sell: 4}
+    SEA_LANTERN: {buy: 25, sell: 12.5}
+    SPONGE: {buy: 50, sell: 25}
+    WET_SPONGE: {buy: 60, sell: 30}
+    POINTED_DRIPSTONE: {buy: 4, sell: 2}
+    DRIPSTONE_BLOCK: {buy: 5, sell: 2.5}
+    CLAY: {buy: 5, sell: 2.5}
+    TERRACOTTA: {buy: 8, sell: 4, max-sell: 4.75}
+    BONE_BLOCK: {buy: 10, sell: 5}
+    CALCITE: {buy: 4, sell: 2}
+    TUFF: {buy: 3, sell: 1.5}
+    TUFF_BRICKS: {buy: 7, sell: 2.84, max-sell: 2.84}
+    CHISELED_TUFF: {buy: 7, sell: 2.84, max-sell: 2.84}
+    POLISHED_TUFF: {buy: 5, sell: 2.5, max-sell: 2.84}
+    BASALT: {buy: 4, sell: 2}
+    POLISHED_BASALT: {buy: 5, sell: 2.5, max-sell: 3.8}
+    SMOOTH_BASALT: {buy: 5, sell: 2.5, max-sell: 3.8}
+    OBSIDIAN: {buy: 30, sell: 15}
+    CRYING_OBSIDIAN: {buy: 40, sell: 20}
+    NETHERRACK: {buy: 2, sell: 1}
+    CRIMSON_NYLIUM: {buy: 5, sell: 2.5}
+    WARPED_NYLIUM: {buy: 5, sell: 2.5}
+    NETHER_BRICKS: {buy: 10, sell: 5, max-sell: 8.36}
+    RED_NETHER_BRICKS: {buy: 12, sell: 6}
+    CRACKED_NETHER_BRICKS: {buy: 10, sell: 5, max-sell: 9.5}
+    CHISELED_NETHER_BRICKS: {buy: 12, sell: 6, max-sell: 10.45}
+    SOUL_SAND: {buy: 5, sell: 2.5}
+    SOUL_SOIL: {buy: 5, sell: 2.5}
+    MAGMA_BLOCK: {buy: 10, sell: 5}
+    GLOWSTONE: {buy: 20, sell: 10}
+    SHROOMLIGHT: {buy: 15, sell: 7.5}
+    SCULK: {buy: 8, sell: 4}
+    SCULK_VEIN: {buy: 5, sell: 2.5}
+    SCULK_CATALYST: {buy: 50, sell: 25}
+    SCULK_SHRIEKER: {buy: 40, sell: 20}
+    SCULK_SENSOR: {buy: 50, sell: 25}
+    CALIBRATED_SCULK_SENSOR: {buy: 75, sell: 37.5, max-sell: 70.3}
+    CACTUS: {buy: 3, sell: 1.5}
+    SUGAR_CANE: {buy: 2, sell: 1}
+    VINE: {buy: 3, sell: 1.5}
+    GLOW_LICHEN: {buy: 5, sell: 2.5}
+    SPORE_BLOSSOM: {buy: 10, sell: 5}
+    BIG_DRIPLEAF: {buy: 8, sell: 4}
+    SMALL_DRIPLEAF: {buy: 5, sell: 2.5}
+    NETHER_WART_BLOCK: {buy: 8, sell: 4}
+    NETHER_SPROUTS: {buy: 3, sell: 1.5}
+    BAMBOO: {buy: 1, sell: 0.5}
+    DECORATED_POT: {buy: 20, sell: 8.36, max-sell: 8.36}
+    END_STONE: {buy: 8, sell: 4}
+    END_STONE_BRICKS: {buy: 12, sell: 6, max-sell: 7.6}
+    PURPUR_BLOCK: {buy: 15, sell: 7.5, max-sell: 8.36}
+    PURPUR_PILLAR: {buy: 15, sell: 7.5, max-sell: 14.25}
+    CHORUS_PLANT: {buy: 5, sell: 2.5}
+    CHORUS_FLOWER: {buy: 8, sell: 4}
+    AMETHYST_CLUSTER: {buy: 25, sell: 12.5}
+    BUSH: {buy: 2, sell: 1}
+    CACTUS_FLOWER: {buy: 3, sell: 1.5}
+    CLOSED_EYEBLOSSOM: {buy: 5, sell: 2.5}
+    COBWEB: {buy: 10, sell: 5}
+    DEAD_BRAIN_CORAL: {buy: 3, sell: 1.5}
+    DEAD_BUBBLE_CORAL: {buy: 3, sell: 1.5}
+    DEAD_FIRE_CORAL: {buy: 3, sell: 1.5}
+    DEAD_HORN_CORAL: {buy: 3, sell: 1.5}
+    DEAD_TUBE_CORAL: {buy: 3, sell: 1.5}
+    DRIED_GHAST: {buy: 300, sell: 150, max-sell: 232.75}
+    FIREFLY_BUSH: {buy: 5, sell: 2.5}
+    LARGE_AMETHYST_BUD: {buy: 20, sell: 10}
+    LEAF_LITTER: {buy: 1, sell: 0.5}
+    LILY_PAD: {buy: 3, sell: 1.5}
+    MANGROVE_ROOTS: {buy: 3, sell: 1.5}
+    MEDIUM_AMETHYST_BUD: {buy: 15, sell: 7.5}
+    MELON: {buy: 6, sell: 3}
+    OPEN_EYEBLOSSOM: {buy: 5, sell: 2.5}
+    PALE_HANGING_MOSS: {buy: 2, sell: 1}
+    PALE_MOSS_BLOCK: {buy: 3, sell: 1.5}
+    PALE_OAK_LEAVES: {buy: 2, sell: 1}
+    PALE_OAK_SAPLING: {buy: 5, sell: 2.5}
+    PINK_PETALS: {buy: 2, sell: 1}
+    PUMPKIN: {buy: 4, sell: 2}
+    SHORT_DRY_GRASS: {buy: 1, sell: 0.5}
+    SMALL_AMETHYST_BUD: {buy: 10, sell: 5}
+    SNIFFER_EGG: {buy: 1000, sell: 500}
+    SNOW: {buy: 1, sell: 0.5}
+    TALL_DRY_GRASS: {buy: 2, sell: 1}
+    TURTLE_EGG: {buy: 100, sell: 50}
+    TWISTING_VINES: {buy: 3, sell: 1.5}
+    WARPED_WART_BLOCK: {buy: 5, sell: 2.5}
+    WEEPING_VINES: {buy: 3, sell: 1.5}
+    WILDFLOWERS: {buy: 2, sell: 1}
+
+functional:
+  name: 'Functional Blocks'
+  icon: OAK_SIGN
+  creative-tab: functional_blocks
+  items:
+    TORCH: {buy: 2, sell: 1, max-sell: 1.66}
+    SOUL_TORCH: {buy: 3, sell: 1.5, max-sell: 2.84}
+    REDSTONE_TORCH: {buy: 3, sell: 1.5, max-sell: 2.84}
+    LANTERN: {buy: 10, sell: 5}
+    SOUL_LANTERN: {buy: 12, sell: 6}
+    SEA_LANTERN: {buy: 25, sell: 12.5}
+    GLOWSTONE: {buy: 20, sell: 10}
+    JACK_O_LANTERN: {buy: 8, sell: 4, max-sell: 6.65}
+    SHROOMLIGHT: {buy: 15, sell: 7.5}
+    END_ROD: {buy: 15, sell: 7.5, max-sell: 9.21}
+    PEARLESCENT_FROGLIGHT: {buy: 20, sell: 10}
+    VERDANT_FROGLIGHT: {buy: 20, sell: 10}
+    OCHRE_FROGLIGHT: {buy: 20, sell: 10}
+    GLOW_ITEM_FRAME: {buy: 20, sell: 10, max-sell: 19}
+    GLOW_LICHEN: {buy: 5, sell: 2.5}
+    IRON_CHAIN: {buy: 15, sell: 7.5}
+    IRON_BARS: {buy: 10, sell: 5, max-sell: 8.9}
+    IRON_TRAPDOOR: {buy: 30, sell: 15}
+    TRIPWIRE_HOOK: {buy: 10, sell: 5}
+    GLASS: {buy: 8, sell: 1.9, max-sell: 1.9}
+    GLASS_PANE: {buy: 2, sell: 1}
+    TINTED_GLASS: {buy: 15, sell: 7.5}
+    CRAFTING_TABLE: {buy: 8, sell: 4, max-sell: 5.24}
+    STONECUTTER: {buy: 25, sell: 12.5}
+    GRINDSTONE: {buy: 30, sell: 6.42, max-sell: 6.42}
+    SMITHING_TABLE: {buy: 30, sell: 15}
+    LOOM: {buy: 20, sell: 10, max-sell: 12.12}
+    CARTOGRAPHY_TABLE: {buy: 20, sell: 7.14, max-sell: 7.14}
+    FLETCHING_TABLE: {buy: 20, sell: 10, max-sell: 14.74}
+    BOOKSHELF: {buy: 30, sell: 15, max-sell: 16.41}
+    CHISELED_BOOKSHELF: {buy: 25, sell: 10.03, max-sell: 10.03}
+    LECTERN: {buy: 30, sell: 15}
+    ENCHANTING_TABLE: {buy: 500, sell: 250, max-sell: 401.85}
+    ANVIL: {buy: 150, sell: 75}
+    CHIPPED_ANVIL: {buy: 100, sell: 50}
+    DAMAGED_ANVIL: {buy: 50, sell: 25}
+    CHEST: {buy: 20, sell: 10, max-sell: 10.48}
+    TRAPPED_CHEST: {buy: 25, sell: 12.5}
+    BARREL: {buy: 25, sell: 9.31, max-sell: 9.31}
+    SHULKER_BOX: {buy: 50, sell: 25}
+    ENDER_CHEST: {buy: 200, sell: 100}
+    HOPPER: {buy: 40, sell: 20}
+    DROPPER: {buy: 25, sell: 8.54, max-sell: 8.54}
+    DISPENSER: {buy: 30, sell: 15}
+    BUNDLE: {buy: 10, sell: 5}
+    FURNACE: {buy: 15, sell: 7.5, max-sell: 7.6}
+    BLAST_FURNACE: {buy: 40, sell: 20}
+    SMOKER: {buy: 30, sell: 15}
+    CAMPFIRE: {buy: 15, sell: 7.5}
+    SOUL_CAMPFIRE: {buy: 20, sell: 10}
+    BREWING_STAND: {buy: 30, sell: 15}
+    CAULDRON: {buy: 40, sell: 20}
+    COMPOSTER: {buy: 15, sell: 5.05, max-sell: 5.05}
+    BEEHIVE: {buy: 50, sell: 22.11, max-sell: 22.11}
+    BEE_NEST: {buy: 30, sell: 15}
+    WHITE_BED: {buy: 15, sell: 7.5}
+    LIGHT_GRAY_BED: {buy: 15, sell: 7.5}
+    GRAY_BED: {buy: 15, sell: 7.5}
+    BLACK_BED: {buy: 15, sell: 7.5}
+    BROWN_BED: {buy: 15, sell: 7.5}
+    RED_BED: {buy: 15, sell: 7.5}
+    ORANGE_BED: {buy: 15, sell: 7.5}
+    YELLOW_BED: {buy: 15, sell: 7.5}
+    LIME_BED: {buy: 15, sell: 7.5}
+    GREEN_BED: {buy: 15, sell: 7.5}
+    CYAN_BED: {buy: 15, sell: 7.5}
+    LIGHT_BLUE_BED: {buy: 15, sell: 7.5}
+    BLUE_BED: {buy: 15, sell: 7.5}
+    PURPLE_BED: {buy: 15, sell: 7.5}
+    MAGENTA_BED: {buy: 15, sell: 7.5}
+    PINK_BED: {buy: 15, sell: 7.5}
+    CANDLE: {buy: 10, sell: 5, max-sell: 9.5}
+    WHITE_CANDLE: {buy: 10, sell: 5}
+    LIGHT_GRAY_CANDLE: {buy: 10, sell: 5}
+    GRAY_CANDLE: {buy: 10, sell: 5}
+    BLACK_CANDLE: {buy: 10, sell: 5}
+    BROWN_CANDLE: {buy: 10, sell: 5}
+    RED_CANDLE: {buy: 10, sell: 5}
+    ORANGE_CANDLE: {buy: 10, sell: 5}
+    YELLOW_CANDLE: {buy: 10, sell: 5}
+    LIME_CANDLE: {buy: 10, sell: 5}
+    GREEN_CANDLE: {buy: 10, sell: 5}
+    CYAN_CANDLE: {buy: 10, sell: 5}
+    LIGHT_BLUE_CANDLE: {buy: 10, sell: 5}
+    BLUE_CANDLE: {buy: 10, sell: 5}
+    PURPLE_CANDLE: {buy: 10, sell: 5}
+    MAGENTA_CANDLE: {buy: 10, sell: 5}
+    PINK_CANDLE: {buy: 10, sell: 5}
+    WHITE_BANNER: {buy: 8, sell: 4}
+    LIGHT_GRAY_BANNER: {buy: 8, sell: 4}
+    GRAY_BANNER: {buy: 8, sell: 4}
+    BLACK_BANNER: {buy: 8, sell: 4}
+    BROWN_BANNER: {buy: 8, sell: 4}
+    RED_BANNER: {buy: 8, sell: 4}
+    ORANGE_BANNER: {buy: 8, sell: 4}
+    YELLOW_BANNER: {buy: 8, sell: 4}
+    LIME_BANNER: {buy: 8, sell: 4}
+    GREEN_BANNER: {buy: 8, sell: 4}
+    CYAN_BANNER: {buy: 8, sell: 4}
+    LIGHT_BLUE_BANNER: {buy: 8, sell: 4}
+    BLUE_BANNER: {buy: 8, sell: 4}
+    PURPLE_BANNER: {buy: 8, sell: 4}
+    MAGENTA_BANNER: {buy: 8, sell: 4}
+    PINK_BANNER: {buy: 8, sell: 4}
+    OAK_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    SPRUCE_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    BIRCH_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    JUNGLE_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    ACACIA_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    DARK_OAK_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    MANGROVE_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    CHERRY_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    BAMBOO_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    CRIMSON_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    WARPED_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    IRON_DOOR: {buy: 30, sell: 15}
+    OAK_TRAPDOOR: {buy: 6, sell: 3}
+    SPRUCE_TRAPDOOR: {buy: 6, sell: 3}
+    BIRCH_TRAPDOOR: {buy: 6, sell: 3}
+    JUNGLE_TRAPDOOR: {buy: 6, sell: 3}
+    ACACIA_TRAPDOOR: {buy: 6, sell: 3}
+    DARK_OAK_TRAPDOOR: {buy: 6, sell: 3}
+    MANGROVE_TRAPDOOR: {buy: 6, sell: 3}
+    CHERRY_TRAPDOOR: {buy: 6, sell: 3}
+    BAMBOO_TRAPDOOR: {buy: 6, sell: 3}
+    CRIMSON_TRAPDOOR: {buy: 6, sell: 3}
+    WARPED_TRAPDOOR: {buy: 6, sell: 3}
+    OAK_FENCE: {buy: 4, sell: 2}
+    SPRUCE_FENCE: {buy: 4, sell: 2}
+    BIRCH_FENCE: {buy: 4, sell: 2}
+    JUNGLE_FENCE: {buy: 4, sell: 2}
+    ACACIA_FENCE: {buy: 4, sell: 2}
+    DARK_OAK_FENCE: {buy: 4, sell: 2}
+    MANGROVE_FENCE: {buy: 4, sell: 2}
+    CHERRY_FENCE: {buy: 4, sell: 2}
+    BAMBOO_FENCE: {buy: 4, sell: 2}
+    CRIMSON_FENCE: {buy: 4, sell: 2}
+    WARPED_FENCE: {buy: 4, sell: 2}
+    NETHER_BRICK_FENCE: {buy: 11, sell: 5.5, max-sell: 7.03}
+    OAK_FENCE_GATE: {buy: 5, sell: 2.5}
+    SPRUCE_FENCE_GATE: {buy: 5, sell: 2.5}
+    BIRCH_FENCE_GATE: {buy: 5, sell: 2.5}
+    JUNGLE_FENCE_GATE: {buy: 5, sell: 2.5}
+    ACACIA_FENCE_GATE: {buy: 5, sell: 2.5}
+    DARK_OAK_FENCE_GATE: {buy: 5, sell: 2.5}
+    MANGROVE_FENCE_GATE: {buy: 5, sell: 2.5}
+    CHERRY_FENCE_GATE: {buy: 5, sell: 2.5}
+    BAMBOO_FENCE_GATE: {buy: 5, sell: 2.5}
+    CRIMSON_FENCE_GATE: {buy: 5, sell: 2.5}
+    WARPED_FENCE_GATE: {buy: 5, sell: 2.5}
+    COBBLESTONE_WALL: {buy: 2, sell: 0.94, max-sell: 0.94}
+    MOSSY_COBBLESTONE_WALL: {buy: 5, sell: 2.5, max-sell: 3.79}
+    STONE_BRICK_WALL: {buy: 6, sell: 2.84, max-sell: 2.84}
+    MOSSY_STONE_BRICK_WALL: {buy: 9, sell: 4.5, max-sell: 7.59}
+    ANDESITE_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    GRANITE_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    DIORITE_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    BRICK_WALL: {buy: 9, sell: 2.09, max-sell: 2.09}
+    PRISMARINE_WALL: {buy: 16, sell: 8, max-sell: 14.25}
+    RED_SANDSTONE_WALL: {buy: 5, sell: 2.5, max-sell: 3.79}
+    SANDSTONE_WALL: {buy: 5, sell: 2.5, max-sell: 3.79}
+    NETHER_BRICK_WALL: {buy: 11, sell: 2.09, max-sell: 2.09}
+    RED_NETHER_BRICK_WALL: {buy: 13, sell: 6.5, max-sell: 11.39}
+    END_STONE_BRICK_WALL: {buy: 13, sell: 6.5, max-sell: 11.39}
+    BLACKSTONE_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    POLISHED_BLACKSTONE_WALL: {buy: 7, sell: 3.5, max-sell: 5.69}
+    POLISHED_BLACKSTONE_BRICK_WALL: {buy: 9, sell: 4.5, max-sell: 7.59}
+    COBBLED_DEEPSLATE_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    POLISHED_DEEPSLATE_WALL: {buy: 7, sell: 3.5, max-sell: 5.69}
+    DEEPSLATE_BRICK_WALL: {buy: 9, sell: 4.5, max-sell: 7.59}
+    DEEPSLATE_TILE_WALL: {buy: 11, sell: 5.5, max-sell: 9.5}
+    MUD_BRICK_WALL: {buy: 9, sell: 4.5, max-sell: 7.59}
+    TUFF_WALL: {buy: 4, sell: 2, max-sell: 2.84}
+    POLISHED_TUFF_WALL: {buy: 6, sell: 3, max-sell: 4.75}
+    TUFF_BRICK_WALL: {buy: 8, sell: 4, max-sell: 6.65}
+    OAK_SIGN: {buy: 5, sell: 2.5}
+    SPRUCE_SIGN: {buy: 5, sell: 2.5}
+    BIRCH_SIGN: {buy: 5, sell: 2.5}
+    JUNGLE_SIGN: {buy: 5, sell: 2.5}
+    ACACIA_SIGN: {buy: 5, sell: 2.5}
+    DARK_OAK_SIGN: {buy: 5, sell: 2.5}
+    MANGROVE_SIGN: {buy: 5, sell: 2.5}
+    CHERRY_SIGN: {buy: 5, sell: 2.5}
+    BAMBOO_SIGN: {buy: 5, sell: 2.5}
+    CRIMSON_SIGN: {buy: 5, sell: 2.5}
+    WARPED_SIGN: {buy: 5, sell: 2.5}
+    OAK_HANGING_SIGN: {buy: 6, sell: 3}
+    SPRUCE_HANGING_SIGN: {buy: 6, sell: 3}
+    BIRCH_HANGING_SIGN: {buy: 6, sell: 3}
+    JUNGLE_HANGING_SIGN: {buy: 6, sell: 3}
+    ACACIA_HANGING_SIGN: {buy: 6, sell: 3}
+    DARK_OAK_HANGING_SIGN: {buy: 6, sell: 3}
+    MANGROVE_HANGING_SIGN: {buy: 6, sell: 3}
+    CHERRY_HANGING_SIGN: {buy: 6, sell: 3}
+    BAMBOO_HANGING_SIGN: {buy: 6, sell: 3}
+    CRIMSON_HANGING_SIGN: {buy: 6, sell: 3}
+    WARPED_HANGING_SIGN: {buy: 6, sell: 3}
+    SPAWNER: {buy: 300, sell: 150}
+    VAULT: {buy: 500, sell: 250}
+    TRIAL_SPAWNER: {buy: 300, sell: 150}
+    CONDUIT: {buy: 500, sell: 250}
+    BELL: {buy: 100, sell: 50}
+    LODESTONE: {buy: 200, sell: 76.95, max-sell: 76.95}
+    ITEM_FRAME: {buy: 10, sell: 5}
+    ARMOR_STAND: {buy: 15, sell: 7.5, max-sell: 8.54}
+    PAINTING: {buy: 8, sell: 4}
+    FLOWER_POT: {buy: 8, sell: 4, max-sell: 6.27}
+    SKELETON_SKULL: {buy: 30, sell: 15}
+    WITHER_SKELETON_SKULL: {buy: 80, sell: 40}
+    PLAYER_HEAD: {buy: 20, sell: 10}
+    ZOMBIE_HEAD: {buy: 30, sell: 15}
+    CREEPER_HEAD: {buy: 40, sell: 20}
+    PIGLIN_HEAD: {buy: 40, sell: 20}
+    DRAGON_HEAD: {buy: 50, sell: 25}
+    JUKEBOX: {buy: 50, sell: 25}
+    NOTE_BLOCK: {buy: 15, sell: 7.5, max-sell: 12.38}
+    ACACIA_SHELF: {buy: 6.6, sell: 2.7}
+    BAMBOO_SHELF: {buy: 5.5, sell: 2.25}
+    BEACON: {buy: 10000, sell: 4873.5, max-sell: 4873.5}
+    BIRCH_SHELF: {buy: 6.6, sell: 2.7}
+    CARVED_PUMPKIN: {buy: 5, sell: 2.5}
+    CHERRY_SHELF: {buy: 6.6, sell: 2.7}
+    COPPER_CHEST: {buy: 110, sell: 45}
+    COPPER_GOLEM_STATUE: {buy: 100, sell: 50}
+    COPPER_LANTERN: {buy: 13.22, sell: 5.41}
+    COPPER_TORCH: {buy: 2.26, sell: 0.92}
+    CREAKING_HEART: {buy: 200, sell: 47.12, max-sell: 47.12}
+    CRIMSON_SHELF: {buy: 6.6, sell: 2.7}
+    DARK_OAK_SHELF: {buy: 6.6, sell: 2.7}
+    EXPOSED_COPPER_CHEST: {buy: 110, sell: 55}
+    EXPOSED_COPPER_GOLEM_STATUE: {buy: 100, sell: 50}
+    EXPOSED_COPPER_LANTERN: {buy: 13.22, sell: 6.61}
+    JUNGLE_SHELF: {buy: 6.6, sell: 2.7}
+    LADDER: {buy: 2.57, sell: 1.05}
+    MANGROVE_SHELF: {buy: 6.6, sell: 2.7}
+    OAK_SHELF: {buy: 6.6, sell: 2.7}
+    OXIDIZED_COPPER_CHEST: {buy: 110, sell: 55}
+    OXIDIZED_COPPER_GOLEM_STATUE: {buy: 100, sell: 50}
+    OXIDIZED_COPPER_LANTERN: {buy: 13.22, sell: 6.61}
+    PALE_OAK_HANGING_SIGN: {buy: 11, sell: 4.5}
+    PALE_OAK_SHELF: {buy: 5.5, sell: 2.25}
+    PALE_OAK_SIGN: {buy: 3.4, sell: 1.39}
+    RESPAWN_ANCHOR: {buy: 400, sell: 200, max-sell: 285}
+    SCAFFOLDING: {buy: 2.02, sell: 0.83}
+    SPRUCE_SHELF: {buy: 6.6, sell: 2.7}
+    WARPED_SHELF: {buy: 6.6, sell: 2.7}
+    WAXED_COPPER_CHEST: {buy: 126.5, sell: 51.75}
+    WAXED_COPPER_GOLEM_STATUE: {buy: 105, sell: 52.5, max-sell: 99.75}
+    WAXED_COPPER_LANTERN: {buy: 20.04, sell: 8.2}
+    WAXED_EXPOSED_COPPER_CHEST: {buy: 115, sell: 57.5, max-sell: 109.25}
+    WAXED_EXPOSED_COPPER_GOLEM_STATUE: {buy: 105, sell: 52.5, max-sell: 99.75}
+    WAXED_EXPOSED_COPPER_LANTERN: {buy: 18.22, sell: 9.11, max-sell: 17.3}
+    WAXED_OXIDIZED_COPPER_CHEST: {buy: 115, sell: 57.5, max-sell: 109.25}
+    WAXED_OXIDIZED_COPPER_GOLEM_STATUE: {buy: 105, sell: 52.5, max-sell: 99.75}
+    WAXED_OXIDIZED_COPPER_LANTERN: {buy: 18.22, sell: 9.11, max-sell: 17.3}
+    WAXED_WEATHERED_COPPER_CHEST: {buy: 115, sell: 57.5, max-sell: 109.25}
+    WAXED_WEATHERED_COPPER_GOLEM_STATUE: {buy: 105, sell: 52.5, max-sell: 99.75}
+    WAXED_WEATHERED_COPPER_LANTERN: {buy: 18.22, sell: 9.11, max-sell: 17.3}
+    WEATHERED_COPPER_CHEST: {buy: 110, sell: 55}
+    WEATHERED_COPPER_GOLEM_STATUE: {buy: 100, sell: 50}
+    WEATHERED_COPPER_LANTERN: {buy: 13.22, sell: 6.61}
+
+redstone:
+  name: 'Redstone Blocks'
+  icon: REDSTONE
+  creative-tab: redstone_blocks
+  items:
+    REDSTONE: {buy: 2, sell: 1}
+    REDSTONE_TORCH: {buy: 3, sell: 1.5, max-sell: 2.84}
+    REDSTONE_BLOCK: {buy: 70, sell: 17.09, max-sell: 17.09}
+    REPEATER: {buy: 10, sell: 5}
+    COMPARATOR: {buy: 15, sell: 7.5}
+    TARGET: {buy: 15, sell: 7.5}
+    TRIPWIRE_HOOK: {buy: 10, sell: 5}
+    STRING: {buy: 5, sell: 2.5}
+    LEVER: {buy: 5, sell: 1.9, max-sell: 1.9}
+    STONE_BUTTON: {buy: 3, sell: 1.5, max-sell: 2.84}
+    POLISHED_BLACKSTONE_BUTTON: {buy: 4, sell: 2}
+    OAK_BUTTON: {buy: 3, sell: 1.5}
+    SPRUCE_BUTTON: {buy: 3, sell: 1.5}
+    BIRCH_BUTTON: {buy: 3, sell: 1.5}
+    JUNGLE_BUTTON: {buy: 3, sell: 1.5}
+    ACACIA_BUTTON: {buy: 3, sell: 1.5}
+    DARK_OAK_BUTTON: {buy: 3, sell: 1.5}
+    MANGROVE_BUTTON: {buy: 3, sell: 1.5}
+    CHERRY_BUTTON: {buy: 3, sell: 1.5}
+    BAMBOO_BUTTON: {buy: 3, sell: 1.5}
+    CRIMSON_BUTTON: {buy: 3, sell: 1.5}
+    WARPED_BUTTON: {buy: 3, sell: 1.5}
+    STONE_PRESSURE_PLATE: {buy: 5, sell: 2.5}
+    POLISHED_BLACKSTONE_PRESSURE_PLATE: {buy: 6, sell: 3}
+    OAK_PRESSURE_PLATE: {buy: 4, sell: 2}
+    SPRUCE_PRESSURE_PLATE: {buy: 4, sell: 2}
+    BIRCH_PRESSURE_PLATE: {buy: 4, sell: 2}
+    JUNGLE_PRESSURE_PLATE: {buy: 4, sell: 2}
+    ACACIA_PRESSURE_PLATE: {buy: 4, sell: 2}
+    DARK_OAK_PRESSURE_PLATE: {buy: 4, sell: 2}
+    MANGROVE_PRESSURE_PLATE: {buy: 4, sell: 2}
+    CHERRY_PRESSURE_PLATE: {buy: 4, sell: 2}
+    BAMBOO_PRESSURE_PLATE: {buy: 4, sell: 2}
+    CRIMSON_PRESSURE_PLATE: {buy: 4, sell: 2}
+    WARPED_PRESSURE_PLATE: {buy: 4, sell: 2}
+    LIGHT_WEIGHTED_PRESSURE_PLATE: {buy: 30, sell: 15}
+    HEAVY_WEIGHTED_PRESSURE_PLATE: {buy: 50, sell: 25, max-sell: 47.5}
+    SCULK_SENSOR: {buy: 50, sell: 25}
+    CALIBRATED_SCULK_SENSOR: {buy: 75, sell: 37.5, max-sell: 70.3}
+    DAYLIGHT_DETECTOR: {buy: 25, sell: 12.5}
+    DROPPER: {buy: 25, sell: 8.54, max-sell: 8.54}
+    DISPENSER: {buy: 30, sell: 15}
+    HOPPER: {buy: 40, sell: 20}
+    PISTON: {buy: 20, sell: 10}
+    STICKY_PISTON: {buy: 30, sell: 15, max-sell: 28.5}
+    SLIME_BLOCK: {buy: 40, sell: 20}
+    HONEY_BLOCK: {buy: 30, sell: 15}
+    OBSERVER: {buy: 25, sell: 12.5, max-sell: 17.09}
+    TNT: {buy: 20, sell: 10}
+    TNT_MINECART: {buy: 40, sell: 20}
+    IRON_DOOR: {buy: 30, sell: 15}
+    OAK_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    SPRUCE_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    BIRCH_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    JUNGLE_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    ACACIA_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    DARK_OAK_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    MANGROVE_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    CHERRY_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    BAMBOO_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    CRIMSON_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    WARPED_DOOR: {buy: 6, sell: 3, max-sell: 5.69}
+    IRON_TRAPDOOR: {buy: 30, sell: 15}
+    OAK_TRAPDOOR: {buy: 6, sell: 3}
+    SPRUCE_TRAPDOOR: {buy: 6, sell: 3}
+    BIRCH_TRAPDOOR: {buy: 6, sell: 3}
+    JUNGLE_TRAPDOOR: {buy: 6, sell: 3}
+    ACACIA_TRAPDOOR: {buy: 6, sell: 3}
+    DARK_OAK_TRAPDOOR: {buy: 6, sell: 3}
+    MANGROVE_TRAPDOOR: {buy: 6, sell: 3}
+    CHERRY_TRAPDOOR: {buy: 6, sell: 3}
+    BAMBOO_TRAPDOOR: {buy: 6, sell: 3}
+    CRIMSON_TRAPDOOR: {buy: 6, sell: 3}
+    WARPED_TRAPDOOR: {buy: 6, sell: 3}
+    OAK_FENCE_GATE: {buy: 5, sell: 2.5}
+    SPRUCE_FENCE_GATE: {buy: 5, sell: 2.5}
+    BIRCH_FENCE_GATE: {buy: 5, sell: 2.5}
+    JUNGLE_FENCE_GATE: {buy: 5, sell: 2.5}
+    ACACIA_FENCE_GATE: {buy: 5, sell: 2.5}
+    DARK_OAK_FENCE_GATE: {buy: 5, sell: 2.5}
+    MANGROVE_FENCE_GATE: {buy: 5, sell: 2.5}
+    CHERRY_FENCE_GATE: {buy: 5, sell: 2.5}
+    BAMBOO_FENCE_GATE: {buy: 5, sell: 2.5}
+    CRIMSON_FENCE_GATE: {buy: 5, sell: 2.5}
+    WARPED_FENCE_GATE: {buy: 5, sell: 2.5}
+    RAIL: {buy: 5, sell: 2.5}
+    POWERED_RAIL: {buy: 15, sell: 7.5}
+    DETECTOR_RAIL: {buy: 12, sell: 6}
+    ACTIVATOR_RAIL: {buy: 12, sell: 6}
+    MINECART: {buy: 30, sell: 15}
+    CHEST_MINECART: {buy: 50, sell: 25, max-sell: 47.5}
+    HOPPER_MINECART: {buy: 60, sell: 30}
+    FURNACE_MINECART: {buy: 45, sell: 22.5, max-sell: 42.75}
+    REDSTONE_LAMP: {buy: 20, sell: 10}
+    NOTE_BLOCK: {buy: 15, sell: 7.5, max-sell: 12.38}
+    TRAPPED_CHEST: {buy: 25, sell: 12.5}
+    VAULT: {buy: 500, sell: 250}
+    TRIAL_SPAWNER: {buy: 300, sell: 150}
+    CRAFTER: {buy: 100, sell: 50}
+    EXPOSED_LIGHTNING_ROD: {buy: 40, sell: 20}
+    OXIDIZED_LIGHTNING_ROD: {buy: 40, sell: 20}
+    WAXED_EXPOSED_LIGHTNING_ROD: {buy: 45, sell: 22.5, max-sell: 42.75}
+    WAXED_LIGHTNING_ROD: {buy: 45, sell: 22.5, max-sell: 42.75}
+    WAXED_OXIDIZED_LIGHTNING_ROD: {buy: 45, sell: 22.5, max-sell: 42.75}
+    WAXED_WEATHERED_LIGHTNING_ROD: {buy: 45, sell: 22.5, max-sell: 42.75}
+    WEATHERED_LIGHTNING_ROD: {buy: 40, sell: 20}
+
+tools_utilities:
+  name: 'Tools & Utilities'
+  icon: DIAMOND_PICKAXE
+  creative-tab: tools_and_utilities
+  items:
+    WOODEN_SHOVEL: {buy: 10, sell: 3.21, max-sell: 3.21}
+    STONE_SHOVEL: {buy: 15, sell: 2.84, max-sell: 2.84}
+    IRON_SHOVEL: {buy: 25, sell: 12.5}
+    GOLDEN_SHOVEL: {buy: 15, sell: 7.5}
+    DIAMOND_SHOVEL: {buy: 120, sell: 60}
+    WOODEN_PICKAXE: {buy: 10, sell: 5, max-sell: 5.83}
+    STONE_PICKAXE: {buy: 15, sell: 4.75, max-sell: 4.75}
+    IRON_PICKAXE: {buy: 25, sell: 12.5}
+    GOLDEN_PICKAXE: {buy: 15, sell: 7.5}
+    DIAMOND_PICKAXE: {buy: 120, sell: 60}
+    WOODEN_AXE: {buy: 10, sell: 5, max-sell: 5.83}
+    STONE_AXE: {buy: 15, sell: 4.75, max-sell: 4.75}
+    IRON_AXE: {buy: 25, sell: 12.5}
+    GOLDEN_AXE: {buy: 15, sell: 7.5}
+    DIAMOND_AXE: {buy: 120, sell: 60}
+    WOODEN_HOE: {buy: 10, sell: 4.52, max-sell: 4.52}
+    STONE_HOE: {buy: 15, sell: 3.8, max-sell: 3.8}
+    IRON_HOE: {buy: 25, sell: 12.5}
+    GOLDEN_HOE: {buy: 15, sell: 7.5}
+    DIAMOND_HOE: {buy: 120, sell: 60}
+    BUCKET: {buy: 10, sell: 5}
+    WATER_BUCKET: {buy: 12, sell: 6}
+    LAVA_BUCKET: {buy: 40, sell: 20}
+    MILK_BUCKET: {buy: 20, sell: 10}
+    POWDER_SNOW_BUCKET: {buy: 10, sell: 5}
+    SALMON_BUCKET: {buy: 15, sell: 7.5}
+    COD_BUCKET: {buy: 15, sell: 7.5}
+    PUFFERFISH_BUCKET: {buy: 15, sell: 7.5}
+    TROPICAL_FISH_BUCKET: {buy: 15, sell: 7.5}
+    AXOLOTL_BUCKET: {buy: 20, sell: 10}
+    TADPOLE_BUCKET: {buy: 15, sell: 7.5}
+    FISHING_ROD: {buy: 12, sell: 6}
+    SHEARS: {buy: 15, sell: 7.5}
+    BRUSH: {buy: 20, sell: 10, max-sell: 15.2}
+    FLINT_AND_STEEL: {buy: 15, sell: 7.5}
+    BONE_MEAL: {buy: 3, sell: 1.05, max-sell: 1.05}
+    CLOCK: {buy: 10, sell: 5}
+    COMPASS: {buy: 10, sell: 5}
+    RECOVERY_COMPASS: {buy: 20, sell: 10}
+    SPYGLASS: {buy: 30, sell: 15, max-sell: 26.6}
+    LEAD: {buy: 20, sell: 10, max-sell: 11.87}
+    NAME_TAG: {buy: 50, sell: 25}
+    WRITABLE_BOOK: {buy: 10, sell: 5}
+    WRITTEN_BOOK: {buy: 10, sell: 5}
+    MAP: {buy: 5, sell: 2.5}
+    FILLED_MAP: {buy: 30, sell: 15}
+    LIGHTNING_ROD: {buy: 40, sell: 20, max-sell: 28.5}
+    FIREWORK_ROCKET: {buy: 10, sell: 3.48, max-sell: 3.48}
+    FIREWORK_STAR: {buy: 10, sell: 5}
+    OAK_BOAT: {buy: 15, sell: 7.5, max-sell: 14.25}
+    OAK_CHEST_BOAT: {buy: 30, sell: 15}
+    SPRUCE_BOAT: {buy: 15, sell: 7.5, max-sell: 14.25}
+    SPRUCE_CHEST_BOAT: {buy: 30, sell: 15}
+    BIRCH_BOAT: {buy: 15, sell: 7.5, max-sell: 14.25}
+    BIRCH_CHEST_BOAT: {buy: 30, sell: 15}
+    JUNGLE_BOAT: {buy: 15, sell: 7.5, max-sell: 14.25}
+    JUNGLE_CHEST_BOAT: {buy: 30, sell: 15}
+    ACACIA_BOAT: {buy: 15, sell: 7.5, max-sell: 14.25}
+    ACACIA_CHEST_BOAT: {buy: 30, sell: 15}
+    DARK_OAK_BOAT: {buy: 15, sell: 7.5, max-sell: 14.25}
+    DARK_OAK_CHEST_BOAT: {buy: 30, sell: 15}
+    MANGROVE_BOAT: {buy: 15, sell: 7.5, max-sell: 14.25}
+    MANGROVE_CHEST_BOAT: {buy: 30, sell: 15}
+    CHERRY_BOAT: {buy: 15, sell: 7.5, max-sell: 14.25}
+    CHERRY_CHEST_BOAT: {buy: 30, sell: 15}
+    BAMBOO_RAFT: {buy: 15, sell: 7.5, max-sell: 14.25}
+    BAMBOO_CHEST_RAFT: {buy: 30, sell: 15}
+    MINECART: {buy: 30, sell: 15}
+    CHEST_MINECART: {buy: 50, sell: 25, max-sell: 47.5}
+    HOPPER_MINECART: {buy: 60, sell: 30}
+    TNT_MINECART: {buy: 40, sell: 20}
+    FURNACE_MINECART: {buy: 45, sell: 22.5, max-sell: 42.75}
+    RAIL: {buy: 5, sell: 2.5}
+    POWERED_RAIL: {buy: 15, sell: 7.5}
+    DETECTOR_RAIL: {buy: 12, sell: 6}
+    ACTIVATOR_RAIL: {buy: 12, sell: 6}
+    SADDLE: {buy: 50, sell: 25}
+    LEATHER_HORSE_ARMOR: {buy: 30, sell: 15}
+    IRON_HORSE_ARMOR: {buy: 60, sell: 30}
+    GOLDEN_HORSE_ARMOR: {buy: 80, sell: 40}
+    DIAMOND_HORSE_ARMOR: {buy: 200, sell: 100}
+    CARROT_ON_A_STICK: {buy: 10, sell: 5}
+    WARPED_FUNGUS_ON_A_STICK: {buy: 10, sell: 5}
+    MUSIC_DISC_13: {buy: 100, sell: 50}
+    MUSIC_DISC_CAT: {buy: 100, sell: 50}
+    MUSIC_DISC_BLOCKS: {buy: 100, sell: 50}
+    MUSIC_DISC_CHIRP: {buy: 100, sell: 50}
+    MUSIC_DISC_FAR: {buy: 100, sell: 50}
+    MUSIC_DISC_MALL: {buy: 100, sell: 50}
+    MUSIC_DISC_MELLOHI: {buy: 100, sell: 50}
+    MUSIC_DISC_STAL: {buy: 100, sell: 50}
+    MUSIC_DISC_STRAD: {buy: 100, sell: 50}
+    MUSIC_DISC_WARD: {buy: 100, sell: 50}
+    MUSIC_DISC_11: {buy: 150, sell: 75}
+    MUSIC_DISC_WAIT: {buy: 100, sell: 50}
+    MUSIC_DISC_OTHERSIDE: {buy: 200, sell: 100}
+    MUSIC_DISC_5: {buy: 200, sell: 100, max-sell: 171}
+    MUSIC_DISC_PIGSTEP: {buy: 300, sell: 150}
+    MUSIC_DISC_RELIC: {buy: 300, sell: 150}
+    MUSIC_DISC_CREATOR: {buy: 200, sell: 100}
+    MUSIC_DISC_CREATOR_MUSIC_BOX: {buy: 200, sell: 100}
+    MUSIC_DISC_PRECIPICE: {buy: 200, sell: 100}
+    GOAT_HORN: {buy: 50, sell: 25}
+    BLACK_BUNDLE: {buy: 14, sell: 7}
+    BLACK_HARNESS: {buy: 75.9, sell: 31.05}
+    BLUE_BUNDLE: {buy: 14, sell: 7}
+    BLUE_HARNESS: {buy: 75.9, sell: 31.05}
+    BROWN_BUNDLE: {buy: 14, sell: 7}
+    BROWN_HARNESS: {buy: 75.9, sell: 31.05}
+    COPPER_AXE: {buy: 35.2, sell: 14.4}
+    COPPER_HOE: {buy: 24.2, sell: 9.9}
+    COPPER_PICKAXE: {buy: 35.2, sell: 14.4}
+    COPPER_SHOVEL: {buy: 13.2, sell: 5.4}
+    CYAN_BUNDLE: {buy: 14, sell: 7}
+    CYAN_HARNESS: {buy: 75.9, sell: 31.05}
+    GRAY_BUNDLE: {buy: 14, sell: 7}
+    GRAY_HARNESS: {buy: 75.9, sell: 31.05}
+    GREEN_BUNDLE: {buy: 14, sell: 7}
+    GREEN_HARNESS: {buy: 75.9, sell: 31.05}
+    LIGHT_BLUE_BUNDLE: {buy: 14, sell: 7}
+    LIGHT_BLUE_HARNESS: {buy: 75.9, sell: 31.05}
+    LIGHT_GRAY_BUNDLE: {buy: 14, sell: 7}
+    LIGHT_GRAY_HARNESS: {buy: 75.9, sell: 31.05}
+    LIME_BUNDLE: {buy: 14, sell: 7}
+    LIME_HARNESS: {buy: 75.9, sell: 31.05}
+    MAGENTA_BUNDLE: {buy: 14, sell: 7}
+    MAGENTA_HARNESS: {buy: 75.9, sell: 31.05}
+    MUSIC_DISC_LAVA_CHICKEN: {buy: 500, sell: 250}
+    MUSIC_DISC_TEARS: {buy: 500, sell: 250}
+    ORANGE_BUNDLE: {buy: 14, sell: 7}
+    ORANGE_HARNESS: {buy: 75.9, sell: 31.05}
+    PALE_OAK_BOAT: {buy: 7.59, sell: 3.1}
+    PALE_OAK_CHEST_BOAT: {buy: 30.35, sell: 12.42}
+    PINK_BUNDLE: {buy: 14, sell: 7}
+    PINK_HARNESS: {buy: 75.9, sell: 31.05}
+    PURPLE_BUNDLE: {buy: 14, sell: 7}
+    PURPLE_HARNESS: {buy: 75.9, sell: 31.05}
+    RED_BUNDLE: {buy: 14, sell: 7}
+    RED_HARNESS: {buy: 75.9, sell: 31.05}
+    WHITE_BUNDLE: {buy: 14, sell: 7}
+    WHITE_HARNESS: {buy: 75.9, sell: 31.05}
+    YELLOW_BUNDLE: {buy: 14, sell: 7}
+    YELLOW_HARNESS: {buy: 75.9, sell: 31.05}
+
+combat:
+  name: 'Combat'
+  icon: DIAMOND_SWORD
+  creative-tab: combat
+  items:
+    WOODEN_SWORD: {buy: 15, sell: 3.57, max-sell: 3.57}
+    STONE_SWORD: {buy: 20, sell: 2.84, max-sell: 2.84}
+    IRON_SWORD: {buy: 60, sell: 30, max-sell: 48.45}
+    GOLDEN_SWORD: {buy: 80, sell: 40, max-sell: 76.95}
+    DIAMOND_SWORD: {buy: 400, sell: 200, max-sell: 285.95}
+    WOODEN_AXE: {buy: 10, sell: 5, max-sell: 5.83}
+    STONE_AXE: {buy: 15, sell: 4.75, max-sell: 4.75}
+    IRON_AXE: {buy: 25, sell: 12.5}
+    GOLDEN_AXE: {buy: 15, sell: 7.5}
+    DIAMOND_AXE: {buy: 120, sell: 60}
+    TRIDENT: {buy: 300, sell: 150}
+    SHIELD: {buy: 50, sell: 25, max-sell: 31.61}
+    BOW: {buy: 50, sell: 17.09, max-sell: 17.09}
+    CROSSBOW: {buy: 80, sell: 40, max-sell: 45.59}
+    ARROW: {buy: 1, sell: 0.5}
+    TIPPED_ARROW: {buy: 10, sell: 5}
+    SPECTRAL_ARROW: {buy: 5, sell: 2.5}
+    LEATHER_HELMET: {buy: 20, sell: 10}
+    CHAINMAIL_HELMET: {buy: 60, sell: 30}
+    IRON_HELMET: {buy: 80, sell: 40}
+    GOLDEN_HELMET: {buy: 100, sell: 50}
+    DIAMOND_HELMET: {buy: 600, sell: 300}
+    TURTLE_HELMET: {buy: 300, sell: 95, max-sell: 95}
+    LEATHER_CHESTPLATE: {buy: 30, sell: 15}
+    CHAINMAIL_CHESTPLATE: {buy: 90, sell: 45}
+    IRON_CHESTPLATE: {buy: 120, sell: 60}
+    GOLDEN_CHESTPLATE: {buy: 150, sell: 75}
+    DIAMOND_CHESTPLATE: {buy: 900, sell: 450}
+    LEATHER_LEGGINGS: {buy: 25, sell: 12.5}
+    CHAINMAIL_LEGGINGS: {buy: 75, sell: 37.5}
+    IRON_LEGGINGS: {buy: 100, sell: 50}
+    GOLDEN_LEGGINGS: {buy: 125, sell: 62.5}
+    DIAMOND_LEGGINGS: {buy: 750, sell: 375}
+    LEATHER_BOOTS: {buy: 20, sell: 10}
+    CHAINMAIL_BOOTS: {buy: 60, sell: 30}
+    IRON_BOOTS: {buy: 80, sell: 40}
+    GOLDEN_BOOTS: {buy: 100, sell: 50}
+    DIAMOND_BOOTS: {buy: 600, sell: 300, max-sell: 570}
+    WOLF_ARMOR: {buy: 200, sell: 100, max-sell: 114}
+    TOTEM_OF_UNDYING: {buy: 1000, sell: 500}
+    END_CRYSTAL: {buy: 80, sell: 40}
+    TNT: {buy: 20, sell: 10}
+    FIREWORK_ROCKET: {buy: 10, sell: 3.48, max-sell: 3.48}
+    SNOWBALL: {buy: 2, sell: 1}
+    EGG: {buy: 3, sell: 1.5}
+    WIND_CHARGE: {buy: 15, sell: 7.12, max-sell: 7.12}
+    OMINOUS_BOTTLE: {buy: 30, sell: 15}
+    'TIPPED_ARROW:water': {buy: 3, sell: 1.5}
+    'TIPPED_ARROW:night_vision': {buy: 25, sell: 12.5}
+    'TIPPED_ARROW:long_night_vision': {buy: 37.5, sell: 18.8}
+    'TIPPED_ARROW:invisibility': {buy: 30, sell: 15}
+    'TIPPED_ARROW:long_invisibility': {buy: 45, sell: 22.5}
+    'TIPPED_ARROW:leaping': {buy: 20, sell: 10}
+    'TIPPED_ARROW:long_leaping': {buy: 30, sell: 15}
+    'TIPPED_ARROW:strong_leaping': {buy: 40, sell: 20}
+    'TIPPED_ARROW:fire_resistance': {buy: 30, sell: 15}
+    'TIPPED_ARROW:long_fire_resistance': {buy: 45, sell: 22.5}
+    'TIPPED_ARROW:swiftness': {buy: 20, sell: 10}
+    'TIPPED_ARROW:long_swiftness': {buy: 30, sell: 15}
+    'TIPPED_ARROW:strong_swiftness': {buy: 40, sell: 20}
+    'TIPPED_ARROW:slowness': {buy: 20, sell: 10}
+    'TIPPED_ARROW:long_slowness': {buy: 30, sell: 15}
+    'TIPPED_ARROW:strong_slowness': {buy: 40, sell: 20}
+    'TIPPED_ARROW:water_breathing': {buy: 25, sell: 12.5}
+    'TIPPED_ARROW:long_water_breathing': {buy: 37.5, sell: 18.8}
+    'TIPPED_ARROW:strength': {buy: 30, sell: 15}
+    'TIPPED_ARROW:long_strength': {buy: 45, sell: 22.5}
+    'TIPPED_ARROW:strong_strength': {buy: 60, sell: 30}
+    'TIPPED_ARROW:healing': {buy: 25, sell: 12.5}
+    'TIPPED_ARROW:strong_healing': {buy: 50, sell: 25}
+    'TIPPED_ARROW:harming': {buy: 20, sell: 10}
+    'TIPPED_ARROW:strong_harming': {buy: 40, sell: 20}
+    'TIPPED_ARROW:regeneration': {buy: 35, sell: 17.5}
+    'TIPPED_ARROW:long_regeneration': {buy: 52.5, sell: 26.3}
+    'TIPPED_ARROW:strong_regeneration': {buy: 70, sell: 35}
+    'TIPPED_ARROW:weakness': {buy: 15, sell: 7.5}
+    'TIPPED_ARROW:long_weakness': {buy: 22.5, sell: 11.3}
+    'TIPPED_ARROW:poison': {buy: 20, sell: 10}
+    'TIPPED_ARROW:long_poison': {buy: 30, sell: 15}
+    'TIPPED_ARROW:strong_poison': {buy: 40, sell: 20}
+    'TIPPED_ARROW:slow_falling': {buy: 25, sell: 12.5}
+    'TIPPED_ARROW:long_slow_falling': {buy: 37.5, sell: 18.8}
+    'TIPPED_ARROW:wind_charged': {buy: 45, sell: 22.5}
+    'TIPPED_ARROW:weaving': {buy: 40, sell: 20}
+    'TIPPED_ARROW:oozing': {buy: 40, sell: 20}
+    'TIPPED_ARROW:infested': {buy: 40, sell: 20}
+    'TIPPED_ARROW:turtle_master': {buy: 40, sell: 20}
+    'TIPPED_ARROW:long_turtle_master': {buy: 60, sell: 30}
+    'TIPPED_ARROW:strong_turtle_master': {buy: 80, sell: 40}
+    COPPER_BOOTS: {buy: 44, sell: 18}
+    COPPER_CHESTPLATE: {buy: 88, sell: 36}
+    COPPER_HELMET: {buy: 55, sell: 22.5}
+    COPPER_HORSE_ARMOR: {buy: 40, sell: 20}
+    COPPER_LEGGINGS: {buy: 77, sell: 31.5}
+    COPPER_NAUTILUS_ARMOR: {buy: 40, sell: 20}
+    COPPER_SPEAR: {buy: 13.2, sell: 5.4}
+    COPPER_SWORD: {buy: 23.1, sell: 9.45}
+    DIAMOND_NAUTILUS_ARMOR: {buy: 400, sell: 200}
+    DIAMOND_SPEAR: {buy: 167.2, sell: 68.4}
+    GOLDEN_NAUTILUS_ARMOR: {buy: 80, sell: 40}
+    GOLDEN_SPEAR: {buy: 46.2, sell: 18.9}
+    IRON_NAUTILUS_ARMOR: {buy: 60, sell: 30}
+    IRON_SPEAR: {buy: 29.7, sell: 12.15}
+    STONE_SPEAR: {buy: 3.3, sell: 1.35}
+    WOODEN_SPEAR: {buy: 3.72, sell: 1.52}
+
+food:
+  name: 'Food&Drinks'
+  icon: GOLDEN_APPLE
+  creative-tab: food_and_drinks
+  items:
+    APPLE: {buy: 5, sell: 2.5}
+    GOLDEN_APPLE: {buy: 100, sell: 50}
+    ENCHANTED_GOLDEN_APPLE: {buy: 2000, sell: 1000}
+    MELON_SLICE: {buy: 3, sell: 1.5}
+    SWEET_BERRIES: {buy: 5, sell: 2.5}
+    GLOW_BERRIES: {buy: 8, sell: 4}
+    CHORUS_FRUIT: {buy: 8, sell: 4}
+    CARROT: {buy: 5, sell: 2.5}
+    GOLDEN_CARROT: {buy: 80, sell: 40, max-sell: 42.75}
+    POTATO: {buy: 3, sell: 1.5}
+    BAKED_POTATO: {buy: 6, sell: 2.84, max-sell: 2.84}
+    POISONOUS_POTATO: {buy: 2, sell: 1}
+    BEETROOT: {buy: 3, sell: 1.5}
+    BEEF: {buy: 8, sell: 4}
+    PORKCHOP: {buy: 8, sell: 4}
+    CHICKEN: {buy: 6, sell: 3}
+    MUTTON: {buy: 7, sell: 3.5}
+    RABBIT: {buy: 6, sell: 3}
+    COD: {buy: 5, sell: 2.5}
+    SALMON: {buy: 6, sell: 3}
+    TROPICAL_FISH: {buy: 8, sell: 4}
+    PUFFERFISH: {buy: 8, sell: 4}
+    SPIDER_EYE: {buy: 5, sell: 2.5}
+    ROTTEN_FLESH: {buy: 1, sell: 0.5}
+    COOKED_BEEF: {buy: 15, sell: 7.5, max-sell: 7.6}
+    COOKED_PORKCHOP: {buy: 15, sell: 7.5, max-sell: 7.6}
+    COOKED_CHICKEN: {buy: 12, sell: 5.69, max-sell: 5.69}
+    COOKED_MUTTON: {buy: 12, sell: 6, max-sell: 6.65}
+    COOKED_RABBIT: {buy: 12, sell: 5.69, max-sell: 5.69}
+    COOKED_COD: {buy: 8, sell: 4, max-sell: 4.75}
+    COOKED_SALMON: {buy: 10, sell: 5, max-sell: 5.69}
+    MUSHROOM_STEW: {buy: 10, sell: 5}
+    BEETROOT_SOUP: {buy: 10, sell: 5}
+    RABBIT_STEW: {buy: 15, sell: 7.5}
+    SUSPICIOUS_STEW: {buy: 10, sell: 5}
+    BREAD: {buy: 8, sell: 4}
+    COOKIE: {buy: 3, sell: 1.3, max-sell: 1.3}
+    PUMPKIN_PIE: {buy: 10, sell: 5, max-sell: 9.5}
+    CAKE: {buy: 25, sell: 12.5}
+    HONEY_BOTTLE: {buy: 15, sell: 7.5, max-sell: 9.97}
+    DRIED_KELP: {buy: 2, sell: 0.52, max-sell: 0.52}
+    MILK_BUCKET: {buy: 20, sell: 10}
+    GLASS_BOTTLE: {buy: 3, sell: 1.5}
+    'POTION:water': {buy: 3, sell: 1.5}
+    'POTION:night_vision': {buy: 25, sell: 12.5}
+    'POTION:long_night_vision': {buy: 37.5, sell: 18.8}
+    'POTION:invisibility': {buy: 30, sell: 15}
+    'POTION:long_invisibility': {buy: 45, sell: 22.5}
+    'POTION:leaping': {buy: 20, sell: 10}
+    'POTION:long_leaping': {buy: 30, sell: 15}
+    'POTION:strong_leaping': {buy: 40, sell: 20}
+    'POTION:fire_resistance': {buy: 30, sell: 15}
+    'POTION:long_fire_resistance': {buy: 45, sell: 22.5}
+    'POTION:swiftness': {buy: 20, sell: 10}
+    'POTION:long_swiftness': {buy: 30, sell: 15}
+    'POTION:strong_swiftness': {buy: 40, sell: 20}
+    'POTION:slowness': {buy: 20, sell: 10}
+    'POTION:long_slowness': {buy: 30, sell: 15}
+    'POTION:strong_slowness': {buy: 40, sell: 20}
+    'POTION:water_breathing': {buy: 25, sell: 12.5}
+    'POTION:long_water_breathing': {buy: 37.5, sell: 18.8}
+    'POTION:strength': {buy: 30, sell: 15}
+    'POTION:long_strength': {buy: 45, sell: 22.5}
+    'POTION:strong_strength': {buy: 60, sell: 30}
+    'POTION:healing': {buy: 25, sell: 12.5}
+    'POTION:strong_healing': {buy: 50, sell: 25}
+    'POTION:harming': {buy: 20, sell: 10}
+    'POTION:strong_harming': {buy: 40, sell: 20}
+    'POTION:regeneration': {buy: 35, sell: 17.5}
+    'POTION:long_regeneration': {buy: 52.5, sell: 26.3}
+    'POTION:strong_regeneration': {buy: 70, sell: 35}
+    'POTION:weakness': {buy: 15, sell: 7.5}
+    'POTION:long_weakness': {buy: 22.5, sell: 11.3}
+    'POTION:poison': {buy: 20, sell: 10}
+    'POTION:long_poison': {buy: 30, sell: 15}
+    'POTION:strong_poison': {buy: 40, sell: 20}
+    'POTION:slow_falling': {buy: 25, sell: 12.5}
+    'POTION:long_slow_falling': {buy: 37.5, sell: 18.8}
+    'POTION:wind_charged': {buy: 45, sell: 22.5}
+    'POTION:weaving': {buy: 40, sell: 20}
+    'POTION:oozing': {buy: 40, sell: 20}
+    'POTION:infested': {buy: 40, sell: 20}
+    'POTION:turtle_master': {buy: 40, sell: 20}
+    'POTION:long_turtle_master': {buy: 60, sell: 30}
+    'POTION:strong_turtle_master': {buy: 80, sell: 40}
+    'SPLASH_POTION:water': {buy: 3, sell: 1.5}
+    'SPLASH_POTION:night_vision': {buy: 30, sell: 15}
+    'SPLASH_POTION:long_night_vision': {buy: 45, sell: 22.5}
+    'SPLASH_POTION:invisibility': {buy: 36, sell: 18}
+    'SPLASH_POTION:long_invisibility': {buy: 54, sell: 27}
+    'SPLASH_POTION:leaping': {buy: 24, sell: 12}
+    'SPLASH_POTION:long_leaping': {buy: 36, sell: 18}
+    'SPLASH_POTION:strong_leaping': {buy: 48, sell: 24}
+    'SPLASH_POTION:fire_resistance': {buy: 36, sell: 18}
+    'SPLASH_POTION:long_fire_resistance': {buy: 54, sell: 27}
+    'SPLASH_POTION:swiftness': {buy: 24, sell: 12}
+    'SPLASH_POTION:long_swiftness': {buy: 36, sell: 18}
+    'SPLASH_POTION:strong_swiftness': {buy: 48, sell: 24}
+    'SPLASH_POTION:slowness': {buy: 24, sell: 12}
+    'SPLASH_POTION:long_slowness': {buy: 36, sell: 18}
+    'SPLASH_POTION:strong_slowness': {buy: 48, sell: 24}
+    'SPLASH_POTION:water_breathing': {buy: 30, sell: 15}
+    'SPLASH_POTION:long_water_breathing': {buy: 45, sell: 22.5}
+    'SPLASH_POTION:strength': {buy: 36, sell: 18}
+    'SPLASH_POTION:long_strength': {buy: 54, sell: 27}
+    'SPLASH_POTION:strong_strength': {buy: 72, sell: 36}
+    'SPLASH_POTION:healing': {buy: 30, sell: 15}
+    'SPLASH_POTION:strong_healing': {buy: 60, sell: 30}
+    'SPLASH_POTION:harming': {buy: 24, sell: 12}
+    'SPLASH_POTION:strong_harming': {buy: 48, sell: 24}
+    'SPLASH_POTION:regeneration': {buy: 42, sell: 21}
+    'SPLASH_POTION:long_regeneration': {buy: 63, sell: 31.5}
+    'SPLASH_POTION:strong_regeneration': {buy: 84, sell: 42}
+    'SPLASH_POTION:weakness': {buy: 18, sell: 9}
+    'SPLASH_POTION:long_weakness': {buy: 27, sell: 13.5}
+    'SPLASH_POTION:poison': {buy: 24, sell: 12}
+    'SPLASH_POTION:long_poison': {buy: 36, sell: 18}
+    'SPLASH_POTION:strong_poison': {buy: 48, sell: 24}
+    'SPLASH_POTION:slow_falling': {buy: 30, sell: 15}
+    'SPLASH_POTION:long_slow_falling': {buy: 45, sell: 22.5}
+    'SPLASH_POTION:wind_charged': {buy: 54, sell: 27}
+    'SPLASH_POTION:weaving': {buy: 48, sell: 24}
+    'SPLASH_POTION:oozing': {buy: 48, sell: 24}
+    'SPLASH_POTION:infested': {buy: 48, sell: 24}
+    'SPLASH_POTION:turtle_master': {buy: 48, sell: 24}
+    'SPLASH_POTION:long_turtle_master': {buy: 72, sell: 36}
+    'SPLASH_POTION:strong_turtle_master': {buy: 96, sell: 48}
+    'LINGERING_POTION:water': {buy: 3, sell: 1.5}
+    'LINGERING_POTION:night_vision': {buy: 37.5, sell: 18.8}
+    'LINGERING_POTION:long_night_vision': {buy: 56.3, sell: 28.1}
+    'LINGERING_POTION:invisibility': {buy: 45, sell: 22.5}
+    'LINGERING_POTION:long_invisibility': {buy: 67.5, sell: 33.8}
+    'LINGERING_POTION:leaping': {buy: 30, sell: 15}
+    'LINGERING_POTION:long_leaping': {buy: 45, sell: 22.5}
+    'LINGERING_POTION:strong_leaping': {buy: 60, sell: 30}
+    'LINGERING_POTION:fire_resistance': {buy: 45, sell: 22.5}
+    'LINGERING_POTION:long_fire_resistance': {buy: 67.5, sell: 33.8}
+    'LINGERING_POTION:swiftness': {buy: 30, sell: 15}
+    'LINGERING_POTION:long_swiftness': {buy: 45, sell: 22.5}
+    'LINGERING_POTION:strong_swiftness': {buy: 60, sell: 30}
+    'LINGERING_POTION:slowness': {buy: 30, sell: 15}
+    'LINGERING_POTION:long_slowness': {buy: 45, sell: 22.5}
+    'LINGERING_POTION:strong_slowness': {buy: 60, sell: 30}
+    'LINGERING_POTION:water_breathing': {buy: 37.5, sell: 18.8}
+    'LINGERING_POTION:long_water_breathing': {buy: 56.3, sell: 28.1}
+    'LINGERING_POTION:strength': {buy: 45, sell: 22.5}
+    'LINGERING_POTION:long_strength': {buy: 67.5, sell: 33.8}
+    'LINGERING_POTION:strong_strength': {buy: 90, sell: 45}
+    'LINGERING_POTION:healing': {buy: 37.5, sell: 18.8}
+    'LINGERING_POTION:strong_healing': {buy: 75, sell: 37.5}
+    'LINGERING_POTION:harming': {buy: 30, sell: 15}
+    'LINGERING_POTION:strong_harming': {buy: 60, sell: 30}
+    'LINGERING_POTION:regeneration': {buy: 52.5, sell: 26.3}
+    'LINGERING_POTION:long_regeneration': {buy: 78.8, sell: 39.4}
+    'LINGERING_POTION:strong_regeneration': {buy: 105, sell: 52.5}
+    'LINGERING_POTION:weakness': {buy: 22.5, sell: 11.3}
+    'LINGERING_POTION:long_weakness': {buy: 33.8, sell: 16.9}
+    'LINGERING_POTION:poison': {buy: 30, sell: 15}
+    'LINGERING_POTION:long_poison': {buy: 45, sell: 22.5}
+    'LINGERING_POTION:strong_poison': {buy: 60, sell: 30}
+    'LINGERING_POTION:slow_falling': {buy: 37.5, sell: 18.8}
+    'LINGERING_POTION:long_slow_falling': {buy: 56.3, sell: 28.1}
+    'LINGERING_POTION:wind_charged': {buy: 67.5, sell: 33.8}
+    'LINGERING_POTION:weaving': {buy: 60, sell: 30}
+    'LINGERING_POTION:oozing': {buy: 60, sell: 30}
+    'LINGERING_POTION:infested': {buy: 60, sell: 30}
+    'LINGERING_POTION:turtle_master': {buy: 60, sell: 30}
+    'LINGERING_POTION:long_turtle_master': {buy: 90, sell: 45}
+    'LINGERING_POTION:strong_turtle_master': {buy: 120, sell: 60}
+
+ingredients:
+  name: 'Ingredients'
+  icon: IRON_INGOT
+  creative-tab: ingredients
+  items:
+    COAL: {buy: 8, sell: 4, max-sell: 7.38}
+    CHARCOAL: {buy: 6, sell: 3, max-sell: 4.75}
+    RAW_IRON: {buy: 20, sell: 10, max-sell: 19}
+    RAW_GOLD: {buy: 35, sell: 17.5, max-sell: 33.77}
+    RAW_COPPER: {buy: 8, sell: 4}
+    IRON_INGOT: {buy: 25, sell: 12.5, max-sell: 19}
+    GOLD_INGOT: {buy: 40, sell: 20, max-sell: 28.5}
+    COPPER_INGOT: {buy: 10, sell: 5, max-sell: 7.6}
+    IRON_NUGGET: {buy: 3, sell: 1.5, max-sell: 2.63}
+    GOLD_NUGGET: {buy: 5, sell: 2.5, max-sell: 4.22}
+    DIAMOND: {buy: 150, sell: 75, max-sell: 95}
+    EMERALD: {buy: 100, sell: 50, max-sell: 76}
+    LAPIS_LAZULI: {buy: 12, sell: 6, max-sell: 10.55}
+    REDSTONE: {buy: 2, sell: 1}
+    QUARTZ: {buy: 8, sell: 4}
+    AMETHYST_SHARD: {buy: 8, sell: 4}
+    ECHO_SHARD: {buy: 100, sell: 50}
+    PRISMARINE_SHARD: {buy: 10, sell: 5}
+    PRISMARINE_CRYSTALS: {buy: 15, sell: 7.5}
+    ENDER_PEARL: {buy: 30, sell: 15}
+    ENDER_EYE: {buy: 40, sell: 20}
+    BLAZE_ROD: {buy: 30, sell: 15}
+    BLAZE_POWDER: {buy: 15, sell: 7.5, max-sell: 14.25}
+    MAGMA_CREAM: {buy: 20, sell: 10}
+    SLIME_BALL: {buy: 10, sell: 4.22, max-sell: 4.22}
+    FERMENTED_SPIDER_EYE: {buy: 15, sell: 7.5, max-sell: 12.35}
+    GLISTERING_MELON_SLICE: {buy: 25, sell: 12.5}
+    GHAST_TEAR: {buy: 30, sell: 15}
+    RABBIT_FOOT: {buy: 25, sell: 12.5}
+    DRAGON_BREATH: {buy: 100, sell: 50}
+    BONE: {buy: 8, sell: 4}
+    BONE_MEAL: {buy: 3, sell: 1.05, max-sell: 1.05}
+    STRING: {buy: 5, sell: 2.5}
+    FEATHER: {buy: 5, sell: 2.5}
+    LEATHER: {buy: 15, sell: 7.5}
+    INK_SAC: {buy: 5, sell: 2.5}
+    GLOW_INK_SAC: {buy: 10, sell: 5}
+    RABBIT_HIDE: {buy: 8, sell: 4}
+    TURTLE_SCUTE: {buy: 20, sell: 10}
+    ARMADILLO_SCUTE: {buy: 20, sell: 10}
+    NAUTILUS_SHELL: {buy: 50, sell: 25}
+    HEART_OF_THE_SEA: {buy: 500, sell: 250}
+    FLINT: {buy: 5, sell: 2.5}
+    OBSIDIAN: {buy: 30, sell: 15}
+    CRYING_OBSIDIAN: {buy: 40, sell: 20}
+    WHEAT_SEEDS: {buy: 2, sell: 1}
+    PUMPKIN_SEEDS: {buy: 3, sell: 0.95, max-sell: 0.95}
+    MELON_SEEDS: {buy: 3, sell: 1.5, max-sell: 2.84}
+    BEETROOT_SEEDS: {buy: 2, sell: 1}
+    TORCHFLOWER_SEEDS: {buy: 10, sell: 5}
+    PITCHER_POD: {buy: 10, sell: 5}
+    NETHER_WART: {buy: 5, sell: 2.5}
+    WHEAT: {buy: 3, sell: 1.5}
+    SUGAR: {buy: 3, sell: 1.5, max-sell: 1.9}
+    COCOA_BEANS: {buy: 5, sell: 2.5}
+    WHITE_DYE: {buy: 4, sell: 2, max-sell: 2.84}
+    LIGHT_GRAY_DYE: {buy: 4, sell: 1.9, max-sell: 1.9}
+    GRAY_DYE: {buy: 4, sell: 2, max-sell: 3.8}
+    BLACK_DYE: {buy: 4, sell: 2}
+    BROWN_DYE: {buy: 4, sell: 2}
+    RED_DYE: {buy: 4, sell: 1.9, max-sell: 1.9}
+    ORANGE_DYE: {buy: 4, sell: 1.9, max-sell: 1.9}
+    YELLOW_DYE: {buy: 4, sell: 1.9, max-sell: 1.9}
+    LIME_DYE: {buy: 4, sell: 2, max-sell: 3.8}
+    GREEN_DYE: {buy: 4, sell: 2, max-sell: 2.84}
+    CYAN_DYE: {buy: 4, sell: 2, max-sell: 3.8}
+    LIGHT_BLUE_DYE: {buy: 4, sell: 2, max-sell: 2.84}
+    BLUE_DYE: {buy: 4, sell: 1.9, max-sell: 1.9}
+    PURPLE_DYE: {buy: 4, sell: 2, max-sell: 3.8}
+    MAGENTA_DYE: {buy: 4, sell: 1.9, max-sell: 1.9}
+    PINK_DYE: {buy: 4, sell: 1.9, max-sell: 1.9}
+    GUNPOWDER: {buy: 10, sell: 5}
+    GLOWSTONE_DUST: {buy: 10, sell: 5}
+    PHANTOM_MEMBRANE: {buy: 30, sell: 15}
+    PAPER: {buy: 1, sell: 0.5}
+    BOOK: {buy: 3, sell: 1.5}
+    WRITTEN_BOOK: {buy: 10, sell: 5}
+    WRITABLE_BOOK: {buy: 10, sell: 5}
+    ENCHANTED_BOOK: {buy: 20, sell: 10}
+    MAP: {buy: 5, sell: 2.5}
+    FIREWORK_STAR: {buy: 10, sell: 5}
+    FIREWORK_ROCKET: {buy: 10, sell: 3.48, max-sell: 3.48}
+    NETHERITE_UPGRADE_SMITHING_TEMPLATE: {buy: 500, sell: 250}
+    SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 50, sell: 25}
+    DUNE_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 50, sell: 25}
+    COAST_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 50, sell: 25}
+    WILD_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 50, sell: 25}
+    WARD_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 80, sell: 40}
+    EYE_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 80, sell: 40}
+    VEX_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 50, sell: 25}
+    TIDE_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 100, sell: 50}
+    SNOUT_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 50, sell: 25}
+    RIB_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 80, sell: 40}
+    SPIRE_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 50, sell: 25}
+    WAYFINDER_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 80, sell: 40}
+    SHAPER_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 80, sell: 40}
+    SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 500, sell: 250}
+    RAISER_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 80, sell: 40}
+    HOST_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 80, sell: 40}
+    FLOW_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 200, sell: 100}
+    BOLT_ARMOR_TRIM_SMITHING_TEMPLATE: {buy: 200, sell: 100}
+    ANGLER_POTTERY_SHERD: {buy: 20, sell: 10}
+    ARCHER_POTTERY_SHERD: {buy: 20, sell: 10}
+    ARMS_UP_POTTERY_SHERD: {buy: 20, sell: 10}
+    BLADE_POTTERY_SHERD: {buy: 20, sell: 10}
+    BREWER_POTTERY_SHERD: {buy: 20, sell: 10}
+    BURN_POTTERY_SHERD: {buy: 20, sell: 10}
+    DANGER_POTTERY_SHERD: {buy: 20, sell: 10}
+    EXPLORER_POTTERY_SHERD: {buy: 20, sell: 10}
+    FRIEND_POTTERY_SHERD: {buy: 20, sell: 10}
+    GUSTER_POTTERY_SHERD: {buy: 20, sell: 10}
+    HEART_POTTERY_SHERD: {buy: 20, sell: 10}
+    HEARTBREAK_POTTERY_SHERD: {buy: 20, sell: 10}
+    HOWL_POTTERY_SHERD: {buy: 20, sell: 10}
+    MINER_POTTERY_SHERD: {buy: 20, sell: 10}
+    MOURNER_POTTERY_SHERD: {buy: 20, sell: 10}
+    PLENTY_POTTERY_SHERD: {buy: 20, sell: 10}
+    PRIZE_POTTERY_SHERD: {buy: 20, sell: 10}
+    SHEAF_POTTERY_SHERD: {buy: 20, sell: 10}
+    SHELTER_POTTERY_SHERD: {buy: 20, sell: 10}
+    SKULL_POTTERY_SHERD: {buy: 20, sell: 10}
+    SNORT_POTTERY_SHERD: {buy: 20, sell: 10}
+    FLOW_POTTERY_SHERD: {buy: 20, sell: 10}
+    SCRAPE_POTTERY_SHERD: {buy: 20, sell: 10}
+    FLOW_BANNER_PATTERN: {buy: 30, sell: 15}
+    GUSTER_BANNER_PATTERN: {buy: 30, sell: 15}
+    GLOBE_BANNER_PATTERN: {buy: 30, sell: 15}
+    FIELD_MASONED_BANNER_PATTERN: {buy: 30, sell: 8.54, max-sell: 8.54}
+    BORDURE_INDENTED_BANNER_PATTERN: {buy: 30, sell: 3.8, max-sell: 3.8}
+    DISC_FRAGMENT_5: {buy: 20, sell: 10}
+    NETHER_STAR: {buy: 5000, sell: 2500}
+    TOTEM_OF_UNDYING: {buy: 1000, sell: 500}
+    'ENCHANTED_BOOK:protection_1': {buy: 20, sell: 10}
+    'ENCHANTED_BOOK:protection_2': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:protection_3': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:protection_4': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:fire_protection_1': {buy: 20, sell: 10}
+    'ENCHANTED_BOOK:fire_protection_2': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:fire_protection_3': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:fire_protection_4': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:feather_falling_1': {buy: 20, sell: 10}
+    'ENCHANTED_BOOK:feather_falling_2': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:feather_falling_3': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:feather_falling_4': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:blast_protection_1': {buy: 20, sell: 10}
+    'ENCHANTED_BOOK:blast_protection_2': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:blast_protection_3': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:blast_protection_4': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:projectile_protection_1': {buy: 20, sell: 10}
+    'ENCHANTED_BOOK:projectile_protection_2': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:projectile_protection_3': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:projectile_protection_4': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:respiration_1': {buy: 25, sell: 12.5}
+    'ENCHANTED_BOOK:respiration_2': {buy: 50, sell: 25}
+    'ENCHANTED_BOOK:respiration_3': {buy: 75, sell: 37.5}
+    'ENCHANTED_BOOK:aqua_affinity_1': {buy: 30, sell: 15}
+    'ENCHANTED_BOOK:thorns_1': {buy: 25, sell: 12.5}
+    'ENCHANTED_BOOK:thorns_2': {buy: 50, sell: 25}
+    'ENCHANTED_BOOK:thorns_3': {buy: 75, sell: 37.5}
+    'ENCHANTED_BOOK:depth_strider_1': {buy: 25, sell: 12.5}
+    'ENCHANTED_BOOK:depth_strider_2': {buy: 50, sell: 25}
+    'ENCHANTED_BOOK:depth_strider_3': {buy: 75, sell: 37.5}
+    'ENCHANTED_BOOK:frost_walker_1': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:frost_walker_2': {buy: 120, sell: 60}
+    'ENCHANTED_BOOK:binding_curse_1': {buy: 5, sell: 2.5}
+    'ENCHANTED_BOOK:soul_speed_1': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:soul_speed_2': {buy: 120, sell: 60}
+    'ENCHANTED_BOOK:soul_speed_3': {buy: 180, sell: 90}
+    'ENCHANTED_BOOK:swift_sneak_1': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:swift_sneak_2': {buy: 160, sell: 80}
+    'ENCHANTED_BOOK:swift_sneak_3': {buy: 240, sell: 120}
+    'ENCHANTED_BOOK:sharpness_1': {buy: 25, sell: 12.5}
+    'ENCHANTED_BOOK:sharpness_2': {buy: 50, sell: 25}
+    'ENCHANTED_BOOK:sharpness_3': {buy: 75, sell: 37.5}
+    'ENCHANTED_BOOK:sharpness_4': {buy: 100, sell: 50}
+    'ENCHANTED_BOOK:sharpness_5': {buy: 125, sell: 62.5}
+    'ENCHANTED_BOOK:smite_1': {buy: 20, sell: 10}
+    'ENCHANTED_BOOK:smite_2': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:smite_3': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:smite_4': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:smite_5': {buy: 100, sell: 50}
+    'ENCHANTED_BOOK:bane_of_arthropods_1': {buy: 20, sell: 10}
+    'ENCHANTED_BOOK:bane_of_arthropods_2': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:bane_of_arthropods_3': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:bane_of_arthropods_4': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:bane_of_arthropods_5': {buy: 100, sell: 50}
+    'ENCHANTED_BOOK:knockback_1': {buy: 20, sell: 10}
+    'ENCHANTED_BOOK:knockback_2': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:fire_aspect_1': {buy: 25, sell: 12.5}
+    'ENCHANTED_BOOK:fire_aspect_2': {buy: 50, sell: 25}
+    'ENCHANTED_BOOK:looting_1': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:looting_2': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:looting_3': {buy: 120, sell: 60}
+    'ENCHANTED_BOOK:sweeping_edge_1': {buy: 30, sell: 15}
+    'ENCHANTED_BOOK:sweeping_edge_2': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:sweeping_edge_3': {buy: 90, sell: 45}
+    'ENCHANTED_BOOK:efficiency_1': {buy: 15, sell: 7.5}
+    'ENCHANTED_BOOK:efficiency_2': {buy: 30, sell: 15}
+    'ENCHANTED_BOOK:efficiency_3': {buy: 45, sell: 22.5}
+    'ENCHANTED_BOOK:efficiency_4': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:efficiency_5': {buy: 75, sell: 37.5}
+    'ENCHANTED_BOOK:silk_touch_1': {buy: 160, sell: 80}
+    'ENCHANTED_BOOK:fortune_1': {buy: 50, sell: 25}
+    'ENCHANTED_BOOK:fortune_2': {buy: 100, sell: 50}
+    'ENCHANTED_BOOK:fortune_3': {buy: 150, sell: 75}
+    'ENCHANTED_BOOK:unbreaking_1': {buy: 30, sell: 15}
+    'ENCHANTED_BOOK:unbreaking_2': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:unbreaking_3': {buy: 90, sell: 45}
+    'ENCHANTED_BOOK:luck_of_the_sea_1': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:luck_of_the_sea_2': {buy: 120, sell: 60}
+    'ENCHANTED_BOOK:luck_of_the_sea_3': {buy: 180, sell: 90}
+    'ENCHANTED_BOOK:lure_1': {buy: 25, sell: 12.5}
+    'ENCHANTED_BOOK:lure_2': {buy: 50, sell: 25}
+    'ENCHANTED_BOOK:lure_3': {buy: 75, sell: 37.5}
+    'ENCHANTED_BOOK:impaling_1': {buy: 25, sell: 12.5}
+    'ENCHANTED_BOOK:impaling_2': {buy: 50, sell: 25}
+    'ENCHANTED_BOOK:impaling_3': {buy: 75, sell: 37.5}
+    'ENCHANTED_BOOK:impaling_4': {buy: 100, sell: 50}
+    'ENCHANTED_BOOK:impaling_5': {buy: 125, sell: 62.5}
+    'ENCHANTED_BOOK:loyalty_1': {buy: 30, sell: 15}
+    'ENCHANTED_BOOK:loyalty_2': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:loyalty_3': {buy: 90, sell: 45}
+    'ENCHANTED_BOOK:channeling_1': {buy: 120, sell: 60}
+    'ENCHANTED_BOOK:riptide_1': {buy: 35, sell: 17.5}
+    'ENCHANTED_BOOK:riptide_2': {buy: 70, sell: 35}
+    'ENCHANTED_BOOK:riptide_3': {buy: 105, sell: 52.5}
+    'ENCHANTED_BOOK:power_1': {buy: 20, sell: 10}
+    'ENCHANTED_BOOK:power_2': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:power_3': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:power_4': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:power_5': {buy: 100, sell: 50}
+    'ENCHANTED_BOOK:punch_1': {buy: 20, sell: 10}
+    'ENCHANTED_BOOK:punch_2': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:flame_1': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:infinity_1': {buy: 200, sell: 100}
+    'ENCHANTED_BOOK:multishot_1': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:quick_charge_1': {buy: 25, sell: 12.5}
+    'ENCHANTED_BOOK:quick_charge_2': {buy: 50, sell: 25}
+    'ENCHANTED_BOOK:quick_charge_3': {buy: 75, sell: 37.5}
+    'ENCHANTED_BOOK:piercing_1': {buy: 20, sell: 10}
+    'ENCHANTED_BOOK:piercing_2': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:piercing_3': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:piercing_4': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:mending_1': {buy: 300, sell: 150}
+    'ENCHANTED_BOOK:vanishing_curse_1': {buy: 5, sell: 2.5}
+    'ENCHANTED_BOOK:wind_burst_1': {buy: 120, sell: 60}
+    'ENCHANTED_BOOK:wind_burst_2': {buy: 240, sell: 120}
+    'ENCHANTED_BOOK:wind_burst_3': {buy: 360, sell: 180}
+    'ENCHANTED_BOOK:breach_1': {buy: 40, sell: 20}
+    'ENCHANTED_BOOK:breach_2': {buy: 80, sell: 40}
+    'ENCHANTED_BOOK:breach_3': {buy: 120, sell: 60}
+    'ENCHANTED_BOOK:breach_4': {buy: 160, sell: 80}
+    'ENCHANTED_BOOK:density_1': {buy: 30, sell: 15}
+    'ENCHANTED_BOOK:density_2': {buy: 60, sell: 30}
+    'ENCHANTED_BOOK:density_3': {buy: 90, sell: 45}
+    'ENCHANTED_BOOK:density_4': {buy: 120, sell: 60}
+    'ENCHANTED_BOOK:density_5': {buy: 150, sell: 75}
+    'ENCHANTED_BOOK:lunge_1': {buy: 35, sell: 17.5}
+    'ENCHANTED_BOOK:lunge_2': {buy: 70, sell: 35}
+    'ENCHANTED_BOOK:lunge_3': {buy: 105, sell: 52.5}
+    BLUE_EGG: {buy: 3, sell: 1.5}
+    BOWL: {buy: 1, sell: 0.5, max-sell: 0.98}
+    BREEZE_ROD: {buy: 30, sell: 15}
+    BRICK: {buy: 2.2, sell: 0.9}
+    BROWN_EGG: {buy: 3, sell: 1.5}
+    CLAY_BALL: {buy: 2, sell: 1}
+    COPPER_NUGGET: {buy: 1.22, sell: 0.5}
+    CREEPER_BANNER_PATTERN: {buy: 100, sell: 38.94, max-sell: 38.94}
+    EXPERIENCE_BOTTLE: {buy: 30, sell: 15}
+    FIRE_CHARGE: {buy: 12.1, sell: 4.95}
+    FLOWER_BANNER_PATTERN: {buy: 10, sell: 2.84, max-sell: 2.84}
+    HONEYCOMB: {buy: 5, sell: 2.5}
+    MOJANG_BANNER_PATTERN: {buy: 200, sell: 100}
+    NETHER_BRICK: {buy: 2.2, sell: 0.9}
+    PIGLIN_BANNER_PATTERN: {buy: 100, sell: 50}
+    POPPED_CHORUS_FRUIT: {buy: 8.8, sell: 3.6}
+    RESIN_CLUMP: {buy: 4, sell: 2}
+    SHULKER_SHELL: {buy: 100, sell: 50}
+    SKULL_BANNER_PATTERN: {buy: 100, sell: 50, max-sell: 76.95}
+    STICK: {buy: 1, sell: 0.5, max-sell: 0.65}
+
+spawners:
+  name: 'Spawners'
+  icon: CREEPER_SPAWN_EGG
+  creative-tab: none
+  items:
+    "SPAWNER:ZOMBIE": {buy: 1000000, sell: 0}
+    "SPAWNER:SKELETON": {buy: 1000000, sell: 0}
+    "SPAWNER:SPIDER": {buy: 1000000, sell: 0}
+    "SPAWNER:CAVE_SPIDER": {buy: 1000000, sell: 0}
+    "SPAWNER:SILVERFISH": {buy: 1000000, sell: 0}
+    "SPAWNER:ENDERMITE": {buy: 1000000, sell: 0}
+    "SPAWNER:CHICKEN": {buy: 1000000, sell: 0}
+    "SPAWNER:COW": {buy: 1000000, sell: 0}
+    "SPAWNER:PIG": {buy: 1000000, sell: 0}
+    "SPAWNER:SHEEP": {buy: 1000000, sell: 0}
+    "SPAWNER:RABBIT": {buy: 1000000, sell: 0}
+    "SPAWNER:SQUID": {buy: 1000000, sell: 0}
+    "SPAWNER:GLOW_SQUID": {buy: 1000000, sell: 0}
+    "SPAWNER:COD": {buy: 1000000, sell: 0}
+    "SPAWNER:SALMON": {buy: 1000000, sell: 0}
+    "SPAWNER:PUFFERFISH": {buy: 1000000, sell: 0}
+    "SPAWNER:TROPICAL_FISH": {buy: 1000000, sell: 0}
+    "SPAWNER:ARMADILLO": {buy: 1000000, sell: 0}
+    "SPAWNER:BAT": {buy: 1000000, sell: 0}
+    "SPAWNER:FROG": {buy: 1000000, sell: 0}
+    "SPAWNER:TADPOLE": {buy: 1000000, sell: 0}
+    "SPAWNER:CREEPER": {buy: 5000000, sell: 0}
+    "SPAWNER:ENDERMAN": {buy: 5000000, sell: 0}
+    "SPAWNER:SLIME": {buy: 5000000, sell: 0}
+    "SPAWNER:WITCH": {buy: 5000000, sell: 0}
+    "SPAWNER:DROWNED": {buy: 5000000, sell: 0}
+    "SPAWNER:HUSK": {buy: 5000000, sell: 0}
+    "SPAWNER:STRAY": {buy: 5000000, sell: 0}
+    "SPAWNER:BOGGED": {buy: 5000000, sell: 0}
+    "SPAWNER:PILLAGER": {buy: 5000000, sell: 0}
+    "SPAWNER:VEX": {buy: 5000000, sell: 0}
+    "SPAWNER:VINDICATOR": {buy: 5000000, sell: 0}
+    "SPAWNER:PHANTOM": {buy: 5000000, sell: 0}
+    "SPAWNER:ZOGLIN": {buy: 5000000, sell: 0}
+    "SPAWNER:MAGMA_CUBE": {buy: 5000000, sell: 0}
+    "SPAWNER:HOGLIN": {buy: 5000000, sell: 0}
+    "SPAWNER:STRIDER": {buy: 5000000, sell: 0}
+    "SPAWNER:GOAT": {buy: 5000000, sell: 0}
+    "SPAWNER:CAT": {buy: 5000000, sell: 0}
+    "SPAWNER:WOLF": {buy: 5000000, sell: 0}
+    "SPAWNER:FOX": {buy: 5000000, sell: 0}
+    "SPAWNER:OCELOT": {buy: 5000000, sell: 0}
+    "SPAWNER:PANDA": {buy: 5000000, sell: 0}
+    "SPAWNER:POLAR_BEAR": {buy: 5000000, sell: 0}
+    "SPAWNER:TURTLE": {buy: 5000000, sell: 0}
+    "SPAWNER:BEE": {buy: 5000000, sell: 0}
+    "SPAWNER:DONKEY": {buy: 5000000, sell: 0}
+    "SPAWNER:MULE": {buy: 5000000, sell: 0}
+    "SPAWNER:LLAMA": {buy: 5000000, sell: 0}
+    "SPAWNER:TRADER_LLAMA": {buy: 5000000, sell: 0}
+    "SPAWNER:ZOMBIFIED_PIGLIN": {buy: 5000000, sell: 0}
+    "SPAWNER:PIGLIN": {buy: 5000000, sell: 0}
+    "SPAWNER:SNIFFER": {buy: 5000000, sell: 0}
+    "SPAWNER:CAMEL": {buy: 5000000, sell: 0}
+    "SPAWNER:ALLAY": {buy: 5000000, sell: 0}
+    "SPAWNER:AXOLOTL": {buy: 5000000, sell: 0}
+    "SPAWNER:BLAZE": {buy: 25000000, sell: 0}
+    "SPAWNER:GHAST": {buy: 25000000, sell: 0}
+    "SPAWNER:GUARDIAN": {buy: 25000000, sell: 0}
+    "SPAWNER:BREEZE": {buy: 25000000, sell: 0}
+    "SPAWNER:EVOKER": {buy: 25000000, sell: 0}
+    "SPAWNER:RAVAGER": {buy: 25000000, sell: 0}
+    "SPAWNER:SHULKER": {buy: 25000000, sell: 0}
+    "SPAWNER:WITHER_SKELETON": {buy: 25000000, sell: 0}
+    "SPAWNER:HORSE": {buy: 25000000, sell: 0}
+    "SPAWNER:MOOSHROOM": {buy: 25000000, sell: 0}
+    "SPAWNER:PIGLIN_BRUTE": {buy: 25000000, sell: 0}
+    "SPAWNER:DOLPHIN": {buy: 25000000, sell: 0}
+    "SPAWNER:VILLAGER": {buy: 25000000, sell: 0}
+    "SPAWNER:WANDERING_TRADER": {buy: 25000000, sell: 0}
+    "SPAWNER:SKELETON_HORSE": {buy: 25000000, sell: 0}
+    "SPAWNER:ZOMBIE_HORSE": {buy: 25000000, sell: 0}
+    "SPAWNER:PARROT": {buy: 25000000, sell: 0}
+    "SPAWNER:ELDER_GUARDIAN": {buy: 100000000, sell: 0}
+    "SPAWNER:IRON_GOLEM": {buy: 100000000, sell: 0}
+    "SPAWNER:SNOW_GOLEM": {buy: 100000000, sell: 0}
+    "SPAWNER:WARDEN": {buy: 100000000, sell: 0}
+
+# Fishing spawners (opened from /spawners -> Fishing Spawners). Buy-only, no sell price.
+fishing_spawners:
+  name: 'Fishing Spawners'
+  icon: FISHING_ROD
+  creative-tab: none
+  items:
+    "FISHING_SPAWNER:GARBAGE": {buy: 1000000, sell: 0}
+    "FISHING_SPAWNER:FISH": {buy: 5000000, sell: 0}
+    "FISHING_SPAWNER:TREASURE": {buy: 25000000, sell: 0}
+    "FISHING_SPAWNER:COMBINED": {buy: 50000000, sell: 0}
+
+# Sell prices for spawner drops that have no shop entry. Hidden (nothing here is for sale).
+# Spawner auto-sell, the storage "estimated value", /sell and /worth all read the "sell" values of this file.
+spawner_drops:
+  name: 'Spawner Drops'
+  icon: BARRIER
+  creative-tab: none
+  items:
+    STICK: {sell: 0.5}
+    BOWL: {sell: 0.5}
+    LILY_PAD: {sell: 1}
+    BREEZE_ROD: {sell: 15}
+    SHULKER_SHELL: {sell: 50}
+    TURTLE_SCUTE: {sell: 10}

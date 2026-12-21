@@ -1,0 +1,108 @@
+economy:
+  max-balance: 5000000000000.0
+  starting-balance: 1000.0
+  tax-enabled: true
+  pay-tax: 0.05
+  confirm-above: 1000000.0
+  # UUID or player name that receives all tax. Leave empty to burn tax (remove from circulation).
+  tax-account: ""
+  # Extra sell price for ranks (permissions economy.sell.vip / economy.sell.mvp).
+  # The bonus is limited so a sold item never pays more than it costs to buy or craft.
+  sell-multipliers:
+    vip: 1.5
+    mvp: 2.0
+
+spawners:
+  max-mob-stack: 1000000
+  max-fishing-stack: 3
+  allow-upgrades: true
+  max-speed-multiplier: 3
+  upgrade-cost: 50000000.0
+  explosion-proof: true
+  cycle-seconds: 15
+  mobs-per-cycle: 1
+  catches-per-cycle: 1
+  # Require the player to be the spawner owner to open its GUI, take items or upgrade it.
+  # Breaking a spawner always needs the owner (or economy.spawners.bypass-owner).
+  owner-only: true
+  # Drop delay (in ticks) on broken spawner items so the breaker picks them up first.
+  break-pickup-delay-ticks: 40
+
+daily:
+  base-reward: 1000
+
+playtime:
+  # Reward after this many ACTIVE minutes. AFK minutes do not count.
+  interval-minutes: 60
+  # A player counts as AFK after this many minutes without moving, chatting or using commands.
+  afk-timeout-minutes: 5
+  min-reward: 500
+  max-reward: 10000
+
+auction:
+  tax: 0.05
+  max-listings-per-player: 10
+  # Auto-expire listings after N days. Set to 0 to disable.
+  expiry-days: 0
+
+lottery:
+  enabled: true
+  interval-minutes: 60
+  ticket-price: 10000.0
+  # The pot is topped up to at least this much when one or more tickets are sold.
+  min-pot: 50000.0
+  winner-share: 0.8
+  winners: 1
+
+bank:
+  # Share of the balance paid each day (0.01 = 1%).
+  interest-rate: 0.01
+  # Most interest one player can earn per day. 0 = no limit.
+  max-interest-per-day: 100000.0
+  # Missed days paid when a player comes back. 0 = no limit.
+  max-catch-up-days: 7
+
+shop:
+  enabled: true
+  custom-whitelist: false
+  allowed-categories: []
+  allowed-items: []
+  stock:
+    enabled: false
+    default: 1000
+    restock-seconds: 3600
+    restock-amount: 100
+
+dynamic-pricing:
+  # Buying raises an item's price, selling lowers it; every hour prices drift back by "decay".
+  enabled: false
+  max-buy-multiplier: 2.0
+  min-sell-multiplier: 0.5
+  buy-step: 0.01
+  sell-step: 0.01
+  decay: 0.05
+
+market:
+  featured-count: 6
+  rotation-minutes: 360
+  min-discount: 0.10
+  max-discount: 0.40
+
+quests:
+  # Quests reset every reset-hours, starting at reset-hour (server time, 0-23).
+  # Each quest can be claimed once per reset.
+  reset-hours: 24
+  reset-hour: 0
+
+baltop:
+  # How often the balance leaderboard (/baltop and placeholders) is rebuilt.
+  refresh-seconds: 60
+
+crates:
+  playtime-key-interval-minutes: 0
+  playtime-key-crate: common
+
+trade:
+  # Players must be this close to trade (0 = any distance in the same world).
+  # On Folia the limit is always at most 64 blocks, because far-apart players run on different threads.
+  max-distance: 0

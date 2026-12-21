@@ -1,0 +1,15 @@
+common:
+  name: 'Common Crate'
+  rewards:
+    OAK_LOG: 30
+    IRON_INGOT: 20
+    GOLD_INGOT: 10
+    DIAMOND: 5
+
+rare:
+  name: 'Rare Crate'
+  rewards:
+    DIAMOND: 40
+    ENCHANTED_BOOK:mending_1: 20
+    ENCHANTED_BOOK:efficiency_5: 20
+    TOTEM_OF_UNDYING: 10

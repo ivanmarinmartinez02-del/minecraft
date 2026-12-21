@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "item": {
+    "components": {
+      "minecraft:custom_name": "&#E3C79A&lToggle Pet as Hat"
+    },
+    "count": 1,
+    "id": "minecraft:diamond_helmet"
+  }
+}
