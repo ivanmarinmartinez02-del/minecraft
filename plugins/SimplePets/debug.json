@@ -44,7 +44,7 @@
   ],
   "debug_log": [
     {
-      "time/date": "2026/12/21 | 10:24:27:446",
+      "time/date": "2026/12/21 | 11:06:59:442",
       "level": "Warning",
       "message": [
         " *** This version is still under development any issues found please report",
@@ -53,7 +53,7 @@
       "caller": "PetCore(method: onEnable() | line: 107)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:27:452",
+      "time/date": "2026/12/21 | 11:06:59:445",
       "level": "Debug",
       "message": [
         "Targeting version: 26.3"
@@ -61,7 +61,7 @@
       "caller": "PetCore(method: onEnable() | line: 121)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:27:452",
+      "time/date": "2026/12/21 | 11:06:59:447",
       "level": "Debug",
       "message": [
         "Setting API instance"
@@ -69,7 +69,7 @@
       "caller": "PetCore(method: onEnable() | line: 134)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:27:452",
+      "time/date": "2026/12/21 | 11:06:59:447",
       "level": "Debug",
       "message": [
         "Initializing Message file"
@@ -77,7 +77,7 @@
       "caller": "PetCore(method: onEnable() | line: 139)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:27:471",
+      "time/date": "2026/12/21 | 11:06:59:462",
       "level": "Debug",
       "message": [
         "Initializing Config file"
@@ -85,7 +85,7 @@
       "caller": "PetCore(method: onEnable() | line: 143)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:27:493",
+      "time/date": "2026/12/21 | 11:06:59:489",
       "level": "Debug",
       "message": [
         "Plugin reloaded: false"
@@ -93,7 +93,7 @@
       "caller": "PetCore(method: onEnable() | line: 149)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:27:731",
+      "time/date": "2026/12/21 | 11:06:59:775",
       "level": "Debug",
       "message": [
         "Successfully Linked to v26_3 SpawnUtil Class"
@@ -101,7 +101,7 @@
       "caller": "PetCore(method: onEnable() | line: 162)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:27:731",
+      "time/date": "2026/12/21 | 11:06:59:775",
       "level": "Debug",
       "message": [
         "Initializing plugin managers"
@@ -109,7 +109,7 @@
       "caller": "PetCore(method: onEnable() | line: 163)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:146",
+      "time/date": "2026/12/21 | 11:07:00:582",
       "level": "Debug",
       "message": [
         "Initializing Menu Items..."
@@ -117,7 +117,7 @@
       "caller": "ItemManager(method: initiate() | line: 31)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:147",
+      "time/date": "2026/12/21 | 11:07:00:584",
       "level": "Debug",
       "message": [
         "Loading Customizable Item Files..."
@@ -125,7 +125,7 @@
       "caller": "ItemManager(method: initiate() | line: 34)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:162",
+      "time/date": "2026/12/21 | 11:07:00:606",
       "level": "Debug",
       "message": [
         "Files have been loaded."
@@ -133,7 +133,7 @@
       "caller": "ItemManager(method: initiate() | line: 60)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:163",
+      "time/date": "2026/12/21 | 11:07:00:607",
       "level": "Debug",
       "message": [
         "Initializing Inventories..."
@@ -141,7 +141,7 @@
       "caller": "PetCore(method: onEnable() | line: 163)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:163",
+      "time/date": "2026/12/21 | 11:07:00:607",
       "level": "Debug",
       "message": [
         "Loading Customizable Inventories Files..."
@@ -149,7 +149,7 @@
       "caller": "PetCore(method: onEnable() | line: 163)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:180",
+      "time/date": "2026/12/21 | 11:07:00:627",
       "level": "Debug",
       "message": [
         "Files have been loaded."
@@ -157,7 +157,7 @@
       "caller": "PetCore(method: onEnable() | line: 163)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:180",
+      "time/date": "2026/12/21 | 11:07:00:628",
       "level": "Debug",
       "message": [
         "Initializing SQL Handler"
@@ -165,7 +165,7 @@
       "caller": "PetCore(method: onEnable() | line: 165)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:191",
+      "time/date": "2026/12/21 | 11:07:00:643",
       "level": "Debug",
       "message": [
         "Registering commands"
@@ -173,7 +173,7 @@
       "caller": "PetCore(method: onEnable() | line: 176)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:219",
+      "time/date": "2026/12/21 | 11:07:00:679",
       "level": "Debug",
       "message": [
         "Registering plugin listeners"
@@ -181,7 +181,7 @@
       "caller": "PetCore(method: onEnable() | line: 211)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:231",
+      "time/date": "2026/12/21 | 11:07:00:692",
       "level": "Debug",
       "message": [
         "Initializing update checker"
@@ -189,7 +189,7 @@
       "caller": "PetCore(method: onEnable() | line: 212)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:231",
+      "time/date": "2026/12/21 | 11:07:00:692",
       "level": "ADDON",
       "message": [
         "Loading addons in '5 SECONDS'"
@@ -197,7 +197,7 @@
       "caller": "PetCore(method: onEnable() | line: 231)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:28:235",
+      "time/date": "2026/12/21 | 11:07:00:696",
       "level": "Critical Error",
       "message": [
         "Your server is using WorldGuard and the 'mobs.block-plugin-spawning' is set to true",
@@ -207,7 +207,7 @@
       "caller": "PetCore(method: onEnable() | line: 240)"
     },
     {
-      "time/date": "2026/12/21 | 10:24:40:156",
+      "time/date": "2026/12/21 | 11:07:13:617",
       "level": "Debug",
       "message": [
         "Loading Metrics"
@@ -215,7 +215,7 @@
       "caller": "FoliaScheduler(method: runTaskLater() | line: 58)"
     },
     {
-      "time/date": "2026/12/21 | 11:05:00:108",
+      "time/date": "2026/12/21 | 11:08:14:037",
       "level": "Debug",
       "message": [
         "Saving player pets (if there are any)"
