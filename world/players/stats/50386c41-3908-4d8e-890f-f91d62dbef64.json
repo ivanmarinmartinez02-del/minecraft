@@ -1,58 +1,42 @@
 {
   "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 110494,
+      "minecraft:walk_one_cm": 96567,
+      "minecraft:leave_game": 32,
+      "minecraft:walk_under_water_one_cm": 7794,
+      "minecraft:mob_kills": 10,
+      "minecraft:damage_taken": 3198,
+      "minecraft:play_time": 423139,
+      "minecraft:damage_dealt": 1500,
+      "minecraft:jump": 1369,
+      "minecraft:time_since_death": 110474,
+      "minecraft:drop": 13,
+      "minecraft:sprint_one_cm": 139917,
+      "minecraft:fall_one_cm": 11950,
+      "minecraft:total_world_time": 423139,
+      "minecraft:swim_one_cm": 5139,
+      "minecraft:fly_one_cm": 3351275,
+      "minecraft:walk_on_water_one_cm": 1843,
+      "minecraft:crouch_one_cm": 5,
+      "minecraft:sneak_time": 151,
+      "minecraft:deaths": 5,
+      "minecraft:player_kills": 2
+    },
     "minecraft:killed": {
       "minecraft:pig": 3,
       "minecraft:sheep": 3,
       "minecraft:cow": 2,
       "minecraft:spider": 1
     },
-    "minecraft:mined": {
-      "minecraft:short_grass": 1,
-      "minecraft:grass_block": 2
-    },
-    "minecraft:used": {
-      "minecraft:stone_sword": 31,
-      "minecraft:red_sandstone": 1,
-      "minecraft:andesite": 1,
-      "minecraft:mutton": 4,
-      "minecraft:dirt": 2,
-      "minecraft:yellow_wool": 2,
-      "minecraft:mace": 7
-    },
     "minecraft:killed_by": {
       "minecraft:enderman": 1,
       "minecraft:spider": 1,
       "minecraft:zombie": 2
     },
-    "minecraft:dropped": {
-      "minecraft:rotten_flesh": 1,
-      "minecraft:arrow": 1,
-      "minecraft:slime_ball": 8,
-      "minecraft:stone_sword": 2,
-      "minecraft:bone": 1
-    },
-    "minecraft:custom": {
-      "minecraft:time_since_rest": 64328,
-      "minecraft:walk_one_cm": 89486,
-      "minecraft:leave_game": 29,
-      "minecraft:walk_under_water_one_cm": 7794,
-      "minecraft:mob_kills": 10,
-      "minecraft:damage_taken": 2938,
-      "minecraft:play_time": 376973,
-      "minecraft:damage_dealt": 1492,
-      "minecraft:jump": 1298,
-      "minecraft:time_since_death": 64308,
-      "minecraft:drop": 13,
-      "minecraft:sprint_one_cm": 129411,
-      "minecraft:fall_one_cm": 11200,
-      "minecraft:total_world_time": 376973,
-      "minecraft:swim_one_cm": 5139,
-      "minecraft:fly_one_cm": 3197768,
-      "minecraft:walk_on_water_one_cm": 1843,
-      "minecraft:crouch_one_cm": 5,
-      "minecraft:sneak_time": 151,
-      "minecraft:deaths": 5,
-      "minecraft:player_kills": 2
+    "minecraft:mined": {
+      "minecraft:short_grass": 1,
+      "minecraft:grass_block": 2
     },
     "minecraft:picked_up": {
       "minecraft:dirt": 2,
@@ -65,6 +49,26 @@
       "minecraft:gray_wool": 1,
       "minecraft:beef": 1,
       "minecraft:rotten_flesh": 2
+    },
+    "minecraft:dropped": {
+      "minecraft:rotten_flesh": 1,
+      "minecraft:arrow": 1,
+      "minecraft:slime_ball": 8,
+      "minecraft:stone_sword": 2,
+      "minecraft:bone": 1
+    },
+    "minecraft:used": {
+      "minecraft:stone": 3,
+      "minecraft:cyan_terracotta": 1,
+      "minecraft:stone_sword": 31,
+      "minecraft:stone_bricks": 5,
+      "minecraft:red_sandstone": 1,
+      "minecraft:andesite": 1,
+      "minecraft:mutton": 4,
+      "minecraft:dirt": 2,
+      "minecraft:yellow_wool": 2,
+      "minecraft:sandstone": 2,
+      "minecraft:mace": 7
     }
   },
   "DataVersion": 5023

@@ -17,18 +17,18 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1797865933443
-  login: 1797862238522
+  logout: 1797939749776
+  login: 1797938693530
 money: '0'
 last-account-name: Ivansico
 logoutlocation:
-  world: 9f43ea8d-baf9-4c5c-8fe0-281d66963b25
-  world-name: MapArena
-  x: 136.9561836919779
-  y: 78.45950043824234
-  z: -1337.3619888311434
-  yaw: -31.200103759765625
-  pitch: -3.300011157989502
+  world: a7e8e47a-295a-47f3-838e-232b5091ced8
+  world-name: world
+  x: 16.0
+  y: 67.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
 lastlocation:
   world: a7e8e47a-295a-47f3-838e-232b5091ced8
   world-name: world
