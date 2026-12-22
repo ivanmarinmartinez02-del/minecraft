@@ -1,0 +1,67 @@
+{
+  "f0190f0c-3034-46ab-8b4e-e1d85e89ab91": {
+    "player_uuid": "50386c41-3908-4d8e-890f-f91d62dbef64",
+    "location": {
+      "world": "world",
+      "x": 20.0,
+      "y": 71.0,
+      "z": 13.0
+    },
+    "time": 1797849070323,
+    "destroyed": true,
+    "items": [],
+    "level": 0
+  },
+  "eca4b4c0-4be0-43e1-9b7b-26c47c7a36c1": {
+    "player_uuid": "50386c41-3908-4d8e-890f-f91d62dbef64",
+    "location": {
+      "world": "world",
+      "x": -168.0,
+      "y": 61.0,
+      "z": 1.0
+    },
+    "time": 1797849650755,
+    "destroyed": true,
+    "items": [],
+    "level": 0
+  },
+  "2eb1b16e-d593-4a1c-a799-f27e979b82eb": {
+    "player_uuid": "50386c41-3908-4d8e-890f-f91d62dbef64",
+    "location": {
+      "world": "world",
+      "x": 44.0,
+      "y": 69.0,
+      "z": 40.0
+    },
+    "time": 1797859751936,
+    "destroyed": true,
+    "items": [],
+    "level": 0
+  },
+  "99faf549-6a44-4f65-9f18-a265ead5bb25": {
+    "player_uuid": "50386c41-3908-4d8e-890f-f91d62dbef64",
+    "location": {
+      "world": "world",
+      "x": 19.0,
+      "y": 71.0,
+      "z": 6.0
+    },
+    "time": 1797860243322,
+    "destroyed": true,
+    "items": [],
+    "level": 0
+  },
+  "be7b5a33-c9b6-468e-91bb-48d85405453f": {
+    "player_uuid": "50386c41-3908-4d8e-890f-f91d62dbef64",
+    "location": {
+      "world": "world",
+      "x": 16.0,
+      "y": 66.0,
+      "z": 27.0
+    },
+    "time": 1797862642622,
+    "destroyed": true,
+    "items": [],
+    "level": 0
+  }
+}
