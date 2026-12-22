@@ -1,0 +1,20 @@
+[2026/12/21 15:10:12 INFO]:           __             _       
+[2026/12/21 15:10:12 INFO]:   _ __   / /  ___   __ _(_)_ __  
+[2026/12/21 15:10:12 INFO]:  | '_ \ / /  / _ \ / _` | | '_ \ 
+[2026/12/21 15:10:12 INFO]:  | | | / /__| (_) | (_| | | | | |
+[2026/12/21 15:10:12 INFO]:  |_| |_\____/\___/ \__, |_|_| |_|
+[2026/12/21 15:10:12 INFO]:                   |___/            
+[2026/12/21 15:10:12 INFO]:  By: www.nickuc.com - V 2.0.26
+[2026/12/21 15:10:12 INFO]:  
+[2026/12/21 15:10:12 DEBUG]: Loading the messages_es.yml message file...
+[2026/12/21 15:10:12 DEBUG]: Messages were loaded in 44 ms (single file).
+[2026/12/21 15:10:12 WARN]: The "unsupported-settings.perform-username-validation" option is enabled in config/paper-global.yml
+[2026/12/21 15:10:12 WARN]: The username-appender feature may fail with an invalid nickname kick message.
+[2026/12/21 15:10:12 DEBUG]: Settings were loaded in 78 ms.
+[2026/12/21 15:10:12 DEBUG]: Loading database...
+[2026/12/21 15:10:12 INFO]: Loading packetevents-spigot 2.15.1-SNAPSHOT...
+[2026/12/21 15:10:13 DEBUG]: Starting logger filter...
+[2026/12/21 15:10:44 DEBUG]: [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'Ivansico', `unique_id` = 50386c4139084d8e890ff91d62dbef64,  `mojang_id` = 50386c4139084d8e890ff91d62dbef64,  `bedrock_id` = null,  `password` = '$argon2id$v=19$m=32768,t=5,p=1$zZ4Y8km90kVLu1WrnwE2Pw$kEJ2HfM0HjlfE6GOHvB3IG84XHzIzuW91vTc7Pp6TOY', `last_ip` = '100.67.138.29', `creation_date` = 2026-12-21 14:13:24.442, `last_seen` = 2026-12-21 15:10:44.509, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"es","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_ip, last_seen, settings] columns)
+[2026/12/21 15:10:44 INFO]: The user Ivansico has successfully logged in. (using password = true, caller = com.nickuc.login.χΣυσφλελΣμεψξ.a(:114))
+[2026/12/21 16:12:13 DEBUG]: [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'Ivansico', `unique_id` = 50386c4139084d8e890ff91d62dbef64,  `mojang_id` = 50386c4139084d8e890ff91d62dbef64,  `bedrock_id` = null,  `password` = '$argon2id$v=19$m=32768,t=5,p=1$zZ4Y8km90kVLu1WrnwE2Pw$kEJ2HfM0HjlfE6GOHvB3IG84XHzIzuW91vTc7Pp6TOY', `last_ip` = '100.67.138.29', `creation_date` = 2026-12-21 14:13:24.442, `last_seen` = 2026-12-21 16:12:13.424, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"es","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_seen, settings] columns)
+[2026/12/21 16:12:40 INFO]: Successful plugin core shutdown (took 0.00s)

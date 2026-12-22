@@ -29,9 +29,13 @@
     "LuckPerms (5.5.95)",
     "Multiverse-Core (5.9.0)",
     "MythicMobs (5.14.0-SNAPSHOT-local)",
+    "PlaceholderAPI (2.12.3)",
     "ProtocolLib (5.4.0)",
+    "SimpleScore (4.4.1)",
     "SkinsRestorer (15.12.7)",
+    "TAB (6.3.0)",
     "ToolStats (2.0.8-fix)",
+    "Vault (2.21.1)",
     "ViaBackwards (5.13.2)",
     "ViaVersion (5.13.2)",
     "WorldGuard (7.0.22+2435-44efcc1)",
@@ -43,7 +47,7 @@
   ],
   "debug_log": [
     {
-      "time/date": "2026/12/20 | 23:39:17:514",
+      "time/date": "2026/12/22 | 11:16:09:401",
       "level": "Warning",
       "message": [
         " *** This version is still under development any issues found please report",
@@ -52,7 +56,7 @@
       "caller": "PetCore(method: onEnable() | line: 107)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:17:522",
+      "time/date": "2026/12/22 | 11:16:09:405",
       "level": "Debug",
       "message": [
         "Targeting version: 26.3"
@@ -60,7 +64,7 @@
       "caller": "PetCore(method: onEnable() | line: 121)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:17:523",
+      "time/date": "2026/12/22 | 11:16:09:407",
       "level": "Debug",
       "message": [
         "Setting API instance"
@@ -68,7 +72,7 @@
       "caller": "PetCore(method: onEnable() | line: 134)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:17:523",
+      "time/date": "2026/12/22 | 11:16:09:407",
       "level": "Debug",
       "message": [
         "Initializing Message file"
@@ -76,7 +80,7 @@
       "caller": "PetCore(method: onEnable() | line: 139)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:17:540",
+      "time/date": "2026/12/22 | 11:16:09:420",
       "level": "Debug",
       "message": [
         "Initializing Config file"
@@ -84,7 +88,7 @@
       "caller": "PetCore(method: onEnable() | line: 143)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:17:563",
+      "time/date": "2026/12/22 | 11:16:09:437",
       "level": "Debug",
       "message": [
         "Plugin reloaded: false"
@@ -92,7 +96,7 @@
       "caller": "PetCore(method: onEnable() | line: 149)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:17:901",
+      "time/date": "2026/12/22 | 11:16:09:660",
       "level": "Debug",
       "message": [
         "Successfully Linked to v26_3 SpawnUtil Class"
@@ -100,7 +104,7 @@
       "caller": "PetCore(method: onEnable() | line: 162)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:17:901",
+      "time/date": "2026/12/22 | 11:16:09:660",
       "level": "Debug",
       "message": [
         "Initializing plugin managers"
@@ -108,7 +112,7 @@
       "caller": "PetCore(method: onEnable() | line: 163)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:18:793",
+      "time/date": "2026/12/22 | 11:16:10:092",
       "level": "Debug",
       "message": [
         "Initializing Menu Items..."
@@ -116,7 +120,7 @@
       "caller": "ItemManager(method: initiate() | line: 31)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:18:795",
+      "time/date": "2026/12/22 | 11:16:10:094",
       "level": "Debug",
       "message": [
         "Loading Customizable Item Files..."
@@ -124,7 +128,7 @@
       "caller": "ItemManager(method: initiate() | line: 34)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:18:843",
+      "time/date": "2026/12/22 | 11:16:10:116",
       "level": "Debug",
       "message": [
         "Files have been loaded."
@@ -132,7 +136,7 @@
       "caller": "ItemManager(method: initiate() | line: 60)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:18:847",
+      "time/date": "2026/12/22 | 11:16:10:117",
       "level": "Debug",
       "message": [
         "Initializing Inventories..."
@@ -140,7 +144,7 @@
       "caller": "PetCore(method: onEnable() | line: 163)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:18:849",
+      "time/date": "2026/12/22 | 11:16:10:119",
       "level": "Debug",
       "message": [
         "Loading Customizable Inventories Files..."
@@ -148,7 +152,7 @@
       "caller": "PetCore(method: onEnable() | line: 163)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:18:883",
+      "time/date": "2026/12/22 | 11:16:10:132",
       "level": "Debug",
       "message": [
         "Files have been loaded."
@@ -156,7 +160,7 @@
       "caller": "PetCore(method: onEnable() | line: 163)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:18:884",
+      "time/date": "2026/12/22 | 11:16:10:132",
       "level": "Debug",
       "message": [
         "Initializing SQL Handler"
@@ -164,7 +168,7 @@
       "caller": "PetCore(method: onEnable() | line: 165)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:18:911",
+      "time/date": "2026/12/22 | 11:16:10:141",
       "level": "Debug",
       "message": [
         "Registering commands"
@@ -172,7 +176,7 @@
       "caller": "PetCore(method: onEnable() | line: 176)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:18:974",
+      "time/date": "2026/12/22 | 11:16:10:163",
       "level": "Debug",
       "message": [
         "Registering plugin listeners"
@@ -180,7 +184,7 @@
       "caller": "PetCore(method: onEnable() | line: 211)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:19:008",
+      "time/date": "2026/12/22 | 11:16:10:173",
       "level": "Debug",
       "message": [
         "Initializing update checker"
@@ -188,7 +192,15 @@
       "caller": "PetCore(method: onEnable() | line: 212)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:19:008",
+      "time/date": "2026/12/22 | 11:16:10:175",
+      "level": "Debug",
+      "message": [
+        "Hooked into PlaceholderAPI"
+      ],
+      "caller": "PetCore(method: onEnable() | line: 217)"
+    },
+    {
+      "time/date": "2026/12/22 | 11:16:10:176",
       "level": "ADDON",
       "message": [
         "Loading addons in '5 SECONDS'"
@@ -196,7 +208,7 @@
       "caller": "PetCore(method: onEnable() | line: 231)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:19:013",
+      "time/date": "2026/12/22 | 11:16:10:180",
       "level": "Critical Error",
       "message": [
         "Your server is using WorldGuard and the 'mobs.block-plugin-spawning' is set to true",
@@ -206,7 +218,7 @@
       "caller": "PetCore(method: onEnable() | line: 240)"
     },
     {
-      "time/date": "2026/12/20 | 23:39:34:276",
+      "time/date": "2026/12/22 | 11:16:23:481",
       "level": "Debug",
       "message": [
         "Loading Metrics"
@@ -214,7 +226,7 @@
       "caller": "FoliaScheduler(method: runTaskLater() | line: 58)"
     },
     {
-      "time/date": "2026/12/20 | 23:44:41:694",
+      "time/date": "2026/12/22 | 11:42:29:731",
       "level": "Debug",
       "message": [
         "Saving player pets (if there are any)"
